@@ -102,12 +102,12 @@ msgid "{0, plural, one {# employee changes company.} other {# employees change c
 msgstr "{0, plural, one {# darbuotojas keičia įmonę.} few {# darbuotojai keičia įmonę.} many {# darbuotojo keičia įmonę.} other {# darbuotojų keičia įmonę.}} Jų laikas įmonėje skaičiuojamas iš naujo."
 
 #. placeholder {0}: data.employeeCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:466
+#: src/components/_economy/employee/WorkforceSummary.tsx:460
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr "{0, plural, one {# darbuotojas} few {# darbuotojai} many {# darbuotojo} other {# darbuotojų}}"
 
 #. placeholder {0}: data.managerCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:485
+#: src/components/_economy/employee/WorkforceSummary.tsx:479
 msgid "{0, plural, one {# manager} other {# managers}}"
 msgstr "{0, plural, one {# vadovas} few {# vadovai} many {# vadovo} other {# vadovų}}"
 
@@ -133,8 +133,6 @@ msgstr "{0, plural, one {# pergalė} few {# pergalės} many {# pergalės} other 
 
 #. placeholder {0}: data.count
 #. placeholder {0}: giveaway.count
-#. placeholder {0}: giveaway.winnersQuantity ?? 0
-#: src/components/_other/giveaway/GiveawayItem.tsx:30
 #: src/components/_political/chat/ChatRunningButton.tsx:323
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:174
 msgid "{0, plural, one {# winner} other {# winners}}"
@@ -161,7 +159,7 @@ msgid "{0, plural, one {Unlock # skin} other {Unlock # skins}}"
 msgstr "{0, plural, one {Atrakinti # skiną} few {Atrakinti # skinus} many {Atrakinti # skino} other {Atrakinti # skinų}}"
 
 #. placeholder {0}: giveaway.winnersQuantity ?? 0
-#: src/components/_other/events/EventGiveaway.tsx:71
+#: src/components/_other/giveaway/GiveawayItem.tsx:52
 msgid "{0, plural, one {x # winner} other {x # winners}}"
 msgstr "{0, plural, one {x # laimėtojas} few {x # laimėtojai} many {x # laimėtojo} other {x # laimėtojų}}"
 
@@ -275,7 +273,7 @@ msgstr "Prisijungė: {0}"
 #. placeholder {0}: formatNm(option.seaKm)
 #: src/components/_political/region/AttackFromRegionList.tsx:125
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:62
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:138
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:162
 msgid "{0} NM"
 msgstr ""
 
@@ -2022,12 +2020,12 @@ msgid "{regionLootCount, plural, =1 {Collect the wooden case lying on this regio
 msgstr "{regionLootCount, plural, =1 {Surink šiame regione gulinčią medinę dėžę} one {Surink šiame regione gulinčią # medinę dėžę} few {Surink šiame regione gulinčias # medines dėžes} many {Surink šiame regione gulinčios # medinės dėžės} other {Surink šiame regione gulinčių # medinių dėžių}}"
 
 #: src/components/_other/events/EventTournament.tsx:80
-msgid "{registeredCount} countries registered"
-msgstr "Užsiregistravo šalių: {registeredCount}"
+#~ msgid "{registeredCount} countries registered"
+#~ msgstr "Užsiregistravo šalių: {registeredCount}"
 
 #: src/components/_other/events/EventTournament.tsx:78
-msgid "{registeredCount} MUs registered"
-msgstr "Užsiregistravo MU: {registeredCount}"
+#~ msgid "{registeredCount} MUs registered"
+#~ msgstr "Užsiregistravo MU: {registeredCount}"
 
 #: src/components/_military/battle/BattleTimeline.tsx:83
 msgid "{roundsToWin} Rounds to win "
@@ -2326,8 +2324,8 @@ msgstr "/{max, plural, one {# vieta} few {# vietos} many {# vietos} other {# vie
 #: src/components/_economy/employee/EstimatedProfit.tsx:204
 #: src/components/_economy/employee/EstimatedProfit.tsx:397
 #: src/components/_economy/employee/EstimatedProfit.tsx:427
-#: src/components/_economy/employee/WorkforceSummary.tsx:539
-#: src/components/_economy/employee/WorkforceSummary.tsx:565
+#: src/components/_economy/employee/WorkforceSummary.tsx:533
+#: src/components/_economy/employee/WorkforceSummary.tsx:559
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
 #: src/components/_political/government/Government.tsx:306
 #: src/components/_political/stateArmy/StateArmyList.tsx:88
@@ -4345,9 +4343,8 @@ msgstr "Aktyvuoti"
 #: src/components/_military/battle/BattlesHeader.tsx:27
 #: src/components/_military/mercenaryContract/MercenaryAuctionList.tsx:144
 #: src/components/_military/mercenaryContract/MercenaryContractList.tsx:85
+#: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:47
-#: src/components/_other/events/EventGiveaway.tsx:48
-#: src/components/_other/events/EventTournament.tsx:131
 #: src/pages/banned.tsx:96
 #: src/utils/translations.tsx:313
 msgid "Active"
@@ -4893,7 +4890,7 @@ msgstr "API raktas sugeneruotas iš naujo"
 msgid "API token revoked"
 msgstr "API prieigos raktas panaikintas"
 
-#: src/pages/user/[userId]/settings.tsx:160
+#: src/pages/user/[userId]/settings.tsx:167
 msgid "API Tokens"
 msgstr "API Raktai"
 
@@ -4905,7 +4902,7 @@ msgstr "API raktai leidžia išorinėms programoms pasiekti API tavo vardu. Naud
 msgid "App pattern"
 msgstr "Programėlės raštas"
 
-#: src/pages/user/[userId]/settings.tsx:138
+#: src/pages/user/[userId]/settings.tsx:145
 msgid "App settings"
 msgstr "Programėlės nustatymai"
 
@@ -4917,7 +4914,7 @@ msgstr ""
 msgid "Appeal to their loyalty"
 msgstr "Apeliuoti į lojalumą"
 
-#: src/pages/user/[userId]/settings.tsx:108
+#: src/pages/user/[userId]/settings.tsx:110
 msgid "Appearance"
 msgstr "Išvaizda"
 
@@ -6078,7 +6075,7 @@ msgstr "Negali siųsti pinigų kitoms šalims"
 msgid "Can't sign defensive pacts"
 msgstr "Negali pasirašyti gynybinių paktų"
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:229
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:227
 #: src/components/_military/order/BattleOrderList.tsx:210
 #: src/components/_political/election/CandidateFormModal.tsx:79
 #: src/components/_political/election/CongressPartyRegisterModal.tsx:73
@@ -6114,7 +6111,7 @@ msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:175
 #: src/components/_military/mercenaryContract/MercenaryContractModal.tsx:142
-#: src/components/_other/events/EventTournament.tsx:139
+#: src/components/_military/tournament/TournamentItem.tsx:81
 #: src/utils/translations.tsx:308
 msgid "Cancelled"
 msgstr "Atšaukta"
@@ -6198,7 +6195,7 @@ msgstr "Morkos"
 msgid "Case"
 msgstr "Dėžė"
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:104
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:102
 #: src/components/_economy/caseBattle/CreateCaseBattleModal.tsx:59
 #: src/components/_economy/transaction/TransactionList.tsx:98
 #: src/components/_political/chat/ConversationDropdown.tsx:248
@@ -6429,8 +6426,8 @@ msgid "Choose"
 msgstr "Pasirinkti"
 
 #: src/components/_user/user/UserColorSchemeModal.tsx:11
-msgid "Choose Color Scheme"
-msgstr "Pasirink Spalvų Schemą"
+#~ msgid "Choose Color Scheme"
+#~ msgstr "Pasirink Spalvų Schemą"
 
 #: src/components/_user/user/UserFontModal.tsx:11
 msgid "Choose Font"
@@ -6449,7 +6446,6 @@ msgid "Christmas"
 msgstr "Kalėdos"
 
 #: src/components/_other/seasonalEvent/EventBanner.tsx:59
-#: src/components/_other/seasonalEvent/EventShopPanel.tsx:37
 msgid "Christmas event"
 msgstr "Kalėdų renginys"
 
@@ -6617,8 +6613,8 @@ msgstr "Klimatas"
 msgid "Climber"
 msgstr "Karjeristas"
 
-#: ../__ui/src/components/Modal/Modal.tsx:341
-#: ../__ui/src/components/Window/WindowHeader.tsx:155
+#: ../__ui/src/components/Modal/Modal.tsx:345
+#: ../__ui/src/components/Window/WindowHeader.tsx:175
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:346
 #: src/components/_political/map/MapMenu.tsx:240
@@ -6702,14 +6698,14 @@ msgstr "Pulkininkas"
 
 #: src/components/_user/user/UserDropdown.tsx:224
 #: src/pages/user/[userId]/settings.tsx:114
-msgid "Color scheme"
-msgstr "Spalvų schema"
+#~ msgid "Color scheme"
+#~ msgstr "Spalvų schema"
 
 #: src/components/_user/user/UserColorSchemeSelector.tsx:39
-msgid "Color scheme updated"
-msgstr "Spalvų schema atnaujinta"
+#~ msgid "Color scheme updated"
+#~ msgstr "Spalvų schema atnaujinta"
 
-#: src/components/_user/user/UserColorSchemeSelector.tsx:64
+#: src/components/_user/user/UserColorSchemeSelector.tsx:123
 msgid "Color schemes are a Supporter Plan feature."
 msgstr "Spalvų schemos yra Rėmėjo Plano funkcija."
 
@@ -6928,8 +6924,8 @@ msgstr "Sveikiname! Tavo komanda <0/> laimėjo turnyrą <1/>!"
 msgid "Congratulations! Your team won the tournament!"
 msgstr "Sveikiname! Tavo komanda laimėjo turnyrą!"
 
-#: src/components/_political/election/election.frontConfig.tsx:28
-#: src/components/_political/election/election.frontConfig.tsx:33
+#: src/components/_political/election/election.frontConfig.tsx:30
+#: src/components/_political/election/election.frontConfig.tsx:35
 msgid "Congress election"
 msgstr "Kongreso rinkimai"
 
@@ -7224,7 +7220,6 @@ msgstr "Šalys"
 #: src/components/_layout/MoreButtonNav.tsx:129
 #: src/components/_military/battle/ActiveBattlesList.tsx:145
 #: src/components/_military/tournament/TournamentHeader.tsx:55
-#: src/components/_military/tournament/TournamentItem.tsx:57
 #: src/components/_political/country/CountryHeader.tsx:83
 #: src/components/_political/map/MapMenu.tsx:404
 #: src/components/_political/message/entityLink.frontConfig.tsx:35
@@ -7661,7 +7656,7 @@ msgstr "Po velnių, tau pasisekė"
 msgid "Danger"
 msgstr ""
 
-#: src/pages/user/[userId]/settings.tsx:185
+#: src/pages/user/[userId]/settings.tsx:192
 msgid "Danger zone"
 msgstr "Pavojinga zona"
 
@@ -7843,6 +7838,7 @@ msgstr "Gilaus Kirtimo Kirtiklis"
 msgid "Deeply disappointed, but still here."
 msgstr "Nusivylimas didžiulis, bet dar lieka."
 
+#: src/components/_other/shop/ColorSchemeSelector.tsx:32
 #: src/components/_other/shop/SkinCollectionModal.tsx:356
 #: src/components/_other/shop/SkinCollectionModal.tsx:373
 msgid "Default"
@@ -7921,7 +7917,7 @@ msgid "Delete"
 msgstr "Ištrinti"
 
 #: src/pages/banned.tsx:211
-#: src/pages/user/[userId]/settings.tsx:188
+#: src/pages/user/[userId]/settings.tsx:195
 msgid "Delete account"
 msgstr "Ištrinti paskyrą"
 
@@ -8595,7 +8591,7 @@ msgstr "Rinkimai baigėsi"
 msgid "Election vote open"
 msgstr "Prasidėjo balsavimas rinkimuose"
 
-#: src/components/_other/events/EventElections.tsx:23
+#: src/components/_other/events/EventElections.tsx:19
 #: src/components/_political/country/CountryHeader.tsx:135
 #: src/pages/country/[countryId]/elections.tsx:28
 #: src/pages/country/[countryId]/index.tsx:269
@@ -8843,7 +8839,7 @@ msgstr "Įvesk straipsnio ID"
 msgid "Enter the code we sent to your email."
 msgstr "Įvesk kodą, kurį išsiuntėme į tavo el. paštą."
 
-#: src/components/_other/events/EventGiveaway.tsx:95
+#: src/components/_other/giveaway/GiveawayItem.tsx:163
 msgid "Entered"
 msgstr "Dalyvauji"
 
@@ -8919,7 +8915,7 @@ msgstr "Numat. dienos pajamos"
 msgid "Estimated daily income"
 msgstr "Numatomos dienos pajamos"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:555
+#: src/components/_economy/employee/WorkforceSummary.tsx:549
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "Apskaičiuota pagal tavo darbuotojų Sėkmę valandomis, kurias kaupiama gamyba."
 
@@ -9945,7 +9941,7 @@ msgstr "Duoti dvi laisvas dienas"
 msgid "Give your token a descriptive name so you can identify it later."
 msgstr "Suteik prieigos raktui aiškų pavadinimą, kad vėliau galėtum jį atpažinti."
 
-#: src/components/_other/events/EventGiveaway.tsx:61
+#: src/components/_other/events/EventGiveaway.tsx:28
 #: src/components/_political/chat/ConversationDropdown.tsx:256
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:108
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:129
@@ -9957,7 +9953,7 @@ msgstr "Dalybos"
 msgid "Giveaway ended"
 msgstr "Dalybos baigėsi"
 
-#: src/components/_other/events/EventGiveaway.tsx:34
+#: src/components/_other/giveaway/GiveawayItem.tsx:132
 msgid "Giveaway entered"
 msgstr "Prisijungei prie dalybų"
 
@@ -10503,7 +10499,7 @@ msgstr "Labas visiems!"
 msgid "Hide cards"
 msgstr "Slėpti kortas"
 
-#: src/pages/user/[userId]/settings.tsx:91
+#: src/pages/user/[userId]/settings.tsx:93
 msgid "Hide email"
 msgstr "Slėpti el. paštą"
 
@@ -10936,6 +10932,14 @@ msgstr "Tyčiniai arba pasikartojantys šios politikos pažeidimai užtrauks nuo
 msgid "Interface"
 msgstr "Sąsaja"
 
+#: src/pages/user/[userId]/settings.tsx:115
+msgid "Interface color"
+msgstr ""
+
+#: src/components/_user/user/UserColorSchemeSelector.tsx:64
+msgid "Interface color updated"
+msgstr ""
+
 #: src/components/_political/unrest/UnrestBar.tsx:28
 msgid "Internal tension in the country, raised or lowered by its citizens."
 msgstr "Vidinė įtampa šalyje, kurią didina ar mažina jos piliečiai."
@@ -10944,8 +10948,8 @@ msgstr "Vidinė įtampa šalyje, kurią didina ar mažina jos piliečiai."
 msgid "Interview him"
 msgstr "Pakviesti į pokalbį"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:160
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:164
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:155
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:159
 msgid "Invasion"
 msgstr ""
 
@@ -11180,7 +11184,7 @@ msgstr "Darbo rinka"
 msgid "Jobs"
 msgstr "Darbai"
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:254
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:252
 msgid "Join"
 msgstr ""
 
@@ -11196,7 +11200,7 @@ msgstr "Įstok į Karinį Vienetą"
 msgid "Join a military unit to take part"
 msgstr "Kad dalyvautum, įstok į karinį vienetą"
 
-#: src/components/_other/events/EventMuLeague.tsx:60
+#: src/components/_other/events/EventMuLeague.tsx:51
 msgid "Join a Military Unit to take part"
 msgstr "Įstok į Karinį Vienetą, kad dalyvautum"
 
@@ -11656,7 +11660,7 @@ msgstr "Lapeliai iš dangaus"
 #: src/components/_military/mu/MuHeader.tsx:114
 #: src/components/_military/mu/MuHeader.tsx:180
 #: src/components/_military/mu/MuTooltip.tsx:93
-#: src/components/_other/events/EventLeague.tsx:45
+#: src/components/_other/events/EventLeague.tsx:42
 #: src/components/_user/league/LeagueTopInfoCard.tsx:69
 #: src/components/_user/user/UserHeader.tsx:232
 #: src/components/_user/user/UserHeader.tsx:331
@@ -11667,7 +11671,7 @@ msgstr "Lyga"
 msgid "League Champion"
 msgstr "Lygos Čempionas"
 
-#: src/components/_other/events/EventLeague.tsx:69
+#: src/components/_other/events/EventLeague.tsx:60
 msgid "Leagues are being drawn"
 msgstr "Lygos sudaromos"
 
@@ -12251,7 +12255,7 @@ msgid "Manage or cancel"
 msgstr ""
 
 #: src/components/_user/premium/PremiumActions.tsx:75
-#: src/pages/user/[userId]/settings.tsx:174
+#: src/pages/user/[userId]/settings.tsx:181
 msgid "Manage Subscription"
 msgstr "Tvarkyti Prenumeratą"
 
@@ -13137,7 +13141,6 @@ msgstr "Perkelti namus į kitą regioną kainuoja <0>{homeMoveConcreteCost}</0>.
 
 #: src/components/_layout/LayoutMenu.tsx:168
 #: src/components/_military/tournament/TournamentHeader.tsx:55
-#: src/components/_military/tournament/TournamentItem.tsx:57
 #: src/components/_political/message/entityLink.frontConfig.tsx:34
 #: src/components/_user/user/UserTooltip.tsx:167
 msgid "MU"
@@ -13161,7 +13164,7 @@ msgstr "Gauta MU Parama"
 #: src/components/_layout/layoutInfos.frontConfig.tsx:60
 #: src/components/_military/muLeague/MuLeagueTopInfoCard.tsx:118
 #: src/components/_military/muLeague/MuLeagueTopInfoCard.tsx:136
-#: src/components/_other/events/EventMuLeague.tsx:48
+#: src/components/_other/events/EventMuLeague.tsx:45
 #: src/components/_political/chat/ConversationName.tsx:146
 #: src/components/_user/notification/notification.frontConfig.tsx:2655
 #: src/pages/mu/[muId]/league.tsx:19
@@ -14136,7 +14139,7 @@ msgstr ""
 msgid "No weapons or equipment to dismantle"
 msgstr "Nėra ginklų ar įrangos, kurią galėtum išardyti"
 
-#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:44
+#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:36
 #: src/components/_user/welcomeGift/WelcomeGiftModal.tsx:49
 msgid "No welcome gifts left today"
 msgstr "Šiandien pasveikinimo dovanų nebeliko"
@@ -14297,7 +14300,7 @@ msgstr "Ne anglų kalba pasauliniame pokalbyje"
 msgid "Not enough paper for the daily maintenance: alliance damage bonuses are off until it pays."
 msgstr "Nepakanka popieriaus kasdieniam išlaikymui: aljanso žalos bonusai išjungti, kol jis bus sumokėtas."
 
-#: src/components/_other/events/EventTournament.tsx:96
+#: src/components/_military/tournament/TournamentItem.tsx:80
 msgid "Not enough participants"
 msgstr "Per mažai dalyvių"
 
@@ -14391,7 +14394,7 @@ msgid "Nothing while alone."
 msgstr "Dirbant vienam – nieko."
 
 #: src/pages/notifications.tsx:38
-#: src/pages/user/[userId]/settings.tsx:154
+#: src/pages/user/[userId]/settings.tsx:161
 msgid "Notification preferences"
 msgstr "Pranešimų nustatymai"
 
@@ -14720,7 +14723,7 @@ msgstr ""
 msgid "Only while muted"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:330
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:328
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:96
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:476
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
@@ -14796,7 +14799,7 @@ msgstr "Vienu metu atidaryk kelias <0>dėžes</0>"
 msgid "Open round {0}"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:151
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:149
 msgid "Open seat"
 msgstr ""
 
@@ -14833,18 +14836,18 @@ msgstr "Atidaryk savo dėžę!"
 msgid "Open your company's menu."
 msgstr "Atidaryk savo įmonės meniu."
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:316
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:314
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:401
 msgid "Opened"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:321
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:319
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:403
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:469
 msgid "Opening"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:286
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:284
 msgid "Opens itself in <0/>"
 msgstr ""
 
@@ -15066,11 +15069,11 @@ msgid "Part of the WarEra team."
 msgstr "Priklauso WarEra komandai."
 
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:76
-#: src/components/_other/events/EventGiveaway.tsx:82
+#: src/components/_other/giveaway/GiveawayItem.tsx:71
 msgid "Participants"
 msgstr "Dalyviai"
 
-#: src/components/_other/events/EventGiveaway.tsx:105
+#: src/components/_other/giveaway/GiveawayItem.tsx:175
 msgid "Participate"
 msgstr "Dalyvauti"
 
@@ -15113,7 +15116,7 @@ msgstr "Prašymas Įstoti į Partiją Atmestas"
 msgid "Party council election"
 msgstr "Partijos tarybos rinkimai"
 
-#: src/components/_political/election/election.frontConfig.tsx:43
+#: src/components/_political/election/election.frontConfig.tsx:45
 msgid "Party Council election"
 msgstr "Partijos tarybos rinkimai"
 
@@ -15157,7 +15160,7 @@ msgstr "Partijų etiką pakeitė valdymo formos"
 msgid "Party leader election"
 msgstr "Partijos lyderio rinkimai"
 
-#: src/components/_political/election/election.frontConfig.tsx:38
+#: src/components/_political/election/election.frontConfig.tsx:40
 msgid "Party Leader election"
 msgstr "Partijos lyderio rinkimai"
 
@@ -15331,7 +15334,7 @@ msgstr "Išmoka"
 msgid "Payroll"
 msgstr "Atlyginimų fondas"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:516
+#: src/components/_economy/employee/WorkforceSummary.tsx:510
 msgid "Payroll of all your companies, employees and managers, divided by the production it banks."
 msgstr "Visų tavo įmonių, darbuotojų ir vadovų atlyginimų fondas, padalytas iš sukaupiamos gamybos."
 
@@ -15815,7 +15818,7 @@ msgstr "Prezidentas"
 msgid "President of <0/>"
 msgstr "Šalies <0/> prezidentas"
 
-#: src/components/_political/election/election.frontConfig.tsx:23
+#: src/components/_political/election/election.frontConfig.tsx:25
 #: src/components/_political/unrest/UnrestBar.tsx:88
 msgid "Presidential election"
 msgstr "Prezidento rinkimai"
@@ -15953,7 +15956,7 @@ msgstr "Kainos su tavo mokesčiu"
 msgid "Prima Donna"
 msgstr "Primadona"
 
-#: src/components/_political/election/election.frontConfig.tsx:48
+#: src/components/_political/election/election.frontConfig.tsx:51
 msgid "Primary election"
 msgstr "Pirminiai rinkimai"
 
@@ -15985,6 +15988,7 @@ msgstr "Privatus Samdinys"
 msgid "Private Mercenary cap"
 msgstr "Privačių Samdinių riba"
 
+#: src/components/_military/tournament/TournamentItem.tsx:93
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:116
 msgid "Prize"
 msgstr "Prizas"
@@ -16804,7 +16808,7 @@ msgstr "Užsiregistravę MU"
 msgid "Registration closes in"
 msgstr "Registracija baigsis po"
 
-#: src/components/_military/tournament/TournamentItem.tsx:61
+#: src/components/_military/tournament/TournamentItem.tsx:66
 msgid "Registration open"
 msgstr "Registracija atidaryta"
 
@@ -17203,7 +17207,7 @@ msgstr "Atstatyti Įgūdžius"
 msgid "Reset Survivor"
 msgstr "Išgyvenęs Restartą"
 
-#: src/pages/user/[userId]/settings.tsx:149
+#: src/pages/user/[userId]/settings.tsx:156
 msgid "Reset tutorials"
 msgstr "Atkurti mokymus"
 
@@ -17552,7 +17556,7 @@ msgstr "Raundas"
 #. placeholder {0}: auction.roundNumber
 #. placeholder {0}: contract.roundNumber
 #. placeholder {0}: data.currentRound + 1
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:279
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:277
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:261
 #: src/components/_military/mercenaryContract/MercenaryAuctionItem.tsx:232
 #: src/components/_military/mercenaryContract/MercenaryContractItemContent.tsx:129
@@ -18050,7 +18054,7 @@ msgstr "Siųsti <0/> šaliai <1/>"
 msgid "Send a message"
 msgstr "Siųsti žinutę"
 
-#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:47
+#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:39
 msgid "Send a welcome gift"
 msgstr "Siųsti pasveikinimo dovaną"
 
@@ -18182,7 +18186,7 @@ msgstr "Nustatyk profilio nuotrauką"
 msgid "Set your username"
 msgstr "Nustatyk savo naudotojo vardą"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:148
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:143
 msgid "Setting up"
 msgstr ""
 
@@ -18243,11 +18247,11 @@ msgstr "Rodyti visus {0} statymus"
 msgid "Show cards"
 msgstr "Rodyti kortas"
 
-#: src/pages/user/[userId]/settings.tsx:91
+#: src/pages/user/[userId]/settings.tsx:93
 msgid "Show email"
 msgstr "Rodyti el. paštą"
 
-#: src/components/_economy/work/WorkList.tsx:202
+#: src/components/_economy/work/WorkList.tsx:198
 #: src/components/_military/damageRanking/DamageRankingList.tsx:297
 #: src/components/_other/rankingSnapshot/RankingCards.tsx:101
 #: src/components/_user/user/UserDateList.tsx:51
@@ -18810,7 +18814,7 @@ msgstr "Nesikišti"
 msgid "Staying or leaving"
 msgstr "Lieka ar išeina"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:161
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:156
 msgid "Stays as a link if the battle is won and a port is built there."
 msgstr ""
 
@@ -19014,7 +19018,7 @@ msgstr "Rėmėjo planas"
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:127
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:185
 #: src/pages/banned.tsx:100
-#: src/pages/user/[userId]/settings.tsx:167
+#: src/pages/user/[userId]/settings.tsx:174
 msgid "Supporter Plan"
 msgstr "Rėmėjo Planas"
 
@@ -19579,7 +19583,7 @@ msgstr "Darbuotojas"
 msgid "The exorcist says it is very cursed, and leaves quickly."
 msgstr "Egzorcistas pareiškia, kad įrankis labai prakeiktas, ir skubiai pasišalina."
 
-#: src/components/_military/mu/MuTypeKickList.tsx:30
+#: src/components/_military/mu/MuTypeKickList.tsx:32
 msgid "The following members will be kicked because they are temporarily locked out of {typeName} Units."
 msgstr "Šie nariai bus pašalinti, nes jiems laikinai užrakinta prieiga prie tipo „{typeName}“ vienetų."
 
@@ -20293,7 +20297,7 @@ msgid "This no longer applies: someone it was about is gone."
 msgstr "Tai nebeaktualu: vieno iš dalyvių nebėra."
 
 #. placeholder {0}: welcomeGiftConfig.maxGiftsPerNewcomer
-#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:46
+#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:38
 #: src/components/_user/welcomeGift/WelcomeGiftModal.tsx:48
 msgid "This player already received {0} welcome gifts"
 msgstr "Šis žaidėjas jau gavo pasveikinimo dovanų: {0}"
@@ -20527,7 +20531,7 @@ msgstr "Bus tęsinys"
 msgid "To confirm"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:334
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:332
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:405
 msgid "To open"
 msgstr ""
@@ -20628,7 +20632,7 @@ msgstr "Rasta įrankių dėžė"
 msgid "Toolbox per hour"
 msgstr "Įrankių dėžė per valandą"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:553
+#: src/components/_economy/employee/WorkforceSummary.tsx:547
 msgid "Toolboxes per day"
 msgstr "Įrankių dėžės per dieną"
 
@@ -20777,7 +20781,7 @@ msgstr "Iš viso pagal šiandienos kainas"
 #: src/components/_military/battle/ActiveBattlesList.tsx:81
 #: src/components/_military/battle/ActiveBattlesList.tsx:187
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:65
-#: src/components/_other/events/EventTournament.tsx:31
+#: src/components/_other/events/EventTournament.tsx:22
 msgid "Tournament"
 msgstr "Turnyras"
 
@@ -21004,11 +21008,11 @@ msgstr "Debesys rojuje"
 msgid "Try it"
 msgstr "Paragauti"
 
-#: src/pages/user/[userId]/settings.tsx:146
+#: src/pages/user/[userId]/settings.tsx:153
 msgid "Tutorials"
 msgstr "Pamokos"
 
-#: src/pages/user/[userId]/settings.tsx:68
+#: src/pages/user/[userId]/settings.tsx:70
 msgid "Tutorials reseted"
 msgstr "Pamokos nustatytos iš naujo"
 
@@ -21230,7 +21234,7 @@ msgstr "Atnaujinti prioritetą"
 msgid "Update gift"
 msgstr "Atnaujinimo dovana"
 
-#: src/pages/user/[userId]/settings.tsx:100
+#: src/pages/user/[userId]/settings.tsx:102
 msgid "Update infos"
 msgstr "Atnaujinti informaciją"
 
@@ -21403,8 +21407,18 @@ msgstr "Naudotojas atblokuotas"
 msgid "Username"
 msgstr "Vartotojo vardas"
 
+#: src/components/_user/user/UserColorSchemeModal.tsx:11
+#: src/components/_user/user/UserDropdown.tsx:224
+#: src/pages/user/[userId]/settings.tsx:122
+msgid "Username color"
+msgstr ""
+
+#: src/components/_user/user/UserColorSchemeSelector.tsx:35
+msgid "Username color updated"
+msgstr ""
+
 #: src/components/_user/user/UserDropdown.tsx:242
-#: src/pages/user/[userId]/settings.tsx:129
+#: src/pages/user/[userId]/settings.tsx:136
 msgid "Username effect"
 msgstr "Vartotojo vardo efektas"
 
@@ -21420,7 +21434,7 @@ msgstr "Vartotojo vardo efektas atnaujintas"
 msgid "Username effects are a Supporter Plan feature."
 msgstr "Vartotojo vardo efektai yra Rėmėjo Plano funkcija."
 
-#: src/pages/user/[userId]/settings.tsx:122
+#: src/pages/user/[userId]/settings.tsx:129
 msgid "Username font"
 msgstr "Vartotojo vardo šriftas"
 
@@ -22108,6 +22122,8 @@ msgstr "Nugalėtojas"
 msgid "Winner takes"
 msgstr ""
 
+#: src/components/_other/giveaway/GiveawayItem.tsx:78
+#: src/components/_other/giveaway/GiveawayWinnersModal.tsx:15
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:146
 msgid "Winners"
 msgstr "Laimėtojai"
@@ -22188,7 +22204,6 @@ msgid "Won"
 msgstr "Laimėta"
 
 #: src/components/_military/tournament/TournamentHeader.tsx:91
-#: src/components/_other/events/EventTournament.tsx:99
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:197
 msgid "Won by"
 msgstr "Laimėjo"
@@ -22236,7 +22251,7 @@ msgstr "Darbuotojas išėjo"
 msgid "Workers"
 msgstr "Darbininkai"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:385
+#: src/components/_economy/employee/WorkforceSummary.tsx:383
 msgid "Workforce"
 msgstr "Darbo jėga"
 
@@ -22440,8 +22455,8 @@ msgid "You are not a council member of this party"
 msgstr "Nesi šios partijos tarybos narys"
 
 #: src/components/_other/events/EventTournament.tsx:93
-msgid "You are not participating"
-msgstr "Nedalyvauji"
+#~ msgid "You are not participating"
+#~ msgstr "Nedalyvauji"
 
 #: src/components/_economy/manager/ManagerOfferRow.tsx:96
 msgid "You are paid hourly and can resign after 24h."
@@ -23137,7 +23152,7 @@ msgstr "Tavo dabartinės pareigos"
 msgid "Your daily missions have been reset! Complete them to earn rewards."
 msgstr "Tavo dienos misijos buvo atnaujintos! Įvykdyk jas ir gauk apdovanojimų."
 
-#: src/pages/user/[userId]/settings.tsx:77
+#: src/pages/user/[userId]/settings.tsx:79
 msgid "Your email"
 msgstr "Tavo el. paštas"
 
@@ -23283,7 +23298,7 @@ msgstr "Tavo MU užėmė #{rank} vietą! Tavo dalis – inventoriuje."
 msgid "Your MU has <0/> reputation and cannot bid on mercenary contracts. Pay to buy back reputation (once per day)."
 msgstr "Tavo MU turi <0/> reputacijos ir negali dalyvauti samdinių kontraktų aukcionuose. Sumokėk, kad išsipirktum reputaciją (kartą per dieną)."
 
-#: src/components/_other/events/EventMuLeague.tsx:75
+#: src/components/_other/events/EventMuLeague.tsx:66
 msgid "Your MU has no league this week"
 msgstr "Tavo MU šią savaitę lygos neturi"
 
@@ -23406,8 +23421,8 @@ msgid "Your team has been eliminated from the tournament."
 msgstr "Tavo komanda iškrito iš turnyro."
 
 #: src/components/_other/events/EventTournament.tsx:85
-msgid "Your team:"
-msgstr "Tavo komanda:"
+#~ msgid "Your team:"
+#~ msgstr "Tavo komanda:"
 
 #. placeholder {0}: data.ticketRef ?? data.ticketNumber
 #: src/components/_user/notification/notification.frontConfig.tsx:1366

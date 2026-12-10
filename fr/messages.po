@@ -102,12 +102,12 @@ msgid "{0, plural, one {# employee changes company.} other {# employees change c
 msgstr "{0, plural, one {# employé change d'entreprise.} other {# employés changent d'entreprise.}} Leur temps dans l'entreprise recommence."
 
 #. placeholder {0}: data.employeeCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:466
+#: src/components/_economy/employee/WorkforceSummary.tsx:460
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr "{0, plural, one {# employé} other {# employés}}"
 
 #. placeholder {0}: data.managerCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:485
+#: src/components/_economy/employee/WorkforceSummary.tsx:479
 msgid "{0, plural, one {# manager} other {# managers}}"
 msgstr "{0, plural, one {# manager} other {# managers}}"
 
@@ -133,8 +133,6 @@ msgstr "{0, plural, one {# victoire} other {# victoires}}"
 
 #. placeholder {0}: data.count
 #. placeholder {0}: giveaway.count
-#. placeholder {0}: giveaway.winnersQuantity ?? 0
-#: src/components/_other/giveaway/GiveawayItem.tsx:30
 #: src/components/_political/chat/ChatRunningButton.tsx:323
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:174
 msgid "{0, plural, one {# winner} other {# winners}}"
@@ -161,7 +159,7 @@ msgid "{0, plural, one {Unlock # skin} other {Unlock # skins}}"
 msgstr "{0, plural, one {Débloquer # skin} other {Débloquer # skins}}"
 
 #. placeholder {0}: giveaway.winnersQuantity ?? 0
-#: src/components/_other/events/EventGiveaway.tsx:71
+#: src/components/_other/giveaway/GiveawayItem.tsx:52
 msgid "{0, plural, one {x # winner} other {x # winners}}"
 msgstr "{0, plural, one {x # gagnant} other {x # gagnants}}"
 
@@ -275,7 +273,7 @@ msgstr "{0} a rejoint"
 #. placeholder {0}: formatNm(option.seaKm)
 #: src/components/_political/region/AttackFromRegionList.tsx:125
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:62
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:138
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:162
 msgid "{0} NM"
 msgstr ""
 
@@ -2022,12 +2020,12 @@ msgid "{regionLootCount, plural, =1 {Collect the wooden case lying on this regio
 msgstr "{regionLootCount, plural, =1 {Récupère la caisse en bois qui se trouve dans cette région} one {Récupère la caisse en bois qui se trouve dans cette région} other {Récupère les # caisses en bois qui se trouvent dans cette région}}"
 
 #: src/components/_other/events/EventTournament.tsx:80
-msgid "{registeredCount} countries registered"
-msgstr "{registeredCount} pays inscrits"
+#~ msgid "{registeredCount} countries registered"
+#~ msgstr "{registeredCount} pays inscrits"
 
 #: src/components/_other/events/EventTournament.tsx:78
-msgid "{registeredCount} MUs registered"
-msgstr "{registeredCount} UM inscrites"
+#~ msgid "{registeredCount} MUs registered"
+#~ msgstr "{registeredCount} UM inscrites"
 
 #: src/components/_military/battle/BattleTimeline.tsx:83
 msgid "{roundsToWin} Rounds to win "
@@ -2326,8 +2324,8 @@ msgstr "/{max, plural, one {# emplacement} other {# emplacements}}"
 #: src/components/_economy/employee/EstimatedProfit.tsx:204
 #: src/components/_economy/employee/EstimatedProfit.tsx:397
 #: src/components/_economy/employee/EstimatedProfit.tsx:427
-#: src/components/_economy/employee/WorkforceSummary.tsx:539
-#: src/components/_economy/employee/WorkforceSummary.tsx:565
+#: src/components/_economy/employee/WorkforceSummary.tsx:533
+#: src/components/_economy/employee/WorkforceSummary.tsx:559
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
 #: src/components/_political/government/Government.tsx:306
 #: src/components/_political/stateArmy/StateArmyList.tsx:88
@@ -4345,9 +4343,8 @@ msgstr "Activer"
 #: src/components/_military/battle/BattlesHeader.tsx:27
 #: src/components/_military/mercenaryContract/MercenaryAuctionList.tsx:144
 #: src/components/_military/mercenaryContract/MercenaryContractList.tsx:85
+#: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:47
-#: src/components/_other/events/EventGiveaway.tsx:48
-#: src/components/_other/events/EventTournament.tsx:131
 #: src/pages/banned.tsx:96
 #: src/utils/translations.tsx:313
 msgid "Active"
@@ -4893,7 +4890,7 @@ msgstr "Jeton API régénéré"
 msgid "API token revoked"
 msgstr "Jeton API révoqué"
 
-#: src/pages/user/[userId]/settings.tsx:160
+#: src/pages/user/[userId]/settings.tsx:167
 msgid "API Tokens"
 msgstr "Jetons API"
 
@@ -4905,7 +4902,7 @@ msgstr "Les jetons API permettent aux applications externes d'accéder à l'API 
 msgid "App pattern"
 msgstr "Motif de l'application"
 
-#: src/pages/user/[userId]/settings.tsx:138
+#: src/pages/user/[userId]/settings.tsx:145
 msgid "App settings"
 msgstr "Paramètres de l'application"
 
@@ -4917,7 +4914,7 @@ msgstr ""
 msgid "Appeal to their loyalty"
 msgstr "Fais appel à leur loyauté"
 
-#: src/pages/user/[userId]/settings.tsx:108
+#: src/pages/user/[userId]/settings.tsx:110
 msgid "Appearance"
 msgstr "Apparence"
 
@@ -6078,7 +6075,7 @@ msgstr "Ne peut pas envoyer de l'argent aux autres pays"
 msgid "Can't sign defensive pacts"
 msgstr "Ne peut pas signer de pactes de défense"
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:229
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:227
 #: src/components/_military/order/BattleOrderList.tsx:210
 #: src/components/_political/election/CandidateFormModal.tsx:79
 #: src/components/_political/election/CongressPartyRegisterModal.tsx:73
@@ -6114,7 +6111,7 @@ msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:175
 #: src/components/_military/mercenaryContract/MercenaryContractModal.tsx:142
-#: src/components/_other/events/EventTournament.tsx:139
+#: src/components/_military/tournament/TournamentItem.tsx:81
 #: src/utils/translations.tsx:308
 msgid "Cancelled"
 msgstr "Résilié"
@@ -6198,7 +6195,7 @@ msgstr "Carottes"
 msgid "Case"
 msgstr "Caisse"
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:104
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:102
 #: src/components/_economy/caseBattle/CreateCaseBattleModal.tsx:59
 #: src/components/_economy/transaction/TransactionList.tsx:98
 #: src/components/_political/chat/ConversationDropdown.tsx:248
@@ -6429,8 +6426,8 @@ msgid "Choose"
 msgstr "Choisir"
 
 #: src/components/_user/user/UserColorSchemeModal.tsx:11
-msgid "Choose Color Scheme"
-msgstr "Choisir la palette de couleurs"
+#~ msgid "Choose Color Scheme"
+#~ msgstr "Choisir la palette de couleurs"
 
 #: src/components/_user/user/UserFontModal.tsx:11
 msgid "Choose Font"
@@ -6449,7 +6446,6 @@ msgid "Christmas"
 msgstr "Noël"
 
 #: src/components/_other/seasonalEvent/EventBanner.tsx:59
-#: src/components/_other/seasonalEvent/EventShopPanel.tsx:37
 msgid "Christmas event"
 msgstr "Événement de Noël"
 
@@ -6617,8 +6613,8 @@ msgstr "Climat"
 msgid "Climber"
 msgstr "Ambitieux"
 
-#: ../__ui/src/components/Modal/Modal.tsx:341
-#: ../__ui/src/components/Window/WindowHeader.tsx:155
+#: ../__ui/src/components/Modal/Modal.tsx:345
+#: ../__ui/src/components/Window/WindowHeader.tsx:175
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:346
 #: src/components/_political/map/MapMenu.tsx:240
@@ -6702,14 +6698,14 @@ msgstr "Colonel"
 
 #: src/components/_user/user/UserDropdown.tsx:224
 #: src/pages/user/[userId]/settings.tsx:114
-msgid "Color scheme"
-msgstr "Palette de couleurs"
+#~ msgid "Color scheme"
+#~ msgstr "Palette de couleurs"
 
 #: src/components/_user/user/UserColorSchemeSelector.tsx:39
-msgid "Color scheme updated"
-msgstr "Palette de couleurs mise à jour"
+#~ msgid "Color scheme updated"
+#~ msgstr "Palette de couleurs mise à jour"
 
-#: src/components/_user/user/UserColorSchemeSelector.tsx:64
+#: src/components/_user/user/UserColorSchemeSelector.tsx:123
 msgid "Color schemes are a Supporter Plan feature."
 msgstr "Les jeux de couleurs sont une fonctionnalité du plan Supporter."
 
@@ -6928,8 +6924,8 @@ msgstr "Félicitations! Ton équipe <0/> a gagné le tournoi <1/>!"
 msgid "Congratulations! Your team won the tournament!"
 msgstr "Félicitations! Ton équipe a remporté le tournoi!"
 
-#: src/components/_political/election/election.frontConfig.tsx:28
-#: src/components/_political/election/election.frontConfig.tsx:33
+#: src/components/_political/election/election.frontConfig.tsx:30
+#: src/components/_political/election/election.frontConfig.tsx:35
 msgid "Congress election"
 msgstr "Élections législatives"
 
@@ -7224,7 +7220,6 @@ msgstr "Pays"
 #: src/components/_layout/MoreButtonNav.tsx:129
 #: src/components/_military/battle/ActiveBattlesList.tsx:145
 #: src/components/_military/tournament/TournamentHeader.tsx:55
-#: src/components/_military/tournament/TournamentItem.tsx:57
 #: src/components/_political/country/CountryHeader.tsx:83
 #: src/components/_political/map/MapMenu.tsx:404
 #: src/components/_political/message/entityLink.frontConfig.tsx:35
@@ -7661,7 +7656,7 @@ msgstr "T'as trop de chance"
 msgid "Danger"
 msgstr ""
 
-#: src/pages/user/[userId]/settings.tsx:185
+#: src/pages/user/[userId]/settings.tsx:192
 msgid "Danger zone"
 msgstr "Zone de danger"
 
@@ -7843,6 +7838,7 @@ msgstr "Pioche Coupe profonde"
 msgid "Deeply disappointed, but still here."
 msgstr "Profondément déçu, mais toujours là."
 
+#: src/components/_other/shop/ColorSchemeSelector.tsx:32
 #: src/components/_other/shop/SkinCollectionModal.tsx:356
 #: src/components/_other/shop/SkinCollectionModal.tsx:373
 msgid "Default"
@@ -7921,7 +7917,7 @@ msgid "Delete"
 msgstr "Supprimer"
 
 #: src/pages/banned.tsx:211
-#: src/pages/user/[userId]/settings.tsx:188
+#: src/pages/user/[userId]/settings.tsx:195
 msgid "Delete account"
 msgstr "Supprimer le compte"
 
@@ -8595,7 +8591,7 @@ msgstr "Élection terminée"
 msgid "Election vote open"
 msgstr "Le vote est ouvert"
 
-#: src/components/_other/events/EventElections.tsx:23
+#: src/components/_other/events/EventElections.tsx:19
 #: src/components/_political/country/CountryHeader.tsx:135
 #: src/pages/country/[countryId]/elections.tsx:28
 #: src/pages/country/[countryId]/index.tsx:269
@@ -8843,7 +8839,7 @@ msgstr "Entrer l'ID de l'article"
 msgid "Enter the code we sent to your email."
 msgstr "Entre le code que nous t'avons envoyé par e-mail."
 
-#: src/components/_other/events/EventGiveaway.tsx:95
+#: src/components/_other/giveaway/GiveawayItem.tsx:163
 msgid "Entered"
 msgstr "A pris part"
 
@@ -8919,7 +8915,7 @@ msgstr "Recette quotidienne estimée"
 msgid "Estimated daily income"
 msgstr "Recette quotidienne estimée"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:555
+#: src/components/_economy/employee/WorkforceSummary.tsx:549
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "Estimé à partir de la Chance de tes employés, sur les heures qui génèrent de la production."
 
@@ -9945,7 +9941,7 @@ msgstr "Leur donner deux jours de congé"
 msgid "Give your token a descriptive name so you can identify it later."
 msgstr "Donnes à ton jeton un nom descriptif pour l'identifier plus tard."
 
-#: src/components/_other/events/EventGiveaway.tsx:61
+#: src/components/_other/events/EventGiveaway.tsx:28
 #: src/components/_political/chat/ConversationDropdown.tsx:256
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:108
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:129
@@ -9957,7 +9953,7 @@ msgstr "Tirage au sort"
 msgid "Giveaway ended"
 msgstr "Tirage au sort terminé"
 
-#: src/components/_other/events/EventGiveaway.tsx:34
+#: src/components/_other/giveaway/GiveawayItem.tsx:132
 msgid "Giveaway entered"
 msgstr "Inscrit au tirage au sort"
 
@@ -10503,7 +10499,7 @@ msgstr "Salut tout le monde!"
 msgid "Hide cards"
 msgstr "Cacher les cartes"
 
-#: src/pages/user/[userId]/settings.tsx:91
+#: src/pages/user/[userId]/settings.tsx:93
 msgid "Hide email"
 msgstr "Cacher l'e-mail"
 
@@ -10936,6 +10932,14 @@ msgstr "Les violations intentionnelles ou répétées de cette politique entraî
 msgid "Interface"
 msgstr "Interface"
 
+#: src/pages/user/[userId]/settings.tsx:115
+msgid "Interface color"
+msgstr ""
+
+#: src/components/_user/user/UserColorSchemeSelector.tsx:64
+msgid "Interface color updated"
+msgstr ""
+
 #: src/components/_political/unrest/UnrestBar.tsx:28
 msgid "Internal tension in the country, raised or lowered by its citizens."
 msgstr "Tension interne au pays, accrue ou atténuée par ses citoyens."
@@ -10944,8 +10948,8 @@ msgstr "Tension interne au pays, accrue ou atténuée par ses citoyens."
 msgid "Interview him"
 msgstr "L'interroger"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:160
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:164
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:155
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:159
 msgid "Invasion"
 msgstr ""
 
@@ -11180,7 +11184,7 @@ msgstr "Marché de l'emploi"
 msgid "Jobs"
 msgstr "Emplois"
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:254
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:252
 msgid "Join"
 msgstr ""
 
@@ -11196,7 +11200,7 @@ msgstr "Rejoindre une unité militaire"
 msgid "Join a military unit to take part"
 msgstr "Rejoins une unité militaire pour y prendre part"
 
-#: src/components/_other/events/EventMuLeague.tsx:60
+#: src/components/_other/events/EventMuLeague.tsx:51
 msgid "Join a Military Unit to take part"
 msgstr "Rejoins une unité militaire pour y prendre part"
 
@@ -11656,7 +11660,7 @@ msgstr "Des tracts tombés du ciel"
 #: src/components/_military/mu/MuHeader.tsx:114
 #: src/components/_military/mu/MuHeader.tsx:180
 #: src/components/_military/mu/MuTooltip.tsx:93
-#: src/components/_other/events/EventLeague.tsx:45
+#: src/components/_other/events/EventLeague.tsx:42
 #: src/components/_user/league/LeagueTopInfoCard.tsx:69
 #: src/components/_user/user/UserHeader.tsx:232
 #: src/components/_user/user/UserHeader.tsx:331
@@ -11667,7 +11671,7 @@ msgstr "Ligue"
 msgid "League Champion"
 msgstr "Champion de la ligue"
 
-#: src/components/_other/events/EventLeague.tsx:69
+#: src/components/_other/events/EventLeague.tsx:60
 msgid "Leagues are being drawn"
 msgstr "Les ligues sont en train d'être constituées"
 
@@ -12251,7 +12255,7 @@ msgid "Manage or cancel"
 msgstr ""
 
 #: src/components/_user/premium/PremiumActions.tsx:75
-#: src/pages/user/[userId]/settings.tsx:174
+#: src/pages/user/[userId]/settings.tsx:181
 msgid "Manage Subscription"
 msgstr "Gérer l'abonnement"
 
@@ -13137,7 +13141,6 @@ msgstr "Déménager ton domicile vers une autre région coûte <0>{homeMoveConcr
 
 #: src/components/_layout/LayoutMenu.tsx:168
 #: src/components/_military/tournament/TournamentHeader.tsx:55
-#: src/components/_military/tournament/TournamentItem.tsx:57
 #: src/components/_political/message/entityLink.frontConfig.tsx:34
 #: src/components/_user/user/UserTooltip.tsx:167
 msgid "MU"
@@ -13161,7 +13164,7 @@ msgstr "Don à une UM reçu"
 #: src/components/_layout/layoutInfos.frontConfig.tsx:60
 #: src/components/_military/muLeague/MuLeagueTopInfoCard.tsx:118
 #: src/components/_military/muLeague/MuLeagueTopInfoCard.tsx:136
-#: src/components/_other/events/EventMuLeague.tsx:48
+#: src/components/_other/events/EventMuLeague.tsx:45
 #: src/components/_political/chat/ConversationName.tsx:146
 #: src/components/_user/notification/notification.frontConfig.tsx:2655
 #: src/pages/mu/[muId]/league.tsx:19
@@ -14136,7 +14139,7 @@ msgstr ""
 msgid "No weapons or equipment to dismantle"
 msgstr "Aucunes armes ou équipement à démanteler"
 
-#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:44
+#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:36
 #: src/components/_user/welcomeGift/WelcomeGiftModal.tsx:49
 msgid "No welcome gifts left today"
 msgstr "Aucun cadeaux de bienvenue restants aujourd'hui"
@@ -14297,7 +14300,7 @@ msgstr "Pas d'anglais dans le chat global"
 msgid "Not enough paper for the daily maintenance: alliance damage bonuses are off until it pays."
 msgstr "Pas assez de papier pour l'entretien quotidien: les bonus de dégâts d'alliance sont désactivés jusqu'à ce que la situation soit régularisée."
 
-#: src/components/_other/events/EventTournament.tsx:96
+#: src/components/_military/tournament/TournamentItem.tsx:80
 msgid "Not enough participants"
 msgstr "Pas assez de participants"
 
@@ -14391,7 +14394,7 @@ msgid "Nothing while alone."
 msgstr "Rien quand on est seul."
 
 #: src/pages/notifications.tsx:38
-#: src/pages/user/[userId]/settings.tsx:154
+#: src/pages/user/[userId]/settings.tsx:161
 msgid "Notification preferences"
 msgstr "Préférences de notification"
 
@@ -14720,7 +14723,7 @@ msgstr ""
 msgid "Only while muted"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:330
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:328
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:96
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:476
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
@@ -14796,7 +14799,7 @@ msgstr "Ouvrir plusieurs <0>Caisses</0> en même temps"
 msgid "Open round {0}"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:151
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:149
 msgid "Open seat"
 msgstr ""
 
@@ -14833,18 +14836,18 @@ msgstr "Ouvre ta caisse!"
 msgid "Open your company's menu."
 msgstr "Ouvre le menu de ton entreprise."
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:316
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:314
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:401
 msgid "Opened"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:321
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:319
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:403
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:469
 msgid "Opening"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:286
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:284
 msgid "Opens itself in <0/>"
 msgstr ""
 
@@ -15066,11 +15069,11 @@ msgid "Part of the WarEra team."
 msgstr "Membre de l’équipe WarEra."
 
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:76
-#: src/components/_other/events/EventGiveaway.tsx:82
+#: src/components/_other/giveaway/GiveawayItem.tsx:71
 msgid "Participants"
 msgstr "Participants"
 
-#: src/components/_other/events/EventGiveaway.tsx:105
+#: src/components/_other/giveaway/GiveawayItem.tsx:175
 msgid "Participate"
 msgstr "Participer"
 
@@ -15113,7 +15116,7 @@ msgstr "Candidature au parti rejetée"
 msgid "Party council election"
 msgstr "Élection du conseil du parti"
 
-#: src/components/_political/election/election.frontConfig.tsx:43
+#: src/components/_political/election/election.frontConfig.tsx:45
 msgid "Party Council election"
 msgstr "Élection du conseil du parti"
 
@@ -15157,7 +15160,7 @@ msgstr "Les éthiques de parti ont été remplacées par des régimes politiques
 msgid "Party leader election"
 msgstr "Élection du chef de parti"
 
-#: src/components/_political/election/election.frontConfig.tsx:38
+#: src/components/_political/election/election.frontConfig.tsx:40
 msgid "Party Leader election"
 msgstr "Élections de chef de parti"
 
@@ -15331,7 +15334,7 @@ msgstr "Paiement"
 msgid "Payroll"
 msgstr "Paie"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:516
+#: src/components/_economy/employee/WorkforceSummary.tsx:510
 msgid "Payroll of all your companies, employees and managers, divided by the production it banks."
 msgstr "Masse salariale de l’ensemble de vos entreprises, employés et cadres, rapportée à la production qu’elle génère."
 
@@ -15815,7 +15818,7 @@ msgstr "Président"
 msgid "President of <0/>"
 msgstr "Président de <0/>"
 
-#: src/components/_political/election/election.frontConfig.tsx:23
+#: src/components/_political/election/election.frontConfig.tsx:25
 #: src/components/_political/unrest/UnrestBar.tsx:88
 msgid "Presidential election"
 msgstr "Élections présidentielles"
@@ -15953,7 +15956,7 @@ msgstr "Les prix incluent les taxes"
 msgid "Prima Donna"
 msgstr "Diva"
 
-#: src/components/_political/election/election.frontConfig.tsx:48
+#: src/components/_political/election/election.frontConfig.tsx:51
 msgid "Primary election"
 msgstr "Élections primaires"
 
@@ -15985,6 +15988,7 @@ msgstr "Mercenariat privé"
 msgid "Private Mercenary cap"
 msgstr "Limite de Mercenariat privé"
 
+#: src/components/_military/tournament/TournamentItem.tsx:93
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:116
 msgid "Prize"
 msgstr "Prix"
@@ -16804,7 +16808,7 @@ msgstr "UM inscrites"
 msgid "Registration closes in"
 msgstr "Inscription fermée dans"
 
-#: src/components/_military/tournament/TournamentItem.tsx:61
+#: src/components/_military/tournament/TournamentItem.tsx:66
 msgid "Registration open"
 msgstr "Inscription ouverte"
 
@@ -17203,7 +17207,7 @@ msgstr "Réinitialiser les compétences"
 msgid "Reset Survivor"
 msgstr "Survivant du Reset"
 
-#: src/pages/user/[userId]/settings.tsx:149
+#: src/pages/user/[userId]/settings.tsx:156
 msgid "Reset tutorials"
 msgstr "Réinitialiser les tutoriels"
 
@@ -17552,7 +17556,7 @@ msgstr "Manche"
 #. placeholder {0}: auction.roundNumber
 #. placeholder {0}: contract.roundNumber
 #. placeholder {0}: data.currentRound + 1
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:279
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:277
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:261
 #: src/components/_military/mercenaryContract/MercenaryAuctionItem.tsx:232
 #: src/components/_military/mercenaryContract/MercenaryContractItemContent.tsx:129
@@ -18050,7 +18054,7 @@ msgstr "Envoyer <0/> à <1/>"
 msgid "Send a message"
 msgstr "Envoyer un message"
 
-#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:47
+#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:39
 msgid "Send a welcome gift"
 msgstr "Envoyer un cadeau de bienvenue"
 
@@ -18182,7 +18186,7 @@ msgstr "Paramétrer ton image de profil"
 msgid "Set your username"
 msgstr "Paramétrer ton nom d'utilisateur"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:148
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:143
 msgid "Setting up"
 msgstr ""
 
@@ -18243,11 +18247,11 @@ msgstr "Afficher toutes les {0} offres"
 msgid "Show cards"
 msgstr "Montrer les cartes"
 
-#: src/pages/user/[userId]/settings.tsx:91
+#: src/pages/user/[userId]/settings.tsx:93
 msgid "Show email"
 msgstr "Afficher l’e-mail"
 
-#: src/components/_economy/work/WorkList.tsx:202
+#: src/components/_economy/work/WorkList.tsx:198
 #: src/components/_military/damageRanking/DamageRankingList.tsx:297
 #: src/components/_other/rankingSnapshot/RankingCards.tsx:101
 #: src/components/_user/user/UserDateList.tsx:51
@@ -18810,7 +18814,7 @@ msgstr "Ne pas s'en mêler"
 msgid "Staying or leaving"
 msgstr "Rester ou partir"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:161
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:156
 msgid "Stays as a link if the battle is won and a port is built there."
 msgstr ""
 
@@ -19014,7 +19018,7 @@ msgstr "Plan Supporter"
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:127
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:185
 #: src/pages/banned.tsx:100
-#: src/pages/user/[userId]/settings.tsx:167
+#: src/pages/user/[userId]/settings.tsx:174
 msgid "Supporter Plan"
 msgstr "Plan Supporter"
 
@@ -19579,7 +19583,7 @@ msgstr "L'employé"
 msgid "The exorcist says it is very cursed, and leaves quickly."
 msgstr "L’exorciste affirme que c’est très maudit, et s’en va rapidement."
 
-#: src/components/_military/mu/MuTypeKickList.tsx:30
+#: src/components/_military/mu/MuTypeKickList.tsx:32
 msgid "The following members will be kicked because they are temporarily locked out of {typeName} Units."
 msgstr "Les membres suivants seront exclus car ils n’ont plus accès, de manière temporaire, aux unités de {typeName}."
 
@@ -20293,7 +20297,7 @@ msgid "This no longer applies: someone it was about is gone."
 msgstr "Cela ne s’applique plus : la personne concernée n’est plus là."
 
 #. placeholder {0}: welcomeGiftConfig.maxGiftsPerNewcomer
-#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:46
+#: src/components/_user/welcomeGift/WelcomeGiftButton.tsx:38
 #: src/components/_user/welcomeGift/WelcomeGiftModal.tsx:48
 msgid "This player already received {0} welcome gifts"
 msgstr "Ce joueur a déjà reçu {0} cadeaux de bienvenue"
@@ -20527,7 +20531,7 @@ msgstr "À suivre"
 msgid "To confirm"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleCard.tsx:334
+#: src/components/_economy/caseBattle/CaseBattleCard.tsx:332
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:405
 msgid "To open"
 msgstr ""
@@ -20628,7 +20632,7 @@ msgstr "Boîte à outils trouvée"
 msgid "Toolbox per hour"
 msgstr "Boîte à outils par heure"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:553
+#: src/components/_economy/employee/WorkforceSummary.tsx:547
 msgid "Toolboxes per day"
 msgstr "Boîtes à outils par jour"
 
@@ -20777,7 +20781,7 @@ msgstr "Total, aux prix d'aujourd'hui"
 #: src/components/_military/battle/ActiveBattlesList.tsx:81
 #: src/components/_military/battle/ActiveBattlesList.tsx:187
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:65
-#: src/components/_other/events/EventTournament.tsx:31
+#: src/components/_other/events/EventTournament.tsx:22
 msgid "Tournament"
 msgstr "Tournoi"
 
@@ -21004,11 +21008,11 @@ msgstr "Des ennuis au paradis"
 msgid "Try it"
 msgstr "L'essayer"
 
-#: src/pages/user/[userId]/settings.tsx:146
+#: src/pages/user/[userId]/settings.tsx:153
 msgid "Tutorials"
 msgstr "Tutoriels"
 
-#: src/pages/user/[userId]/settings.tsx:68
+#: src/pages/user/[userId]/settings.tsx:70
 msgid "Tutorials reseted"
 msgstr "Tutoriels réinitialisés"
 
@@ -21230,7 +21234,7 @@ msgstr "Mettre à jour la priorité"
 msgid "Update gift"
 msgstr "Mettre à jour les cadeaux"
 
-#: src/pages/user/[userId]/settings.tsx:100
+#: src/pages/user/[userId]/settings.tsx:102
 msgid "Update infos"
 msgstr "Mettre à jour les infos"
 
@@ -21403,8 +21407,18 @@ msgstr "Utilisateur débloqué"
 msgid "Username"
 msgstr "Nom d'utilisateur"
 
+#: src/components/_user/user/UserColorSchemeModal.tsx:11
+#: src/components/_user/user/UserDropdown.tsx:224
+#: src/pages/user/[userId]/settings.tsx:122
+msgid "Username color"
+msgstr ""
+
+#: src/components/_user/user/UserColorSchemeSelector.tsx:35
+msgid "Username color updated"
+msgstr ""
+
 #: src/components/_user/user/UserDropdown.tsx:242
-#: src/pages/user/[userId]/settings.tsx:129
+#: src/pages/user/[userId]/settings.tsx:136
 msgid "Username effect"
 msgstr "Effet du nom d'utilisateur"
 
@@ -21420,7 +21434,7 @@ msgstr "Effet du nom d'utilisateur mis à jour"
 msgid "Username effects are a Supporter Plan feature."
 msgstr "Les effets du nom d'utilisateur sont une fonctionnalité du plan Supporter"
 
-#: src/pages/user/[userId]/settings.tsx:122
+#: src/pages/user/[userId]/settings.tsx:129
 msgid "Username font"
 msgstr "Police du nom d'utilisateur"
 
@@ -22108,6 +22122,8 @@ msgstr "Vainqueur"
 msgid "Winner takes"
 msgstr ""
 
+#: src/components/_other/giveaway/GiveawayItem.tsx:78
+#: src/components/_other/giveaway/GiveawayWinnersModal.tsx:15
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:146
 msgid "Winners"
 msgstr "Gagnants"
@@ -22188,7 +22204,6 @@ msgid "Won"
 msgstr "Gagné"
 
 #: src/components/_military/tournament/TournamentHeader.tsx:91
-#: src/components/_other/events/EventTournament.tsx:99
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:197
 msgid "Won by"
 msgstr "Gagné par"
@@ -22236,7 +22251,7 @@ msgstr "Travailleur parti"
 msgid "Workers"
 msgstr "Employés"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:385
+#: src/components/_economy/employee/WorkforceSummary.tsx:383
 msgid "Workforce"
 msgstr "Force de travail"
 
@@ -22440,8 +22455,8 @@ msgid "You are not a council member of this party"
 msgstr "Tu n'es pas membre du conseil de ce parti"
 
 #: src/components/_other/events/EventTournament.tsx:93
-msgid "You are not participating"
-msgstr "Tu ne participes pas"
+#~ msgid "You are not participating"
+#~ msgstr "Tu ne participes pas"
 
 #: src/components/_economy/manager/ManagerOfferRow.tsx:96
 msgid "You are paid hourly and can resign after 24h."
@@ -23137,7 +23152,7 @@ msgstr "Ton poste actuel"
 msgid "Your daily missions have been reset! Complete them to earn rewards."
 msgstr "Tes missions quotidiennes ont été réinitialisées! Complète-les pour gagner des récompenses."
 
-#: src/pages/user/[userId]/settings.tsx:77
+#: src/pages/user/[userId]/settings.tsx:79
 msgid "Your email"
 msgstr "Ton e-mail"
 
@@ -23283,7 +23298,7 @@ msgstr "Ton UM a terminé #{rank}! Ta part est dans ton inventaire."
 msgid "Your MU has <0/> reputation and cannot bid on mercenary contracts. Pay to buy back reputation (once per day)."
 msgstr "Ton UM a <0/> réputation et ne peut pas faire d'enchères sur les contrats de mercenaires. Payes pour racheter la réputation (une fois par jour)."
 
-#: src/components/_other/events/EventMuLeague.tsx:75
+#: src/components/_other/events/EventMuLeague.tsx:66
 msgid "Your MU has no league this week"
 msgstr "Ta UM n'a pas de ligue cette semaine."
 
@@ -23406,8 +23421,8 @@ msgid "Your team has been eliminated from the tournament."
 msgstr "Ton équipe a été éliminée du tournoi."
 
 #: src/components/_other/events/EventTournament.tsx:85
-msgid "Your team:"
-msgstr "Ton équipe:"
+#~ msgid "Your team:"
+#~ msgstr "Ton équipe:"
 
 #. placeholder {0}: data.ticketRef ?? data.ticketNumber
 #: src/components/_user/notification/notification.frontConfig.tsx:1366
