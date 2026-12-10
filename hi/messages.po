@@ -270,20 +270,13 @@ msgstr "{0} आपके फैसले का इंतज़ार कर र
 msgid "{0} joined"
 msgstr "{0} शामिल हुआ"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:123
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:62
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:132
-#~ msgid "{0} km"
-#~ msgstr ""
-
 #. placeholder {0}: formatNm(link.km)
 #. placeholder {0}: formatNm(option.km)
 #. placeholder {0}: formatNm(option.seaKm)
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:124
 #: src/components/_political/region/AttackFromRegionList.tsx:125
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:62
 #: src/components/_political/seaLink/RegionSeaLinks.tsx:138
-msgid "{0} nm"
+msgid "{0} NM"
 msgstr ""
 
 #. placeholder {0}: data.giftsLeftToday
@@ -318,24 +311,21 @@ msgstr "{0} अंक"
 msgid "{0} rounds are needed to win the battle."
 msgstr "युद्ध जीतने के लिए {0} राउंड आवश्यक हैं।"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:61
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:129
-#~ msgid "{0} sea tiles"
-#~ msgstr ""
-
 #. placeholder {0}: moneyPercent(effects.strategicResourceIncomeMultiplier)
 #: src/components/_political/govType/govType.frontConfig.tsx:211
 msgid "{0} strategic resource income"
 msgstr "{0} रणनीतिक संसाधनों से होने वाली आय"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:121
-#~ msgid "{0} tiles"
-#~ msgstr ""
-
 #. placeholder {0}: itemName(rarity)
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:244
 msgid "{0} tool"
 msgstr "{0} टूल"
+
+#. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
+#. placeholder {1}: formatNumber(levelConfig.stats.seaRangeNm ?? 0)
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:124
+msgid "{0} x {1} NM"
+msgstr ""
 
 #. placeholder {0}: user.data?.username
 #: src/pages/user/[userId]/companies.tsx:45
@@ -2076,10 +2066,6 @@ msgstr ""
 msgid "{statMin}-{statMax} stat points, {potentialMin}-{potentialMax} trainings"
 msgstr ""
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:130
-#~ msgid "{tiles} sea tiles"
-#~ msgstr ""
-
 #: src/components/_social/poll/PollCard.tsx:339
 msgid "{timeLeft} left"
 msgstr "{timeLeft} बचा है"
@@ -3124,7 +3110,7 @@ msgid "<0>{0}</0> returned to <1/>."
 msgstr "<0>{0}</0> <1/> को वापस कर दिया गया।"
 
 #. placeholder {0}: levelConfig.stats.maxProduction
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:145
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:148
 msgid "<0>{0}</0> Storage capacity"
 msgstr "<0>{0}</0> भंडारण क्षमता"
 
@@ -4299,7 +4285,6 @@ msgid "Accept a defensive pact with <0/>"
 msgstr "<0/> के साथ रक्षा समझौते को स्वीकार करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:337
-#: src/components/_political/law/lawNames.tsx:41
 msgid "Accept defensive pact"
 msgstr "रक्षा समझौते को स्वीकार करें"
 
@@ -4312,7 +4297,6 @@ msgid "Accept or reject a region buy offer"
 msgstr "क्षेत्र खरीद प्रस्ताव को स्वीकार या अस्वीकार करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:120
-#: src/components/_political/law/lawNames.tsx:13
 msgid "Accept peace"
 msgstr "शांति स्वीकार करें"
 
@@ -4476,7 +4460,7 @@ msgid "Add User"
 msgstr "उपयोगकर्ता जोड़ें"
 
 #: src/components/_political/law/Law.tsx:111
-#: src/components/_political/law/LawFormModal.tsx:464
+#: src/components/_political/law/LawFormModal.tsx:463
 #: src/components/_political/partyMotion/PartyMotion.tsx:116
 #: src/components/_political/partyMotion/PartyMotionFormModal.tsx:191
 msgid "Additional cost"
@@ -4724,8 +4708,8 @@ msgstr "गठबंधन कानून"
 msgid "Alliance maintenance"
 msgstr "गठबंधन का रखरखाव"
 
+#: src/components/_political/law/LawFormModal.tsx:264
 #: src/components/_political/law/LawFormModal.tsx:265
-#: src/components/_political/law/LawFormModal.tsx:266
 msgid "Alliance name"
 msgstr "गठबंधन का नाम"
 
@@ -4789,8 +4773,8 @@ msgstr "एम्ब्रोसिया पैन"
 msgid "Ammo"
 msgstr "गोला-बारूद"
 
+#: src/components/_political/law/LawFormModal.tsx:328
 #: src/components/_political/law/LawFormModal.tsx:329
-#: src/components/_political/law/LawFormModal.tsx:330
 #: src/components/_user/welcomeGift/WelcomeGiftModal.tsx:144
 msgid "Amount"
 msgstr "मात्रा"
@@ -5090,7 +5074,7 @@ msgstr "कवच"
 msgid "Article"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:306
+#: src/components/_political/law/LawFormModal.tsx:305
 msgid "Article ID"
 msgstr "लेख आईडी"
 
@@ -5306,14 +5290,9 @@ msgstr "निरंकुशतंत्र"
 #: src/components/_economy/company/CompanyProduce.tsx:118
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:309
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:130
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:133
 msgid "Automated engine"
 msgstr "स्वचालित इंजन"
-
-#: src/components/_economy/work/WorkChart.tsx:309
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:130
-#~ msgid "Automated Engine"
-#~ msgstr "स्वचालित इंजन"
 
 #: src/components/_economy/employee/employee.frontConfig.tsx:613
 msgid "Automated engine output x2 when working alone"
@@ -5612,10 +5591,6 @@ msgstr "{premiumMaxPresets} तक स्किल प्रीसेट से�
 msgid "Become the manager of another player's company"
 msgstr "किसी दूसरे खिलाड़ी की कंपनी के मैनेजर बनें"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:161
-#~ msgid "Becomes a link if the battle is won."
-#~ msgstr ""
-
 #: src/components/_economy/employee/WorkforceReorganize.tsx:724
 msgid "Before /day"
 msgstr "पहले /दिन"
@@ -5828,12 +5803,11 @@ msgid "Bread"
 msgstr "रोटी"
 
 #: src/components/_political/law/law.frontConfig.tsx:365
-#: src/components/_political/law/lawNames.tsx:42
 msgid "Break defensive pact"
 msgstr "रक्षा समझौता तोड़ें"
 
 #: src/components/_economy/company/CompanyTags.tsx:180
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:191
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:194
 msgid "Break room"
 msgstr "विश्राम कक्ष"
 
@@ -6313,7 +6287,6 @@ msgstr "{taxName} को <0/> में बदलें"
 msgid "Change a country tax"
 msgstr "देश का कर बदलें"
 
-#: src/components/_political/alliance/alliance.frontConfig.tsx:19
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:159
 msgid "Change color"
 msgstr "रंग बदलें"
@@ -6345,7 +6318,6 @@ msgid "Change production"
 msgstr "उत्पादन बदलें"
 
 #: src/components/_political/law/law.frontConfig.tsx:89
-#: src/components/_political/law/lawNames.tsx:12
 msgid "Change tax"
 msgstr "कर बदलें"
 
@@ -6585,10 +6557,6 @@ msgstr "प्राप्त किया गया"
 #: src/components/_user/milestone/MilestoneTiersModal.tsx:143
 msgid "Claimed so far"
 msgstr "अब तक क्लेम किया गया"
-
-#: src/components/_user/user/DailyReward.tsx:48
-msgid "Claimed today."
-msgstr "आज क्लेम किया।"
 
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:364
 msgid "Claimed!"
@@ -7408,7 +7376,6 @@ msgid "Create a party"
 msgstr "एक दल बनाएँ"
 
 #: src/components/_political/law/law.frontConfig.tsx:393
-#: src/components/_political/law/lawNames.tsx:25
 msgid "Create alliance"
 msgstr "गठबंधन बनाएं"
 
@@ -7633,10 +7600,6 @@ msgstr "दैनिक उत्पादन"
 msgid "Daily revenue"
 msgstr "दैनिक राजस्व"
 
-#: src/components/_user/user/DailyReward.tsx:78
-msgid "Daily reward"
-msgstr "दैनिक इनाम"
-
 #: src/components/_economy/employee/CandidateCard.tsx:180
 #: src/components/_economy/employee/EmployeeModal.tsx:831
 #: src/components/_political/government/Government.tsx:300
@@ -7697,8 +7660,8 @@ msgstr ""
 msgid "Danger zone"
 msgstr "खतरे का क्षेत्र"
 
-#: src/components/_political/law/LawFormModal.tsx:281
-#: src/components/_political/law/LawFormModal.tsx:363
+#: src/components/_political/law/LawFormModal.tsx:280
+#: src/components/_political/law/LawFormModal.tsx:362
 msgid "Dark"
 msgstr "गहरा"
 
@@ -7821,7 +7784,6 @@ msgid "Decides on its own in <0/>"
 msgstr "अपने आप फैसला लेना <0/>"
 
 #: src/components/_political/law/law.frontConfig.tsx:149
-#: src/components/_political/law/lawNames.tsx:14
 msgid "Declare war"
 msgstr "युद्ध की घोषणा करें"
 
@@ -7945,7 +7907,6 @@ msgid "Define a country as an enemy to get bonus against"
 msgstr "बोनस प्राप्त करने के लिए किसी देश को शत्रु घोषित करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:261
-#: src/components/_political/law/lawNames.tsx:24
 msgid "Define a sworn enemy"
 msgstr "एक शपथबद्ध शत्रु घोषित करें"
 
@@ -8235,7 +8196,6 @@ msgstr "{name} को हटाएं? इसे वापस नहीं क�
 msgid "Dismiss past outcomes"
 msgstr "पिछले परिणामों को नज़रअंदाज़ करें"
 
-#: src/components/_political/alliance/alliance.frontConfig.tsx:20
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:191
 msgid "Dissolve alliance"
 msgstr "गठबंधन तोड़ें"
@@ -8305,7 +8265,7 @@ msgstr "दान"
 msgid "Done"
 msgstr "हो गया"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:173
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:176
 msgid "Dormitories"
 msgstr "छात्रावास"
 
@@ -8345,10 +8305,6 @@ msgstr "ड्रैगन"
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:143
 msgid "Draw"
 msgstr "ड्रॉ"
-
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:228
-#~ msgid "Draw {myScore} : {otherScore}"
-#~ msgstr ""
 
 #: src/components/_user/subGiftDrop/DropSubGiftsModal.tsx:170
 msgid "Draw in"
@@ -8873,7 +8829,7 @@ msgstr "एन्साइन"
 msgid "Enter a price"
 msgstr "कीमत दर्ज करें"
 
-#: src/components/_political/law/LawFormModal.tsx:307
+#: src/components/_political/law/LawFormModal.tsx:306
 msgid "Enter article ID"
 msgstr "लेख आईडी दर्ज करें"
 
@@ -9426,7 +9382,6 @@ msgid "Finance a revolt to liberate <0/>"
 msgstr "<0/> को मुक्त कराने हेतु विद्रोह को वित्तपोषित करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:776
-#: src/components/_political/law/lawNames.tsx:38
 msgid "Finance foreign resistance"
 msgstr "विदेशी प्रतिरोध को वित्तपोषित करें"
 
@@ -9863,7 +9818,7 @@ msgid "Generate Missions"
 msgstr "मिशन उत्पन्न करें"
 
 #. placeholder {0}: levelConfig.stats.dailyProd
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:133
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:136
 msgid "Generates <0>{0}</0>/day"
 msgstr "प्रति दिन <0>{0}</0> उत्पन्न करता है"
 
@@ -9902,10 +9857,6 @@ msgstr "एक विशेष <0>सदस्य स्किन</0> प्र�
 #: src/components/_economy/inventory/DismantleModal.tsx:305
 msgid "Get supporter plan"
 msgstr "समर्थक योजना प्राप्त करें"
-
-#: src/components/_user/user/DailyReward.tsx:51
-msgid "Get your daily XP to unlock it."
-msgstr "इसे अनलॉक करने के लिए अपना रोज़ का XP प्राप्त करें।"
 
 #: src/components/_economy/employee/training.frontConfig.tsx:100
 msgid "Gets rid of a bad trait for good."
@@ -10035,7 +9986,7 @@ msgid "Given at 00:00 UTC to whoever works beside them then, and kept until the 
 msgstr "यह उस समय उनके साथ काम करने वाले व्यक्ति को 00:00 UTC पर दिया जाता है और अगले रीसेट तक बना रहता है, भले ही कोई व्यक्ति कंपनी बदल ले।"
 
 #. placeholder {0}: levelConfig.stats.attackBonus
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:159
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:162
 msgid "Gives <0>{0}</0>"
 msgstr "<0>{0}</0> प्रदान करता है"
 
@@ -10136,7 +10087,7 @@ msgid "Government penalty"
 msgstr "सरकारी दंड"
 
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:398
-#: src/components/_political/law/LawFormModal.tsx:379
+#: src/components/_political/law/LawFormModal.tsx:378
 #: src/components/_political/partyMotion/PartyMotionFormModal.tsx:165
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:81
 msgid "Government type"
@@ -10498,11 +10449,10 @@ msgstr ""
 msgid "Header row"
 msgstr ""
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:156
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:159
 msgid "Headquarters"
 msgstr "मुख्यालय"
 
-#: src/components/_user/user/HealthBar.tsx:18
 #: src/components/_user/user/skills.frontConfig.tsx:92
 #: src/components/_user/user/skills.frontConfig.tsx:93
 msgid "Health"
@@ -10834,7 +10784,6 @@ msgid "Impeach <0/>"
 msgstr "<0/> को पदच्युत करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:227
-#: src/components/_political/law/lawNames.tsx:22
 msgid "Impeach congress member"
 msgstr "कांग्रेस सदस्य को पदच्युत करें"
 
@@ -10843,7 +10792,6 @@ msgid "Impeach party leader"
 msgstr "दल के नेता को पदच्युत करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:219
-#: src/components/_political/law/lawNames.tsx:20
 msgid "Impeach president"
 msgstr "राष्ट्रपति को पदच्युत करें"
 
@@ -11023,7 +10971,6 @@ msgstr "<0/> को गठबंधन में शामिल होने �
 msgid "Invite a country to join the alliance. A confirmation law is created in the target country."
 msgstr "किसी देश को गठबंधन में शामिल होने के लिए आमंत्रित करें। लक्षित देश में एक पुष्टि कानून बनाया जाता है।"
 
-#: src/components/_political/alliance/alliance.frontConfig.tsx:15
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:41
 msgid "Invite country"
 msgstr "देश को आमंत्रित करें"
@@ -11255,7 +11202,6 @@ msgid "Join a political party"
 msgstr "किसी राजनीतिक दल में शामिल हों"
 
 #: src/components/_political/law/law.frontConfig.tsx:440
-#: src/components/_political/law/lawNames.tsx:27
 msgid "Join alliance"
 msgstr "गठबंधन में शामिल हों"
 
@@ -11509,7 +11455,6 @@ msgstr "निकालें"
 msgid "Kick <0/>"
 msgstr "किक <0/>"
 
-#: src/components/_political/alliance/alliance.frontConfig.tsx:16
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:73
 msgid "Kick country"
 msgstr "देश को निष्कासित करें"
@@ -11673,7 +11618,7 @@ msgid "Law failed"
 msgstr "कानून प्रस्ताव विफल हुआ"
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
-#: src/components/_political/law/LawFormModal.tsx:107
+#: src/components/_political/law/LawFormModal.tsx:106
 #: src/components/_user/notification/notification.frontConfig.tsx:2497
 msgid "Law proposed"
 msgstr "कानून प्रस्तावित किया गया"
@@ -11740,7 +11685,6 @@ msgid "Leave a very spicy bait lunch"
 msgstr "दोपहर के खाने में बहुत तीखा चारा छोड़ दिए"
 
 #: src/components/_political/law/law.frontConfig.tsx:415
-#: src/components/_political/law/lawNames.tsx:26
 msgid "Leave alliance"
 msgstr "गठबंधन छोड़ दें"
 
@@ -11958,7 +11902,6 @@ msgid "Liberate <0/> and return it to its original country"
 msgstr "<0/> को मुक्त कर उसके मूल देश को वापस सौंपें"
 
 #: src/components/_political/law/law.frontConfig.tsx:573
-#: src/components/_political/law/lawNames.tsx:32
 msgid "Liberate a region"
 msgstr "किसी क्षेत्र को मुक्त कराएँ"
 
@@ -11986,8 +11929,8 @@ msgstr "जीवन भर के लक्ष्य, और यह खिल�
 msgid "Lifetime goals. Reach a tier, claim its XP, and the next one unlocks right away."
 msgstr "लाइफटाइम लक्ष्य। एक टियर तक पहुँचें, उसका XP क्लेम करें, और अगला टियर तुरंत अनलॉक हो जाएगा।"
 
-#: src/components/_political/law/LawFormModal.tsx:279
-#: src/components/_political/law/LawFormModal.tsx:361
+#: src/components/_political/law/LawFormModal.tsx:278
+#: src/components/_political/law/LawFormModal.tsx:360
 msgid "Light"
 msgstr "हल्का"
 
@@ -12195,10 +12138,6 @@ msgstr "खो गया"
 msgid "Lost region"
 msgstr "खोया हुआ क्षेत्र"
 
-#: src/components/_user/user/HealthBar.tsx:19
-msgid "Lost when fighting, healed with energy."
-msgstr "लॉस्ट व्हेन फाइटिंग ,हैलेड विथ एनर्जी"
-
 #: src/components/_other/shop/skin.frontConfig.tsx:23
 msgid "Love Paper Jet"
 msgstr "लव पेपर जेट"
@@ -12381,8 +12320,8 @@ msgstr "मानचित्र"
 msgid "Map"
 msgstr "मानचित्र"
 
-#: src/components/_political/law/LawFormModal.tsx:276
-#: src/components/_political/law/LawFormModal.tsx:358
+#: src/components/_political/law/LawFormModal.tsx:275
+#: src/components/_political/law/LawFormModal.tsx:357
 msgid "Map Accent"
 msgstr "मानचित्र उच्चारण रंग"
 
@@ -12503,12 +12442,12 @@ msgid "Maxed!"
 msgstr "अधिकतम स्तर पर!"
 
 #. placeholder {0}: levelConfig.stats.maxWorkers
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:194
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:197
 msgid "Maximum of <0>{0}</0> employees."
 msgstr "अधिकतम <0>{0}</0> कर्मचारी।"
 
 #. placeholder {0}: levelConfig.stats.members
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:176
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:179
 msgid "Maximum of <0>{0}</0> members."
 msgstr "अधिकतम <0>{0}</0> सदस्य।"
 
@@ -12845,7 +12784,7 @@ msgstr "सैन्य रैंक बढ़ी!"
 msgid "Military Ranks"
 msgstr "सैन्य रैंक"
 
-#: src/components/_political/law/LawFormModal.tsx:413
+#: src/components/_political/law/LawFormModal.tsx:412
 msgid "Military unit"
 msgstr "सैन्य इकाई"
 
@@ -14284,7 +14223,6 @@ msgstr "गठबंधन के नेता के रूप में कि
 msgid "Nominate a minister"
 msgstr "एक मंत्री को नामित करें"
 
-#: src/components/_political/alliance/alliance.frontConfig.tsx:17
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:103
 msgid "Nominate leader"
 msgstr "नेता नामित करें"
@@ -14304,8 +14242,8 @@ msgstr "कुछ नहीं"
 msgid "None of your ports reaches it by sea"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:280
-#: src/components/_political/law/LawFormModal.tsx:362
+#: src/components/_political/law/LawFormModal.tsx:279
+#: src/components/_political/law/LawFormModal.tsx:361
 #: src/components/_social/Tiptap.tsx:836
 msgid "Normal"
 msgstr "सामान्य"
@@ -14737,7 +14675,7 @@ msgid "Only on days they work. Refills at 00:00 UTC."
 msgstr ""
 
 #. placeholder {0}: muTypesConfig.sponsorshipRevokeLockDays
-#: src/components/_political/law/LawFormModal.tsx:426
+#: src/components/_political/law/LawFormModal.tsx:425
 msgid "Only Paramilitary units of your nationality can be sponsored. Members who are not citizens will be kicked if the owner accepts. The sponsorship can’t be revoked for {0} days after it is accepted."
 msgstr "केवल आपकी राष्ट्रीयता वाली अर्धसैनिक इकाइयों को ही प्रायोजित (स्पॉन्सर) किया जा सकता है। यदि मालिक स्वीकार कर लेता है, तो जो सदस्य नागरिक नहीं हैं, उन्हें बाहर निकाल दिया जाएगा। एक बार स्वीकार कर लिए जाने के बाद, {0} दिनों तक प्रायोजन को वापस नहीं लिया जा सकता।"
 
@@ -14885,10 +14823,6 @@ msgstr "अपना केस खोलें!"
 #: src/components/_other/tour/tuto.frontConfig.tsx:445
 msgid "Open your company's menu."
 msgstr "अपनी कंपनी का मेनू खोलें।"
-
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:322
-#~ msgid "opened"
-#~ msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:316
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:401
@@ -16219,12 +16153,11 @@ msgid "Propose alliance law"
 msgstr "गठबंधन कानून का प्रस्ताव रखें"
 
 #: src/components/_political/law/law.frontConfig.tsx:305
-#: src/components/_political/law/lawNames.tsx:40
 msgid "Propose defensive pact"
 msgstr "रक्षा समझौते का प्रस्ताव रखें"
 
 #: src/components/_political/allianceLaw/AllianceLawFormModal.tsx:198
-#: src/components/_political/law/LawFormModal.tsx:484
+#: src/components/_political/law/LawFormModal.tsx:483
 msgid "Propose law"
 msgstr "कानून प्रस्तावित करें"
 
@@ -16233,7 +16166,6 @@ msgid "Propose motion"
 msgstr "प्रस्ताव प्रस्तुत करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:176
-#: src/components/_political/law/lawNames.tsx:15
 msgid "Propose peace"
 msgstr "शांति का प्रस्ताव रखें"
 
@@ -16252,7 +16184,6 @@ msgid "Propose to buy <0/> from <1/> for <2>{0}</2>"
 msgstr "<1/> से <0/> को <2>{0}</2> में खरीदने का प्रस्ताव दें"
 
 #: src/components/_political/law/law.frontConfig.tsx:538
-#: src/components/_political/law/lawNames.tsx:31
 msgid "Propose to buy a region"
 msgstr "किसी क्षेत्र को खरीदने का प्रस्ताव दें"
 
@@ -16609,10 +16540,6 @@ msgstr "लेख पढ़ो"
 msgid "Ready for battle!"
 msgstr "युद्ध के लिए तैयार!"
 
-#: src/components/_user/user/DailyReward.tsx:50
-msgid "Ready to claim."
-msgstr "क्लेम करने के लिए तैयार।"
-
 #: src/components/_user/user/Level.tsx:89
 msgid "Ready to upgrade"
 msgstr "अपग्रेड करने के लिए तैयार"
@@ -16627,7 +16554,7 @@ msgstr "रियर एडमिरल"
 #: src/components/_political/allianceLaw/AllianceLaw.tsx:79
 #: src/components/_political/allianceLaw/AllianceLawFormModal.tsx:134
 #: src/components/_political/law/Law.tsx:85
-#: src/components/_political/law/LawFormModal.tsx:243
+#: src/components/_political/law/LawFormModal.tsx:242
 msgid "Reason"
 msgstr "कारण"
 
@@ -16792,7 +16719,6 @@ msgid "Region"
 msgstr "क्षेत्र"
 
 #: src/components/_political/law/law.frontConfig.tsx:503
-#: src/components/_political/law/lawNames.tsx:30
 msgid "Region buy offer"
 msgstr "क्षेत्र खरीद प्रस्ताव"
 
@@ -17005,7 +16931,6 @@ msgid "Remove council member"
 msgstr "परिषद सदस्य हटाएँ"
 
 #: src/components/_political/law/law.frontConfig.tsx:493
-#: src/components/_political/law/lawNames.tsx:29
 msgid "Remove enemy"
 msgstr "शत्रु हटाएँ"
 
@@ -17068,7 +16993,6 @@ msgstr "नाम बदलें"
 msgid "Rename {0}"
 msgstr "{0} का नाम बदलें"
 
-#: src/components/_political/alliance/alliance.frontConfig.tsx:18
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:138
 msgid "Rename alliance"
 msgstr "गठबंधन का नाम बदलें"
@@ -17412,7 +17336,6 @@ msgid "Revoke lock"
 msgstr "लॉक हटाएँ"
 
 #: src/components/_political/law/law.frontConfig.tsx:751
-#: src/components/_political/law/lawNames.tsx:45
 msgid "Revoke MU sponsorship"
 msgstr "MU प्रायोजन रद्द करें"
 
@@ -17451,7 +17374,6 @@ msgid "Revolutionaries win"
 msgstr "क्रांतिकारी जीतते हैं"
 
 #: src/components/_user/badgeCollection/Badge.tsx:76
-#: src/components/_user/user/DailyReward.tsx:83
 msgid "Reward"
 msgstr "पुरस्कार"
 
@@ -17914,19 +17836,11 @@ msgstr ""
 msgid "Sea links"
 msgstr ""
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:116
-#~ msgid "Sea links up to {0} km long.<0/>{1} link slots."
-#~ msgstr ""
-
 #. placeholder {0}: (levelConfig.stats.seaRangeNm ?? 0).toLocaleString('en-US')
 #. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:115
 msgid "Sea links up to {0} nautical miles long.<0/>{1} link slots."
 msgstr ""
-
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:114
-#~ msgid "Sea links up to {0} sea tiles long.<0/>{1} link slots."
-#~ msgstr ""
 
 #: src/components/_layout/LayoutOptions.tsx:368
 msgid "Sea tiles"
@@ -17936,7 +17850,7 @@ msgid "Sealed Flask"
 msgstr "सीलबंद फ्लास्क"
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:346
-#: src/components/_political/law/LawFormModal.tsx:414
+#: src/components/_political/law/LawFormModal.tsx:413
 msgid "Search a military unit..."
 msgstr "किसी सैन्य इकाई को खोजें..."
 
@@ -18006,7 +17920,7 @@ msgstr "भूकंपीय ब्रेकर"
 msgid "Select a country"
 msgstr "कोई देश चुनें"
 
-#: src/components/_political/law/LawFormModal.tsx:380
+#: src/components/_political/law/LawFormModal.tsx:379
 #: src/components/_political/partyMotion/PartyMotionFormModal.tsx:166
 msgid "Select a government type"
 msgstr "सरकार का प्रकार चुनें"
@@ -18019,7 +17933,7 @@ msgstr "एक स्थान चुनें"
 msgid "Select a region"
 msgstr "एक क्षेत्र चुनें"
 
-#: src/components/_political/law/LawFormModal.tsx:439
+#: src/components/_political/law/LawFormModal.tsx:438
 msgid "Select a State Army"
 msgstr "एक राज्य सेना चुनें"
 
@@ -18045,8 +17959,8 @@ msgstr "बैनर चुनें"
 msgid "Select law type"
 msgstr "कानून का प्रकार चुनें"
 
-#: src/components/_political/law/LawFormModal.tsx:277
-#: src/components/_political/law/LawFormModal.tsx:359
+#: src/components/_political/law/LawFormModal.tsx:276
+#: src/components/_political/law/LawFormModal.tsx:358
 msgid "Select map accent"
 msgstr "मानचित्र उच्चारण रंग चुनें"
 
@@ -18190,7 +18104,6 @@ msgid "Set bounty"
 msgstr "इनाम निर्धारित करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:628
-#: src/components/_political/law/lawNames.tsx:34
 msgid "Set country color"
 msgstr "देश का रंग निर्धारित करें"
 
@@ -18204,7 +18117,6 @@ msgid "Set favorite government type"
 msgstr "पसंदीदा सरकार का प्रकार सेट करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:694
-#: src/components/_political/law/lawNames.tsx:43
 msgid "Set government type"
 msgstr "सरकार का प्रकार सेट करें"
 
@@ -18233,7 +18145,6 @@ msgid "Set Profile Picture"
 msgstr "प्रोफ़ाइल चित्र सेट करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:674
-#: src/components/_political/law/lawNames.tsx:36
 msgid "Set specialization item"
 msgstr "विशेषीकरण वस्तु निर्धारित करें"
 
@@ -18251,7 +18162,6 @@ msgid "Set Username"
 msgstr "उपयोगकर्ता नाम सेट करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:601
-#: src/components/_political/law/lawNames.tsx:33
 msgid "Set welcome article"
 msgstr "स्वागत लेख सेट करें"
 
@@ -18330,7 +18240,7 @@ msgstr "ईमेल दिखाएँ"
 
 #: src/components/_economy/work/WorkList.tsx:202
 #: src/components/_military/damageRanking/DamageRankingList.tsx:297
-#: src/components/_other/rankingSnapshot/RankingCards.tsx:96
+#: src/components/_other/rankingSnapshot/RankingCards.tsx:101
 #: src/components/_social/ArticleTags.tsx:286
 #: src/components/_social/ArticleTags.tsx:334
 #: src/components/_social/ArticleTags.tsx:393
@@ -18693,7 +18603,6 @@ msgid "Sponsor laws"
 msgstr "प्रायोजक कानून"
 
 #: src/components/_political/law/law.frontConfig.tsx:726
-#: src/components/_political/law/lawNames.tsx:44
 msgid "Sponsor MU"
 msgstr "MU को प्रायोजित करें"
 
@@ -18771,7 +18680,6 @@ msgid "Start a revolution to overthrow the government"
 msgstr "सरकार को उखाड़ फेंकने के लिए क्रांति शुरू करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:211
-#: src/components/_political/law/lawNames.tsx:19
 msgid "Start congress election"
 msgstr "कांग्रेस चुनाव शुरू करें"
 
@@ -18784,7 +18692,6 @@ msgid "Start giveaways"
 msgstr "गिवअवे शुरू करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:203
-#: src/components/_political/law/lawNames.tsx:17
 msgid "Start presidential election"
 msgstr "राष्ट्रपति चुनाव शुरू करें"
 
@@ -18836,7 +18743,7 @@ msgid "State Armies"
 msgstr "राज्य सेनाएं"
 
 #: src/components/_military/mu/muType.frontConfig.tsx:33
-#: src/components/_political/law/LawFormModal.tsx:438
+#: src/components/_political/law/LawFormModal.tsx:437
 msgid "State Army"
 msgstr "राज्य सेना"
 
@@ -18938,7 +18845,7 @@ msgid "Stopped"
 msgstr "भंडारण"
 
 #: src/components/_economy/company/CompanyTags.tsx:174
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:142
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:145
 msgid "Storage"
 msgstr "भंडारण"
 
@@ -19323,15 +19230,15 @@ msgstr "काम करें। इसमें <0>Energy</0> खर्च ह
 msgid "Tap your country's conversation."
 msgstr "अपने देश की बातचीत से जुड़ें"
 
-#: src/components/_political/law/LawFormModal.tsx:256
+#: src/components/_political/law/LawFormModal.tsx:255
 msgid "Target country"
 msgstr "लक्षित देश"
 
-#: src/components/_political/law/LawFormModal.tsx:294
+#: src/components/_political/law/LawFormModal.tsx:293
 msgid "Target region"
 msgstr "लक्षित क्षेत्र"
 
-#: src/components/_political/law/LawFormModal.tsx:372
+#: src/components/_political/law/LawFormModal.tsx:371
 msgid "Target user"
 msgstr "लक्षित उपयोगकर्ता"
 
@@ -19348,7 +19255,7 @@ msgstr "कर सहित"
 msgid "Tax included: {0} goes to the seller and {tax} of market tax ({taxRate}%) to your country."
 msgstr "कर सहित: {0} विक्रेता को जाता है और {tax} बाज़ार टैक्स ({taxRate}%) आपके देश को जाता है।"
 
-#: src/components/_political/law/LawFormModal.tsx:314
+#: src/components/_political/law/LawFormModal.tsx:313
 msgid "Tax type"
 msgstr "कर का प्रकार"
 
@@ -19686,7 +19593,7 @@ msgstr "जनरल व्यवस्थित ढंग से पीछे �
 msgid "The golden hour"
 msgstr "सुनहरा समय"
 
-#: src/components/_political/law/LawFormModal.tsx:400
+#: src/components/_political/law/LawFormModal.tsx:399
 msgid "The government type changed less than {GOV_TYPE_CHANGE_COOLDOWN_DAYS} days ago. It can change again <0/>."
 msgstr "सरकार का प्रकार {GOV_TYPE_CHANGE_COOLDOWN_DAYS} दिनों से कम समय पहले बदला गया था। इसे फिर से <0/> बदला जा सकता है।"
 
@@ -20614,10 +20521,6 @@ msgstr "आगे जारी रहेगा"
 msgid "To confirm"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:322
-#~ msgid "to open"
-#~ msgstr ""
-
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:334
 #: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:405
 msgid "To open"
@@ -21056,7 +20959,6 @@ msgid "Transfer <0/> to <1/>"
 msgstr "<0/> को <1/> में ट्रांसफर करें"
 
 #: src/components/_political/law/law.frontConfig.tsx:464
-#: src/components/_political/law/lawNames.tsx:28
 msgid "Transfer money"
 msgstr "पैसा स्थानांतरित करें"
 
@@ -21338,14 +21240,6 @@ msgstr ""
 msgid "Upgrade a company"
 msgstr "कंपनी अपग्रेड करें"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:369
-#~ msgid "Upgrade automated engine"
-#~ msgstr "स्वचालित इंजन अपग्रेड करें"
-
-#: src/components/_economy/company/CompanyDropdown.tsx:418
-#~ msgid "Upgrade break room"
-#~ msgstr "विश्राम कक्ष अपग्रेड करें"
-
 #: src/components/_user/mission/mission.frontConfig.tsx:609
 msgid "Upgrade Company"
 msgstr "कंपनी अपग्रेड करें"
@@ -21357,10 +21251,6 @@ msgstr "अपग्रेड की लागत"
 #: src/components/_user/mission/mission.frontConfig.tsx:757
 msgid "Upgrade Skills"
 msgstr "कौशल अपग्रेड करें"
-
-#: src/components/_economy/company/CompanyDropdown.tsx:394
-#~ msgid "Upgrade storage"
-#~ msgstr "भंडारण अपग्रेड करें"
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:450
 msgid "Upgrade the break room"
@@ -22186,7 +22076,7 @@ msgid "Whole MU, from place {paidPlaces} to 1st in a full group."
 msgstr "पूरे MU में, {paidPlaces}वें स्थान से पूरे समूह में प्रथम स्थान तक।"
 
 #: src/components/_political/allianceLaw/AllianceLawFormModal.tsx:135
-#: src/components/_political/law/LawFormModal.tsx:244
+#: src/components/_political/law/LawFormModal.tsx:243
 msgid "Why do you want to propose this law?"
 msgstr "आप यह कानून प्रस्तावित क्यों करना चाहते हैं?"
 
@@ -22392,7 +22282,7 @@ msgstr "सबसे खराब"
 msgid "Wow congratulations! Anyway have you considered buying premium?"
 msgstr "वाह, बधाई हो! वैसे, क्या आपने प्रीमियम खरीदने के बारे में सोचा है?"
 
-#: src/components/_political/law/LawFormModal.tsx:232
+#: src/components/_political/law/LawFormModal.tsx:231
 #: src/components/_political/law/LawList.tsx:52
 msgid "Write a law"
 msgstr "कानून लिखें"
