@@ -268,12 +268,8 @@ msgstr "{0} کو آپ کے فیصلے کا انتظار ہے۔"
 msgid "{0} joined"
 msgstr ""
 
-#. placeholder {0}: formatNm(link.km)
-#. placeholder {0}: formatNm(option.km)
-#. placeholder {0}: formatNm(option.seaKm)
-#: src/components/_political/region/AttackFromRegionList.tsx:125
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:62
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:162
+#. placeholder {0}: formatNm(km)
+#: src/components/_political/seaLink/SeaDistance.tsx:16
 msgid "{0} NM"
 msgstr ""
 
@@ -321,8 +317,14 @@ msgstr "{0} اوزار"
 
 #. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
 #. placeholder {1}: formatNumber(levelConfig.stats.seaRangeNm ?? 0)
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:124
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:138
 msgid "{0} x {1} NM"
+msgstr ""
+
+#. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
+#. placeholder {1}: levelConfig.stats.seaRange ?? 0
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:133
+msgid "{0} x {1} tiles"
 msgstr ""
 
 #. placeholder {0}: user.data?.username
@@ -2064,6 +2066,10 @@ msgstr ""
 msgid "{statMin}-{statMax} stat points, {potentialMin}-{potentialMax} trainings"
 msgstr ""
 
+#: src/components/_political/seaLink/SeaDistance.tsx:13
+msgid "{tiles, plural, one {# sea tile} other {# sea tiles}}"
+msgstr ""
+
 #: src/components/_social/poll/PollCard.tsx:339
 msgid "{timeLeft} left"
 msgstr "{timeLeft} باقی"
@@ -2965,7 +2971,7 @@ msgid "<0/>Priority ends in <1/>"
 msgstr "<0/>ترجیح <1/> میں ختم ہو گی"
 
 #. placeholder {0}: levelConfig.stats.resistanceGrowthReduction ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:97
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:98
 msgid "<0>-{0}%</0> Resistance growth per hour"
 msgstr "<0>-{0}%</0> مزاحمت میں فی گھنٹہ اضافہ"
 
@@ -3026,12 +3032,12 @@ msgid "<0>{0}</0> and <1>{1}</1> while producing their good"
 msgstr "اپنی شے پیدا کرتے ہوئے <0>{0}</0> اور <1>{1}</1>"
 
 #. placeholder {0}: levelConfig.stats.attackBonus || 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:78
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:79
 msgid "<0>{0}</0> Attack bonus when attacking from this region.<1/>Citizens get the full bonus, allied countries get half."
 msgstr "اس علاقے سے حملہ کرتے ہوئے <0>{0}</0> حملے میں اضافہ۔<1/>شہریوں کو پورا اضافہ ملتا ہے، اتحادی ممالک کو آدھا۔"
 
 #. placeholder {0}: levelConfig.stats.defenseBonus || 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:58
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:59
 msgid "<0>{0}</0> Defense bonus when defending this region.<1/>Citizens get the full bonus, allied countries get half. Defensive pact partners don't benefit."
 msgstr "اس علاقے کا دفاع کرتے ہوئے <0>{0}</0> دفاع میں اضافہ۔<1/>شہریوں کو پورا اضافہ ملتا ہے، اتحادی ممالک کو آدھا۔ دفاعی معاہدے کے شراکت داروں کو فائدہ نہیں ہوتا۔"
 
@@ -3116,7 +3122,7 @@ msgid "<0>{0}</0> returned to <1/>."
 msgstr "<0>{0}</0> <1/> کو واپس کر دیے گئے۔"
 
 #. placeholder {0}: levelConfig.stats.maxProduction
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:148
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:162
 msgid "<0>{0}</0> Storage capacity"
 msgstr "<0>{0}</0> ذخیرے کی گنجائش"
 
@@ -4757,7 +4763,7 @@ msgstr "ابتدائی آزمائش کار"
 msgid "Already employed"
 msgstr "پہلے سے ملازم"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:33
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:34
 msgid "Already linked"
 msgstr ""
 
@@ -5210,7 +5216,7 @@ msgid "AT Tactical Vest"
 msgstr "AT حربی صدری"
 
 #: src/components/_political/country/CountryTooltip.tsx:169
-#: src/components/_user/visitor/VisitorBattle.tsx:54
+#: src/components/_user/visitor/VisitorBattle.tsx:84
 msgid "At war with"
 msgstr "برسرِ جنگ"
 
@@ -5296,7 +5302,7 @@ msgstr "آمریت"
 #: src/components/_economy/company/CompanyProduce.tsx:118
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:309
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:133
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:147
 msgid "Automated engine"
 msgstr "خودکار انجن"
 
@@ -5813,7 +5819,7 @@ msgid "Break defensive pact"
 msgstr "دفاعی معاہدہ توڑیں"
 
 #: src/components/_economy/company/CompanyTags.tsx:180
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:194
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:208
 msgid "Break room"
 msgstr "آرام گاہ"
 
@@ -5914,7 +5920,7 @@ msgstr "بیک وقت کئی اکھاڑیں"
 msgid "Bully"
 msgstr "دھونس باز"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:55
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:56
 msgid "Bunker"
 msgstr "مورچہ"
 
@@ -6001,7 +6007,7 @@ msgstr "جاری رکھ کر آپ ہماری <0>شرائطِ خدمت</0> سے �
 msgid "By morning the tool is as good as new."
 msgstr "صبح تک اوزار بالکل نئے جیسا ہو جاتا ہے۔"
 
-#: src/components/_political/region/AttackFromRegionList.tsx:123
+#: src/components/_political/region/AttackFromRegionList.tsx:125
 msgid "By sea"
 msgstr ""
 
@@ -7264,7 +7270,7 @@ msgstr "ملک اتحاد سے خارج"
 msgid "Country joined alliance"
 msgstr "ملک اتحاد میں شامل"
 
-#: src/components/_user/visitor/VisitorLeaders.tsx:137
+#: src/components/_user/visitor/VisitorLeaders.tsx:120
 msgid "Country leaders"
 msgstr ""
 
@@ -7272,7 +7278,7 @@ msgstr ""
 msgid "Country left alliance"
 msgstr "ملک نے اتحاد چھوڑ دیا"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:36
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:37
 msgid "Country link cap reached"
 msgstr ""
 
@@ -7960,7 +7966,7 @@ msgstr ""
 msgid "Delete table"
 msgstr ""
 
-#: src/pages/index.tsx:176
+#: src/pages/index.tsx:183
 #: src/pages/rules.tsx:40
 msgid "Delete your account"
 msgstr "اپنا کھاتا حذف کریں"
@@ -8289,7 +8295,7 @@ msgstr "عطیات"
 msgid "Done"
 msgstr "ہو گیا"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:176
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:190
 msgid "Dormitories"
 msgstr "اقامت گاہیں"
 
@@ -8371,7 +8377,7 @@ msgstr ""
 msgid "Durability"
 msgstr ""
 
-#: src/components/_political/region/RegionAttackModal.tsx:250
+#: src/components/_political/region/RegionAttackModal.tsx:253
 #: src/components/_social/poll/PollEditorModal.tsx:253
 msgid "Duration"
 msgstr "دورانیہ"
@@ -9848,7 +9854,7 @@ msgid "Generate Missions"
 msgstr "مشن بنائیں"
 
 #. placeholder {0}: levelConfig.stats.dailyProd
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:136
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:150
 msgid "Generates <0>{0}</0>/day"
 msgstr "<0>{0}</0> روزانہ پیدا کرتا ہے"
 
@@ -10016,7 +10022,7 @@ msgid "Given at 00:00 UTC to whoever works beside them then, and kept until the 
 msgstr "00:00 UTC پر ان کے ساتھ کام کرنے والوں کو دیا جاتا ہے، اور اگلی ترتیب نو تک برقرار رہتا ہے، چاہے کوئی کمپنی بدل لے۔"
 
 #. placeholder {0}: levelConfig.stats.attackBonus
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:162
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:176
 msgid "Gives <0>{0}</0>"
 msgstr "<0>{0}</0> دیتا ہے"
 
@@ -10109,7 +10115,7 @@ msgstr "حکومتی اعلان"
 msgid "Government Member"
 msgstr "حکومتی رکن"
 
-#: src/pages/index.tsx:281
+#: src/pages/index.tsx:288
 msgid "Government message"
 msgstr ""
 
@@ -10488,7 +10494,7 @@ msgstr ""
 msgid "Header row"
 msgstr ""
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:159
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:173
 msgid "Headquarters"
 msgstr "صدر دفتر"
 
@@ -10552,7 +10558,7 @@ msgstr ""
 msgid "High Commander"
 msgstr "اعلی کمان دار"
 
-#: src/components/_user/visitor/VisitorLeaders.tsx:78
+#: src/components/_user/visitor/VisitorLeaders.tsx:68
 msgid "Highest level"
 msgstr ""
 
@@ -11296,7 +11302,7 @@ msgstr "انجمن میں شامل ہو جائیں"
 msgid "Join the WarEra Discord to meet players and get help."
 msgstr "کھلاڑیوں سے ملنے اور مدد لینے کے لیے WarEra کے Discord میں شامل ہوں۔"
 
-#: src/pages/index.tsx:330
+#: src/pages/index.tsx:337
 msgid "Join the world"
 msgstr "دنیا میں شامل ہوں"
 
@@ -11568,7 +11574,7 @@ msgstr "مزدور"
 
 #: src/components/_layout/LayoutOptions.tsx:557
 #: src/components/_user/auth/WelcomeModal.tsx:216
-#: src/pages/index.tsx:265
+#: src/pages/index.tsx:272
 msgid "Language"
 msgstr "زبان"
 
@@ -11647,7 +11653,7 @@ msgstr "ساتھ ہنسیں"
 msgid "Launch council election"
 msgstr "کونسل انتخابات شروع کریں"
 
-#: src/components/_political/region/RegionAttackModal.tsx:335
+#: src/components/_political/region/RegionAttackModal.tsx:340
 msgid "Launch invasion"
 msgstr ""
 
@@ -12017,7 +12023,7 @@ msgstr ""
 msgid "Line"
 msgstr "لکیر"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:86
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:87
 msgid "Link"
 msgstr ""
 
@@ -12045,7 +12051,7 @@ msgstr "ننھے پیارے جن سے بھنا گوشت بنتا ہے :("
 msgid "Live"
 msgstr ""
 
-#: src/components/_user/visitor/VisitorBattle.tsx:41
+#: src/components/_user/visitor/VisitorBattle.tsx:68
 msgid "Live battles"
 msgstr ""
 
@@ -12130,7 +12136,7 @@ msgstr "ووٹ دینے کے لیے داخل ہوں۔"
 msgid "Log out"
 msgstr ""
 
-#: src/pages/index.tsx:321
+#: src/pages/index.tsx:328
 msgid "Login"
 msgstr "داخل ہوں"
 
@@ -12498,12 +12504,12 @@ msgid "Maxed!"
 msgstr "انتہا پر!"
 
 #. placeholder {0}: levelConfig.stats.maxWorkers
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:197
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:211
 msgid "Maximum of <0>{0}</0> employees."
 msgstr "زیادہ سے زیادہ <0>{0}</0> ملازمین۔"
 
 #. placeholder {0}: levelConfig.stats.members
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:179
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:193
 msgid "Maximum of <0>{0}</0> members."
 msgstr "زیادہ سے زیادہ <0>{0}</0> ارکان۔"
 
@@ -12815,7 +12821,7 @@ msgstr "عسکری"
 msgid "Military & Battles"
 msgstr "فوج اور جنگیں"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:75
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:76
 msgid "Military base"
 msgstr "فوجی اڈا"
 
@@ -13080,7 +13086,7 @@ msgstr ""
 msgid "Most expensive"
 msgstr "سب سے مہنگا"
 
-#: src/components/_user/visitor/VisitorLeaders.tsx:79
+#: src/components/_user/visitor/VisitorLeaders.tsx:69
 msgid "Most followed"
 msgstr ""
 
@@ -13370,7 +13376,7 @@ msgstr "قوم پرست"
 
 #: src/components/_military/mu/MuHeader.tsx:130
 #: src/components/_user/auth/WelcomeModal.tsx:205
-#: src/pages/index.tsx:252
+#: src/pages/index.tsx:259
 #: src/pages/mu/[muId]/settings.tsx:41
 msgid "Nationality"
 msgstr "قومیت"
@@ -13654,7 +13660,7 @@ msgstr ""
 msgid "New reply on your ticket #{number}"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:44
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:45
 msgid "New sea link"
 msgstr ""
 
@@ -13892,11 +13898,11 @@ msgstr "کوئی ملازم نہیں"
 msgid "No event right now"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:34
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:35
 msgid "No free slot here"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:35
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:36
 msgid "No free slot there"
 msgstr ""
 
@@ -14042,7 +14048,7 @@ msgstr "ابھی تک کسی کو نامزد نہیں کیا گیا"
 msgid "No orders"
 msgstr "کوئی حکم نہیں"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:48
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:49
 msgid "No other port"
 msgstr ""
 
@@ -14103,7 +14109,7 @@ msgstr ""
 msgid "No romance on the clock"
 msgstr "کام کے اوقات میں عشق ممنوع"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:37
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:38
 msgid "No running port"
 msgstr ""
 
@@ -14180,7 +14186,7 @@ msgstr "ابھی تک کوئی ووٹ نہیں"
 msgid "No wars found"
 msgstr "کوئی جنگ نہیں ملی"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:31
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:32
 msgid "No way by sea"
 msgstr ""
 
@@ -14299,7 +14305,7 @@ msgstr "حکومت میں نامزد"
 msgid "None"
 msgstr "کوئی نہیں"
 
-#: src/components/_political/region/RegionAttackModal.tsx:276
+#: src/components/_political/region/RegionAttackModal.tsx:279
 msgid "None of your ports reaches it by sea"
 msgstr ""
 
@@ -15057,7 +15063,7 @@ msgstr "<0/> کی ملکیت <1/> سے <2/> کو منتقل ہو گئی ہے"
 msgid "Ownership transferred successfully"
 msgstr "ملکیت کامیابی سے منتقل ہو گئی"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:94
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:95
 msgid "Pacification Center"
 msgstr "مصالحتی مرکز"
 
@@ -15760,7 +15766,7 @@ msgstr "مشہور مضمون"
 msgid "Population"
 msgstr "آبادی"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:112
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:113
 msgid "Port"
 msgstr ""
 
@@ -16014,7 +16020,7 @@ msgstr "ابتدائی انتخابات"
 msgid "Primary Election Ended"
 msgstr "ابتدائی انتخابات ختم ہو گئے"
 
-#: src/pages/index.tsx:172
+#: src/pages/index.tsx:179
 #: src/pages/rules.tsx:36
 msgid "Privacy"
 msgstr "رازداری"
@@ -16818,7 +16824,7 @@ msgid "Regions Crossed"
 msgstr "عبور کیے گئے علاقے"
 
 #: src/components/_political/election/CongressPartyRegisterModal.tsx:76
-#: src/pages/index.tsx:316
+#: src/pages/index.tsx:323
 msgid "Register"
 msgstr "درج کروائیں"
 
@@ -17449,7 +17455,7 @@ msgstr "انعام وصول ہو گیا"
 msgid "Rewards of this group, raised by its level and mastery."
 msgstr ""
 
-#: src/components/_user/visitor/VisitorLeaders.tsx:76
+#: src/components/_user/visitor/VisitorLeaders.tsx:66
 msgid "Richest"
 msgstr ""
 
@@ -17904,8 +17910,14 @@ msgstr ""
 
 #. placeholder {0}: (levelConfig.stats.seaRangeNm ?? 0).toLocaleString('en-US')
 #. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:115
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:123
 msgid "Sea links up to {0} nautical miles long.<0/>{1} link slots."
+msgstr ""
+
+#. placeholder {0}: levelConfig.stats.seaRange ?? 0
+#. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:117
+msgid "Sea links up to {0} sea tiles long.<0/>{1} link slots."
 msgstr ""
 
 #: src/components/_layout/LayoutOptions.tsx:368
@@ -18908,7 +18920,7 @@ msgid "Stopped"
 msgstr ""
 
 #: src/components/_economy/company/CompanyTags.tsx:174
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:145
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:159
 msgid "Storage"
 msgstr "ذخیرہ"
 
@@ -19380,7 +19392,7 @@ msgstr ""
 msgid "Terminated"
 msgstr "ختم کر دیا گیا"
 
-#: src/pages/index.tsx:168
+#: src/pages/index.tsx:175
 #: src/pages/rules.tsx:32
 msgid "Terms"
 msgstr "شرائط"
@@ -20625,7 +20637,7 @@ msgstr "طوفانوں کی جلد"
 msgid "Tome of Tides"
 msgstr "جوار بھاٹوں کی جلد"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:32
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:33
 msgid "Too far"
 msgstr ""
 
@@ -21926,7 +21938,7 @@ msgstr "جنگ ختم ہو گئی"
 msgid "War Era is 100% free to play and has no <0>ads</0> or <1>pay-to-win</1>, If you enjoy the game, you can support its development by subscribing to the Supporter Plan <3"
 msgstr "War Era مکمل طور پر مفت ہے اور اس میں نہ <0>اشتہارات</0> ہیں نہ ہی <1>پیسے دے کر جیتنے</1> کا نظام۔ اگر آپ کو گیم پسند ہے تو حامی رکنیت لے کر اس کی ترقی میں مدد کر سکتے ہیں <3"
 
-#: src/components/_political/region/RegionAttackModal.tsx:239
+#: src/components/_political/region/RegionAttackModal.tsx:242
 msgid "War priority"
 msgstr ""
 
@@ -22034,7 +22046,7 @@ msgstr ""
 msgid "Weekly Missions Reset"
 msgstr "ہفتہ وار مشن کی ترتیب نو"
 
-#: src/components/_user/visitor/VisitorLeaders.tsx:77
+#: src/components/_user/visitor/VisitorLeaders.tsx:67
 msgid "Weekly top fighter"
 msgstr ""
 
@@ -22140,7 +22152,7 @@ msgstr ""
 msgid "While data collection and display tools that use the official public API are allowed, for any other development or data access, please open a ticket."
 msgstr ""
 
-#: src/components/_political/region/RegionAttackModal.tsx:242
+#: src/components/_political/region/RegionAttackModal.tsx:245
 msgid "While it is active, only one of the two countries can attack."
 msgstr ""
 
@@ -22353,7 +22365,7 @@ msgstr "دنیا"
 msgid "World development"
 msgstr ""
 
-#: src/components/_user/visitor/VisitorLeaders.tsx:119
+#: src/components/_user/visitor/VisitorLeaders.tsx:102
 msgid "World leaders"
 msgstr ""
 
@@ -22569,7 +22581,7 @@ msgstr "آپ نے قسمت کا نظام توڑ دیا (rng)"
 msgid "You brought 10 babies to the world (>= lvl {0})"
 msgstr "آپ دنیا میں 10 بچے لائے (درجہ {0} یا اس سے زیادہ)"
 
-#: src/pages/index.tsx:260
+#: src/pages/index.tsx:267
 msgid "You can change it later."
 msgstr "آپ اسے بعد میں بدل سکتے ہیں۔"
 
