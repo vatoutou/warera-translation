@@ -146,6 +146,11 @@ msgstr "{0, plural, one {Bataille} other {Batailles}}"
 msgid "{0, plural, one {Put on sale} other {Put # items on sale}}"
 msgstr "{0, plural, one {Mettre en vente} other {Mettre # articles en vente}}"
 
+#. placeholder {0}: picked.length
+#: src/components/_military/fleet/NavalSendShipsModal.tsx:119
+msgid "{0, plural, one {Send # ship} other {Send # ships}}"
+msgstr ""
+
 #. placeholder {0}: draft.maxed.days
 #: src/components/_economy/employee/WorkforceReorganize.tsx:786
 msgid "{0, plural, one {Specialization maxed in # day} other {Specialization maxed in # days}}"
@@ -240,6 +245,11 @@ msgstr "Guide {0}"
 #: src/components/_political/partyMotion/PartyMotion.tsx:130
 msgid "{0} hours"
 msgstr "{0} heures"
+
+#. placeholder {0}: option.hull
+#: src/components/_military/fleet/BuildShipModal.tsx:158
+msgid "{0} hull"
+msgstr ""
 
 #. placeholder {0}: source.name
 #: src/components/_economy/employee/MoveEmployeeModal.tsx:146
@@ -395,6 +405,10 @@ msgstr "{chance}% de chance"
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:243
 msgid "{chaptersDone} of {0} guides done"
 msgstr "{chaptersDone} guides sur {0} terminés"
+
+#: src/components/_military/navalBattle/navalLive.tsx:247
+msgid "{chaserName} chases {name}"
+msgstr ""
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 msgid "{company} could not pay you this hour."
@@ -603,6 +617,14 @@ msgstr "{finder} et d’autres personnes ont trouvé des {toolboxes} que tu peux
 #: src/components/_user/notification/notification.frontConfig.tsx:628
 msgid "{finder} found {toolboxes} for you to claim."
 msgstr "{finder} a trouvé des {toolboxes} que tu peux récupérer."
+
+#: src/components/_military/naval/Naval4Actions.tsx:120
+msgid "{fleet}, lowest hull"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Actions.tsx:119
+msgid "{fleet}, marked by the admiral"
+msgstr ""
 
 #: src/components/_military/mu/MuTakeoverAlert.tsx:121
 msgid "{formerOwner} can reclaim it until {reclaimUntil}."
@@ -1793,6 +1815,10 @@ msgstr "{hours, plural, one {# heure} other {# heures}}"
 msgid "{hours} hours"
 msgstr "{hours} heures"
 
+#: src/components/_military/naval/Naval4Actions.tsx:131
+msgid "{hull}/{maxHull} hull"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:109
 msgid "{input} days in the company"
 msgstr "{input} jours dans l’entreprise"
@@ -1893,6 +1919,10 @@ msgstr "{name} et {partnerName} ont beaucoup vérifié l’inventaire ensemble. 
 msgid "{name} and {partnerName} showed up with the exact same haircut. Neither will speak first."
 msgstr "{name} et {partnerName} sont arrivés avec exactement la même coupe de cheveux. Aucun des deux ne veut prendre la parole en premier."
 
+#: src/components/_military/navalBattle/navalLive.tsx:207
+msgid "{name} got away"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1876
 msgid "{name} has added a moat. {partnerName} is not welcome."
 msgstr "{name} a ajouté des douves. {partnerName} n’est pas le bienvenu."
@@ -1900,6 +1930,19 @@ msgstr "{name} a ajouté des douves. {partnerName} n’est pas le bienvenu."
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1831
 msgid "{name} is vindicated. {partnerName} is not."
 msgstr "{name} est disculpé(e). {partnerName} ne l’est pas."
+
+#: src/components/_military/navalBattle/navalLive.tsx:225
+msgid "{name} is withdrawing"
+msgstr ""
+
+#: src/components/_military/navalBattle/navalLive.tsx:256
+#: src/components/_military/navalBattle/navalLive.tsx:267
+msgid "{name} reached the battle"
+msgstr ""
+
+#: src/components/_military/navalBattle/navalLive.tsx:197
+msgid "{name} sank"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1825
 msgid "{name} says soup is a drink. {partnerName} says it is food. They have not spoken in three days."
@@ -1912,6 +1955,14 @@ msgstr "{name} veut régler le thermostat sur 18 degrés, {partnerName} sur 26. 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3768
 msgid "{name} wears the hat proudly, and {partnerName} buys the matching one. Friends for life."
 msgstr "{name} porte le chapeau avec fierté, et {partnerName} achète le modèle assorti. Amis pour la vie."
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:385
+msgid "{name}, {hull}/{maxHull} hull"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:384
+msgid "{name}, {hull}/{maxHull} hull, -{loss} next hull tick"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:606
 msgid "{named} and {counted}"
@@ -2327,7 +2378,6 @@ msgstr "/{max, plural, one {# emplacement} other {# emplacements}}"
 #: src/components/_economy/employee/WorkforceSummary.tsx:533
 #: src/components/_economy/employee/WorkforceSummary.tsx:559
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
-#: src/components/_political/government/Government.tsx:306
 #: src/components/_political/stateArmy/StateArmyList.tsx:88
 #: src/components/_political/stateArmy/StateArmyList.tsx:161
 msgid "/day"
@@ -2351,6 +2401,39 @@ msgstr "/h à {points} points de Gestion"
 msgid "/h max"
 msgstr "/h maximum"
 
+#. placeholder {0}: pct(warshipDamage + ships.battleshipDamage)
+#: src/components/_military/fleet/fleet.frontConfig.ts:40
+msgid "+{0} damage for its side"
+msgstr ""
+
+#. placeholder {0}: pct(warshipDamage)
+#. placeholder {1}: pct(ships.destroyerHull)
+#: src/components/_military/fleet/fleet.frontConfig.ts:52
+msgid "+{0} damage, +{1} hull damage dealt by its side"
+msgstr ""
+
+#. placeholder {0}: pct(warshipDamage)
+#. placeholder {1}: ships.carrierPrecision
+#: src/components/_military/fleet/fleet.frontConfig.ts:46
+msgid "+{0} damage, +{1} Precision for its side"
+msgstr ""
+
+#. placeholder {0}: pct(warshipDamage)
+#: src/components/_military/fleet/fleet.frontConfig.ts:64
+msgid "+{0} damage, kept while chasing, its withdrawal can't be chased"
+msgstr ""
+
+#. placeholder {0}: pct(warshipDamage)
+#. placeholder {1}: pct(ships.frigateCover)
+#: src/components/_military/fleet/fleet.frontConfig.ts:58
+msgid "+{0} damage, the other ships of its side take {1} less hull damage"
+msgstr ""
+
+#. placeholder {0}: perTick + 1
+#: src/components/_military/naval/Naval4Header.tsx:231
+msgid "+{0} from"
+msgstr ""
+
 #. placeholder {0}: LUCK_CHECK.luckPerPoint
 #: src/components/_economy/employee/employeeStats.tsx:307
 msgid "+{0}% on other checks"
@@ -2363,6 +2446,22 @@ msgstr "+{cramGain} à une caractéristique, -1 au potentiel de formation. Ne s'
 #: src/components/_economy/employee/training.frontConfig.tsx:268
 msgid "+{cutCornersGain} to one stat and the bad trait named on the card."
 msgstr "+{cutCornersGain} à une caractéristique, ainsi que le trait négatif indiqué sur la carte."
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:34
+msgid "+{damage} damage, +{hull} hull damage dealt by its side."
+msgstr ""
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:27
+msgid "+{damage} damage, +{precision} Precision for its side."
+msgstr ""
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:47
+msgid "+{damage} damage, kept while chasing. Its own withdrawal can't be chased."
+msgstr ""
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:41
+msgid "+{damage} damage. The other ships on its side take {cover} less hull damage."
+msgstr ""
 
 #: src/components/_military/battle/MyBattlesRecapCard.tsx:208
 msgid "+{hiddenBattles} more battles"
@@ -2380,6 +2479,14 @@ msgstr "+{percent}% pour le camp qui l’a engagée"
 msgid "+{perPoint}% per point above {statPivot}, -{perPoint}% per point under."
 msgstr "+{perPoint}% par point au-dessus de {statPivot}, -{perPoint}% par point en dessous."
 
+#: src/components/_military/navalBattle/navalLive.tsx:200
+msgid "+{points} points to them."
+msgstr ""
+
+#: src/components/_military/navalBattle/navalLive.tsx:199
+msgid "+{points} points to us."
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:188
 msgid "+{skillPerLevel}% per level of your Management."
 msgstr "+{skillPerLevel}% par niveau de ta Gestion."
@@ -2387,6 +2494,14 @@ msgstr "+{skillPerLevel}% par niveau de ta Gestion."
 #: src/components/_economy/employee/training.frontConfig.tsx:280
 msgid "+{studyBuddyGain} to one stat, on them and on the coworker named on the card. A coworker gets +{studyBuddyMax} at most this way."
 msgstr "+{studyBuddyGain} à une caractéristique, pour eux-mêmes ainsi que pour le collègue mentionné sur la carte. Un collègue peut recevoir au maximum +{studyBuddyMax} de cette manière."
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:20
+msgid "+{total} damage for its side."
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:226
+msgid "+1 every {everyHours} h, up to +{max}"
+msgstr ""
 
 #: src/components/_economy/employee/training.frontConfig.tsx:91
 msgid "+1 to one stat."
@@ -2834,6 +2949,10 @@ msgstr "<0/> a répondu à ton message {0}"
 msgid "<0/> responded to your message in <1/>{0}"
 msgstr "<0/> a répondu à ton message dans <1/>{0}"
 
+#: src/components/_military/fleet/NavalInvasionAlert.tsx:67
+msgid "<0/> sails on <1/>. Win at sea and they never land."
+msgstr ""
+
 #: src/components/_user/notification/notification.frontConfig.tsx:1392
 msgid "<0/> says you play from the same home, confirm it"
 msgstr ""
@@ -2870,6 +2989,10 @@ msgstr "<0/> s'est abonné à ton article <1/>"
 #: src/components/_user/notification/notification.frontConfig.tsx:1015
 msgid "<0/> tipped your article <1/>"
 msgstr "<0/> a soutenu ton article <1/>"
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:101
+msgid "<0/> to <1/>"
+msgstr ""
 
 #: src/components/_political/event/event.frontConfig.tsx:202
 msgid "<0/> took control of <1/>"
@@ -3307,7 +3430,7 @@ msgstr "<0>x2</0> de chance d'avoir une boîte à outils"
 msgid "<0>Your account requires additional verification. Please verify your phone number as soon as possible to continue using your account normally. Unverified accounts will have restricted access after 48 hours and may be permanently suspended after 5 days.</0><1>Phone numbers are encrypted and not visible to any administrator.</1>"
 msgstr "<0>Ton compte nécessite une vérification supplémentaire. Vérifie ton numéro de téléphone dès que possible pour continuer à utiliser ton compte normalement. Les comptes non vérifiés verront leur accès restreint après 48 heures et pourront être suspendus de façon permanente après 5 jours.</0><1>Les numéros de téléphone sont chiffrés et ne sont visibles par aucun administrateur.</1>"
 
-#: src/components/_layout/LayoutOptions.tsx:247
+#: src/components/_layout/LayoutOptions.tsx:251
 msgid "= uses more battery"
 msgstr "= consomme plus la batterie"
 
@@ -4144,7 +4267,7 @@ msgstr "Le <0>Développement</0> d'une région se traduit par des <1>Recettes</1
 msgid "A revolution has started in <0/>"
 msgstr "Une révolution a commencé dans <0/>"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:72
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:117
 msgid "A running link counts as a land border for the link to the capital."
 msgstr ""
 
@@ -4163,6 +4286,14 @@ msgstr "Une échauffourée"
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1545
 msgid "A shiny new machine. Order is restored."
 msgstr "Une machine toute neuve et rutilante. L’ordre est rétabli."
+
+#: src/components/_military/naval/Naval4Header.tsx:474
+msgid "A side has no warship in line"
+msgstr ""
+
+#: src/components/_military/navalBattle/navalLive.tsx:173
+msgid "A side has no warship in line."
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:320
 msgid "A slow day that taught more than a month of routine."
@@ -4184,17 +4315,21 @@ msgstr "Une armée d’État ne peut pas changer de nationalité. Commence par r
 msgid "A strange mood"
 msgstr "Une atmosphère étrange"
 
-#: src/pages/region/[regionId]/index.tsx:64
+#: src/pages/region/[regionId]/index.tsx:73
 msgid "A strategic resource has been found in this region. It gives a bonus to the whole alliance of the country holding it, or to that country alone without an alliance."
 msgstr "Une ressource stratégique a été découverte dans cette région. Elle confère un bonus à l’ensemble de l’alliance du pays qui la détient, ou à ce pays seul s’il n’appartient à aucune alliance."
 
-#: src/pages/region/[regionId]/index.tsx:65
+#: src/pages/region/[regionId]/index.tsx:74
 msgid "A strategic resource has been found in this region. The country holding it earns money every day."
 msgstr "Une ressource stratégique a été découverte dans cette région. Le pays qui la détient en tire des recettes chaque jour."
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:635
 msgid "A stray cat"
 msgstr "Un chat errant"
+
+#: src/components/_military/navalBattle/navalLive.tsx:229
+msgid "A submarine can't be chased."
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3274
 msgid "A taste of home"
@@ -4316,7 +4451,7 @@ msgstr "Accéder à la guerre"
 
 #: src/components/_economy/inventoryAccount/InventoryAccountPanel.tsx:29
 #: src/components/_military/mu/MuHeader.tsx:190
-#: src/components/_political/country/CountryHeader.tsx:102
+#: src/components/_political/country/CountryHeader.tsx:104
 #: src/components/_political/party/PartyHeader.tsx:115
 #: src/components/_user/user/UserHeader.tsx:180
 #: src/pages/country/[countryId]/index.tsx:241
@@ -4350,11 +4485,11 @@ msgstr "Activer"
 #: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:47
 #: src/pages/banned.tsx:96
-#: src/utils/translations.tsx:313
+#: src/utils/translations.tsx:314
 msgid "Active"
 msgstr "Actif"
 
-#: src/pages/region/[regionId]/index.tsx:181
+#: src/pages/region/[regionId]/index.tsx:190
 msgid "Active battle"
 msgstr "Bataille active"
 
@@ -4367,7 +4502,7 @@ msgstr "Batailles actives"
 msgid "Active citizen"
 msgstr "Citoyen actif"
 
-#: src/components/_political/country/CountryHeader.tsx:241
+#: src/components/_political/country/CountryHeader.tsx:253
 msgid "Active citizens"
 msgstr "Citoyens actifs"
 
@@ -4380,7 +4515,7 @@ msgstr "Citoyens actifs"
 msgid "Active companies, disabled ones left out."
 msgstr "Entreprises actives, celles qui sont inactives sont laissées de côté."
 
-#: src/pages/region/[regionId]/index.tsx:187
+#: src/pages/region/[regionId]/index.tsx:196
 msgid "Active construction"
 msgstr "Construction active"
 
@@ -4410,16 +4545,16 @@ msgid "Activity"
 msgstr "Activité"
 
 #: src/components/_political/chat/ConversationDropdown.tsx:234
-#: src/components/_social/Tiptap.tsx:1101
+#: src/components/_social/Tiptap.tsx:1112
 msgctxt "menu section: polls, games"
 msgid "Activity"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:1116
+#: src/components/_social/Tiptap.tsx:1127
 msgid "Add a giveaway"
 msgstr "Ajouter un tirage au sort"
 
-#: src/components/_social/Tiptap.tsx:1109
+#: src/components/_social/Tiptap.tsx:1120
 msgid "Add a poll"
 msgstr "Ajouter un sondage"
 
@@ -4481,6 +4616,8 @@ msgstr "Notification administrateur"
 msgid "Admin of this conversation."
 msgstr "Administrateur de cette conversation."
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:255
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:323
 #: src/components/_user/user/militaryRankings.frontConfig.tsx:136
 msgid "Admiral"
 msgstr "Amiral"
@@ -4517,13 +4654,21 @@ msgstr "Pantalon avancé"
 msgid "Advanced view"
 msgstr "Vue avancée"
 
-#: src/components/_political/government/government.frontConfig.ts:68
+#: src/components/_political/government/government.frontConfig.ts:69
 msgid "Advisor"
 msgstr "Conseiller"
 
 #: src/components/_economy/employee/EmployeeImpact.tsx:338
 msgid "Affected employees"
 msgstr "Employés affectés"
+
+#: src/components/_military/naval/Naval4Header.tsx:588
+msgid "After {time}: {sunk} enemy warships sunk, {lost} lost, {saved} withdrawn."
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:589
+msgid "After {time}: {sunk} enemy warships sunk, {lost} lost."
+msgstr ""
 
 #: src/components/_economy/employee/WorkforceReorganize.tsx:736
 msgid "After /day"
@@ -4541,7 +4686,11 @@ msgstr "Après une révolution"
 msgid "After tax"
 msgstr "Après taxes"
 
-#: src/components/_economy/transaction/TransactionItem.tsx:239
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:261
+msgid "After this hull tick, one tick out of reach"
+msgstr ""
+
+#: src/components/_economy/transaction/TransactionItem.tsx:240
 msgid "Against the 7-day market average when it sold"
 msgstr "Par rapport à la moyenne du marché sur 7 jours au moment de la vente"
 
@@ -4577,9 +4726,17 @@ msgstr "Âgés de 45 à 55 ans."
 msgid "Aging"
 msgstr "Vieillissement"
 
+#: src/components/_military/naval/Naval4Header.tsx:132
+msgid "Ahead"
+msgstr ""
+
 #: src/components/_user/acquisition/HeardFromModal.tsx:113
 msgid "AI chat"
 msgstr "Chat IA"
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:305
+msgid "Aim here"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:2441
 msgid "Air raid"
@@ -4664,10 +4821,10 @@ msgstr "Toutes tes offres ont été retirées"
 #: src/components/_military/battle/BattleDamageBonuses.tsx:90
 #: src/components/_political/alliance/AllianceHeader.tsx:67
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:213
-#: src/components/_political/country/CountryHeader.tsx:222
+#: src/components/_political/country/CountryHeader.tsx:234
 #: src/components/_political/country/CountryTooltip.tsx:140
 #: src/components/_political/map/MapMenu.tsx:423
-#: src/components/_political/message/entityLink.frontConfig.tsx:39
+#: src/components/_political/message/entityLink.frontConfig.tsx:42
 msgid "Alliance"
 msgstr "Alliance"
 
@@ -4761,6 +4918,15 @@ msgstr ""
 msgid "Already requested for this mute"
 msgstr ""
 
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:37
+msgid "Already under attack"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:251
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:265
+msgid "Already withdrawing"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EmployeeEventCatalog.tsx:189
 msgid "Always, for every employee who turns {age}, then again every {every} while they stay. Each year past {age} takes {oddsPerYear}% off the odds of keeping them."
 msgstr "À chaque fois qu’un employé atteint l’âge de {age}, puis régulièrement par la suite tant qu’il reste dans l’entreprise. Chaque année au-delà de cet âge réduit de {oddsPerYear}% la probabilité de le conserver."
@@ -4812,6 +4978,10 @@ msgstr "Un email avec le code de vérification a été envoyé à {email}"
 #: src/components/_user/notification/notification.frontConfig.tsx:600
 msgid "An event about {lead} was decided while you were away."
 msgstr "Une décision a été prise concernant {lead} pendant ton absence."
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:38
+msgid "An invasion, not a link"
+msgstr ""
 
 #: src/components/_political/govType/govType.frontConfig.tsx:344
 msgid "An occupied capital revolts on its own at full resistance"
@@ -4902,7 +5072,7 @@ msgstr "Jetons API"
 msgid "API tokens allow external applications to access the API on your behalf. Use the token in the <0>X-API-Key</0> header. Each token has a rate limit of 200 requests per minute."
 msgstr "Les jetons API permettent aux applications externes d'accéder à l'API en ton nom. Utilisez le jeton dans l'en-tête <0>X-API-Key</0>. Chaque jeton a une limite de 200 requêtes par minute."
 
-#: src/components/_layout/LayoutOptions.tsx:481
+#: src/components/_layout/LayoutOptions.tsx:513
 msgid "App pattern"
 msgstr "Motif de l'application"
 
@@ -4945,7 +5115,7 @@ msgstr "Appliqué par-dessus ce qui précède."
 msgid "Apply"
 msgstr "Postuler"
 
-#: src/utils/translations.tsx:316
+#: src/utils/translations.tsx:317
 msgid "Approved"
 msgstr "Accepté"
 
@@ -4997,7 +5167,7 @@ msgstr "Tank arabe"
 msgid "Arcane Boots"
 msgstr "Bottes arcaniques"
 
-#: src/components/_layout/LayoutOptions.tsx:328
+#: src/components/_layout/LayoutOptions.tsx:332
 msgid "Arcs"
 msgstr "Arcs"
 
@@ -5071,7 +5241,7 @@ msgstr "Es-tu sûr de vouloir transférer la propriété à ce membre? Cette act
 msgid "Armor"
 msgstr "Armure"
 
-#: src/components/_political/message/entityLink.frontConfig.tsx:40
+#: src/components/_political/message/entityLink.frontConfig.tsx:43
 msgid "Article"
 msgstr ""
 
@@ -5153,6 +5323,11 @@ msgstr "Au moins {MIN_REGISTRATIONS} inscriptions sont nécessaires, faute de qu
 msgid "At least 1 hour"
 msgstr "Au moins 1 heure"
 
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:155
+#: src/components/_military/fleet/InvasionFleet.tsx:80
+msgid "At least one warship"
+msgstr ""
+
 #: src/components/_economy/inventory/case/cases.frontConfig.tsx:8
 msgid "At least you tried"
 msgstr "Au moins t'as essayé"
@@ -5214,8 +5389,10 @@ msgstr "En guerre avec"
 msgid "At your Management level"
 msgstr "À ton niveau de Gestion"
 
-#: src/components/_military/hit/HitButton.tsx:637
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:177
+#: src/components/_military/hit/HitButton.tsx:656
 #: src/components/_political/map/MapMenu.tsx:431
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:250
 #: src/components/_user/user/skills.frontConfig.tsx:57
 #: src/components/_user/user/skills.frontConfig.tsx:58
 msgid "Attack"
@@ -5230,6 +5407,10 @@ msgstr "Bonus d'attaque"
 #: src/components/_political/govType/govType.frontConfig.tsx:314
 msgid "Attack orders outside its core regions cost {0}"
 msgstr "Les ordres d’attaque en dehors de ses régions légitimes coûtent {0}"
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:91
+msgid "Attack this sea link?"
+msgstr ""
 
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:228
 #: src/components/_military/war/WarComparison.tsx:41
@@ -5272,11 +5453,11 @@ msgstr "Automatique"
 msgid "Auto approval"
 msgstr "Approbation automatique"
 
-#: src/components/_layout/LayoutOptions.tsx:580
+#: src/components/_layout/LayoutOptions.tsx:612
 msgid "Auto-equip picks"
 msgstr "Choix d'équipement automatique"
 
-#: src/components/_layout/LayoutOptions.tsx:575
+#: src/components/_layout/LayoutOptions.tsx:607
 #: src/components/_user/kits/KitsSettingsCog.tsx:57
 msgid "Auto-equip when item breaks"
 msgstr "Équiper automatiquement lorsque l'objet se casse"
@@ -5313,7 +5494,7 @@ msgstr "Disponible dans"
 msgid "Available now"
 msgstr "Disponible maintenant"
 
-#: src/components/_political/country/CountryHeader.tsx:298
+#: src/components/_political/country/CountryHeader.tsx:310
 msgid "Average"
 msgstr "Moyenne"
 
@@ -5351,7 +5532,11 @@ msgstr "Retour à la maison"
 msgid "Back the reinvention"
 msgstr "Soutenir la réinvention"
 
-#: src/components/_layout/LayoutOptions.tsx:508
+#: src/components/_military/navalBattle/navalLive.tsx:208
+msgid "Back to port for repairs."
+msgstr ""
+
+#: src/components/_layout/LayoutOptions.tsx:540
 msgid "Background pattern"
 msgstr "Motif d'arrière-plan"
 
@@ -5486,8 +5671,9 @@ msgid "Bat Swarm"
 msgstr "Essaim de chauves-souris"
 
 #: src/components/_military/damageRanking/DamageRankingSides.tsx:102
+#: src/components/_military/fleet/NavalInvasionAlert.tsx:73
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:220
-#: src/components/_political/message/entityLink.frontConfig.tsx:37
+#: src/components/_political/message/entityLink.frontConfig.tsx:39
 #: src/components/_political/unrest/UnrestBar.tsx:74
 msgid "Battle"
 msgstr "Bataille"
@@ -5514,7 +5700,7 @@ msgstr "Bataille terminée"
 msgid "Battle for {region} ended. {winner} is victorious!"
 msgstr "La bataille pour {region} est terminée. {winner} l'emporte!"
 
-#: src/components/_military/battle/BattleName.tsx:150
+#: src/components/_military/battle/BattleName.tsx:153
 msgid "Battle for {regionName} {score}"
 msgstr "Bataille pour {regionName} {score}"
 
@@ -5522,7 +5708,7 @@ msgstr "Bataille pour {regionName} {score}"
 msgid "Battle Hero"
 msgstr "Héros de guerre"
 
-#: src/components/_layout/LayoutOptions.tsx:341
+#: src/components/_layout/LayoutOptions.tsx:345
 msgid "Battle hit effects"
 msgstr "Effets des coups au combat"
 
@@ -5546,6 +5732,10 @@ msgstr "Ordres de bataille"
 msgid "Battle posted"
 msgstr ""
 
+#: src/components/_military/naval/Naval4Header.tsx:223
+msgid "Battle time"
+msgstr ""
+
 #: src/components/_user/mission/mission.frontConfig.tsx:494
 msgid "Battlefield Loot"
 msgstr "Butin du champ de bataille"
@@ -5555,16 +5745,16 @@ msgstr "Butin du champ de bataille"
 #: src/components/_military/war/WarHeader.tsx:54
 #: src/components/_military/war/WarHeader.tsx:83
 #: src/components/_political/region/RegionHeader.tsx:67
-#: src/pages/region/[regionId]/index.tsx:126
+#: src/pages/region/[regionId]/index.tsx:135
 #: src/pages/war/[warId]/index.tsx:74
 msgid "Battles"
 msgstr "Batailles"
 
-#: src/components/_layout/LayoutOptions.tsx:382
+#: src/components/_layout/LayoutOptions.tsx:414
 msgid "Battles on layout"
 msgstr "Batailles sur l'interface"
 
-#: src/components/_layout/LayoutOptions.tsx:377
+#: src/components/_layout/LayoutOptions.tsx:409
 msgid "Battles on map"
 msgstr "Batailles sur la carte"
 
@@ -5576,6 +5766,11 @@ msgstr "Batailles gagnées"
 #: src/components/_military/war/WarComparison.tsx:66
 msgid "Battles Won"
 msgstr "Batailles gagnées"
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:38
+#: src/components/_military/naval/navalShips.frontConfig.ts:19
+msgid "Battleship"
+msgstr ""
 
 #: src/components/_political/election/CandidateFormModal.tsx:56
 msgid "Become a Candidate"
@@ -5605,6 +5800,10 @@ msgstr "Hors taxes: les acheteurs ajoutent leur propre taxe en sus."
 msgid "Begins"
 msgstr "Commence"
 
+#: src/components/_military/naval/Naval4Header.tsx:132
+msgid "Behind"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1211
 msgid "Behind a false panel: two toolboxes nobody will admit to."
 msgstr "Derrière un faux panneau: deux boîtes à outils dont personne ne veut revendiquer la propriété."
@@ -5622,7 +5821,7 @@ msgid "Below {quitBelow}, from your choices"
 msgstr "Ci-dessous {quitBelow}, parmi tes choix"
 
 #: src/components/_economy/manager/managerStats.tsx:68
-#: src/components/_layout/LayoutOptions.tsx:594
+#: src/components/_layout/LayoutOptions.tsx:626
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:245
 #: src/components/_user/kits/KitsSettingsCog.tsx:82
 msgid "Best"
@@ -5659,7 +5858,7 @@ msgstr "Entre {0} et {1}"
 msgid "Between 1 and {maxMinLevel}"
 msgstr "Entre 1 et {maxMinLevel}"
 
-#: src/components/_political/country/CountryHeader.tsx:300
+#: src/components/_political/country/CountryHeader.tsx:312
 msgid "Between core and current. Sets most costs: battle orders, alliance, pacts, sworn enemy, laws and upgrade upkeep."
 msgstr "Entre légitime et actuel. Détermine la majeure partie des coûts: ordres de bataille, alliances, pactes, ennemis jurés, lois et entretien des améliorations."
 
@@ -5703,7 +5902,7 @@ msgstr "Bloquer (masquer le contenu)"
 msgid "Blocked user"
 msgstr "Utilisateur bloqué"
 
-#: src/components/_social/Tiptap.tsx:973
+#: src/components/_social/Tiptap.tsx:984
 msgid "Blocks"
 msgstr ""
 
@@ -5881,6 +6080,15 @@ msgstr "Buffs"
 msgid "Bug finder"
 msgstr "Dénicheur de bugs"
 
+#: src/components/_military/fleet/BuildShipModal.tsx:230
+msgid "Build"
+msgstr ""
+
+#. placeholder {0}: shipClassFrontConfig[selected.class].name()
+#: src/components/_military/fleet/BuildShipModal.tsx:228
+msgid "Build {0}"
+msgstr ""
+
 #: src/components/_layout/LoadingScreen.tsx:139
 msgid "build {build}"
 msgstr "build {build}"
@@ -5898,9 +6106,20 @@ msgstr "Créer une unité militaire"
 msgid "Build a second company!"
 msgstr "Construire une deuxième entreprise!"
 
+#: src/components/_military/fleet/BuildShipModal.tsx:131
+#: src/components/_military/fleet/CountryFleet.tsx:87
+#: src/components/_military/fleet/PortFleet.tsx:113
+msgid "Build ship"
+msgstr ""
+
 #: src/components/_military/mu/MuFormModal.tsx:134
 msgid "Build the military unit"
 msgstr "Créer l'unité militaire"
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:79
+#: src/components/_military/fleet/fleet.frontConfig.ts:119
+msgid "Building"
+msgstr ""
 
 #: src/components/_user/level/levelTrack.frontConfig.tsx:118
 msgid "Bulk dismantle"
@@ -6041,7 +6260,7 @@ msgstr "Démasquer le bluff"
 msgid "Call the firefighters"
 msgstr "Appeler les pompiers"
 
-#: src/components/_social/Tiptap.tsx:1012
+#: src/components/_social/Tiptap.tsx:1023
 msgid "Callout"
 msgstr "Appeler"
 
@@ -6081,6 +6300,7 @@ msgid "Can't sign defensive pacts"
 msgstr "Ne peut pas signer de pactes de défense"
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:214
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:167
 #: src/components/_military/order/BattleOrderList.tsx:210
 #: src/components/_political/election/CandidateFormModal.tsx:79
 #: src/components/_political/election/CongressPartyRegisterModal.tsx:73
@@ -6114,14 +6334,18 @@ msgstr "Résilier le contrat de mercenaire"
 msgid "Cancel my plan"
 msgstr ""
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:258
+msgid "Cancel withdrawal"
+msgstr ""
+
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:250
 #: src/components/_military/mercenaryContract/MercenaryContractModal.tsx:142
 #: src/components/_military/tournament/TournamentItem.tsx:81
-#: src/utils/translations.tsx:308
+#: src/utils/translations.tsx:309
 msgid "Cancelled"
 msgstr "Résilié"
 
-#: src/utils/translations.tsx:309
+#: src/utils/translations.tsx:310
 msgid "Cancelled by admin"
 msgstr "Annulé par un administrateur"
 
@@ -6182,6 +6406,11 @@ msgstr "Prendre soin"
 #: src/components/_economy/employee/employeeStats.tsx:669
 msgid "Cared for by manager"
 msgstr "Pris en charge par le manager"
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:44
+#: src/components/_military/naval/navalShips.frontConfig.ts:26
+msgid "Carrier"
+msgstr ""
 
 #: src/components/_other/shop/skin.frontConfig.tsx:593
 msgid "Carrot"
@@ -6384,6 +6613,22 @@ msgstr "Facturer des frais"
 msgid "Charged, no Supporter Plan"
 msgstr ""
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:340
+msgid "Chase with the {name}"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:182
+msgid "Chased by the {chaser}: it can be hit until it gets away at the next hull tick."
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:194
+msgid "Chasing: a submarine keeps its buff."
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:195
+msgid "Chasing: no buff until the next hull tick."
+msgstr ""
+
 #: src/components/_economy/itemOffer/itemOffer.frontConfig.tsx:11
 msgid "Cheapest"
 msgstr "Le moins cher"
@@ -6429,7 +6674,7 @@ msgstr "Chef"
 msgid "Chief Commander"
 msgstr "Commandant en chef des armées"
 
-#: src/components/_political/government/government.frontConfig.ts:67
+#: src/components/_political/government/government.frontConfig.ts:68
 msgid "Chief of Staff"
 msgstr "Chef de cabinet"
 
@@ -6480,8 +6725,8 @@ msgstr "Citoyen depuis"
 msgid "citizens"
 msgstr "citoyens"
 
-#: src/components/_political/country/CountryHeader.tsx:152
-#: src/components/_political/country/CountryHeader.tsx:237
+#: src/components/_political/country/CountryHeader.tsx:164
+#: src/components/_political/country/CountryHeader.tsx:249
 msgid "Citizens"
 msgstr "Citoyens"
 
@@ -6493,8 +6738,8 @@ msgstr "Les citoyens reçoivent un bonus lorsqu'ils se battent pour les alliés 
 msgid "Citizens vote for a party. Seats are split between the parties in proportion to their votes, and go to the members of each list in order. If a list is too short, its extra seats go to the other lists."
 msgstr "Les citoyens votent pour un parti. Les sièges sont répartis entre les partis proportionnellement aux suffrages obtenus, et sont attribués aux candidats de chaque liste selon l’ordre de présentation. Si une liste est trop courte, les sièges qui lui reviennent en excédent sont attribués aux autres listes."
 
-#: src/components/_political/country/CountryHeader.tsx:139
-#: src/components/_political/government/government.frontConfig.ts:104
+#: src/components/_political/country/CountryHeader.tsx:151
+#: src/components/_political/government/government.frontConfig.ts:106
 msgid "Citizenship"
 msgstr "Citoyenneté"
 
@@ -6503,7 +6748,7 @@ msgid "Citizenship Applications"
 msgstr "Demandes de citoyenneté"
 
 #. placeholder {0}: staticGameConfig.user.activeCitizenMinLevel
-#: src/components/_political/country/CountryHeader.tsx:243
+#: src/components/_political/country/CountryHeader.tsx:255
 msgid "Citizenship of this country, active and level {0}+"
 msgstr "Personnes ayant la citoyenneté de ce pays, actif et de niveau {0}+"
 
@@ -6659,7 +6904,7 @@ msgstr ""
 msgid "Closes in a few days without a reply"
 msgstr ""
 
-#: src/components/_layout/LayoutOptions.tsx:335
+#: src/components/_layout/LayoutOptions.tsx:339
 msgid "Clouds"
 msgstr "Nuages"
 
@@ -6711,7 +6956,7 @@ msgstr "Colonel"
 msgid "Color schemes are a Supporter Plan feature."
 msgstr "Les jeux de couleurs sont une fonctionnalité du plan Supporter."
 
-#: src/components/_layout/LayoutOptions.tsx:516
+#: src/components/_layout/LayoutOptions.tsx:548
 msgid "Colorblind mode"
 msgstr "Mode daltonien"
 
@@ -6752,7 +6997,7 @@ msgstr "Commodore"
 msgid "Common"
 msgstr "Commun"
 
-#: src/components/_political/government/government.frontConfig.ts:108
+#: src/components/_political/government/government.frontConfig.ts:110
 msgid "Communication"
 msgstr "Communication"
 
@@ -6826,10 +7071,10 @@ msgstr ""
 msgid "Complete {missionSetPercent}% of a daily, weekly or monthly set to unlock its bonus <0>XP</0>."
 msgstr "Termine {missionSetPercent}% d'une série quotidienne, hebdomadaire ou mensuelle pour débloquer ses <0>XP</0> de bonus."
 
-#: src/components/_economy/transaction/TransactionItem.tsx:304
+#: src/components/_economy/transaction/TransactionItem.tsx:305
 #: src/components/_military/mercenaryContract/MercenaryContractModal.tsx:144
 #: src/components/_user/milestone/MilestoneItem.tsx:350
-#: src/utils/translations.tsx:311
+#: src/utils/translations.tsx:312
 msgid "Completed"
 msgstr "Terminé"
 
@@ -7014,6 +7259,10 @@ msgstr "Pense à le donner à ton modérateur local"
 msgid "Construct"
 msgstr "Construire"
 
+#: src/components/_military/fleet/fleet.hooks.ts:162
+msgid "Construction started"
+msgstr ""
+
 #: src/components/_economy/inventory/ConsumeItems.tsx:84
 msgid "Consume items"
 msgstr "Consommer des objets"
@@ -7032,11 +7281,11 @@ msgstr "Le consommer augmente ton <0>Attaque</0> pendant {0}h.<1/> Puis diminue 
 msgid "Content Mod"
 msgstr "Modérateur de contenu"
 
-#: src/components/_layout/LayoutOptions.tsx:392
+#: src/components/_layout/LayoutOptions.tsx:424
 msgid "Contextual borders"
 msgstr "Frontières contextuelles"
 
-#: src/components/_layout/LayoutOptions.tsx:372
+#: src/components/_layout/LayoutOptions.tsx:404
 msgid "Continents"
 msgstr ""
 
@@ -7086,7 +7335,7 @@ msgstr "Contrat annulé (rollback)"
 #: src/components/_military/battle/BattleSideContractsModal.tsx:47
 #: src/components/_military/battle/LootSummaryRow.tsx:108
 #: src/components/_military/mu/MuHeader.tsx:210
-#: src/components/_political/country/CountryHeader.tsx:166
+#: src/components/_political/country/CountryHeader.tsx:178
 #: src/components/_political/stateArmy/stateArmy.frontConfig.tsx:23
 msgid "Contracts"
 msgstr "Contrats"
@@ -7154,12 +7403,12 @@ msgstr "Copier"
 msgid "Copy this token now. You won't be able to see it again! Use it in the <0>X-API-Key</0> header."
 msgstr "Copie ce jeton maintenant. Tu ne pourras plus le voir! Utilise-le dans l'en-tête <0>X-API-Key</0>."
 
-#: src/components/_political/country/CountryHeader.tsx:284
+#: src/components/_political/country/CountryHeader.tsx:296
 msgid "Core"
 msgstr "Légitime"
 
 #: src/components/_political/alliance/AllianceHeader.tsx:77
-#: src/components/_political/government/Government.tsx:284
+#: src/components/_political/government/Government.tsx:203
 msgid "Core development"
 msgstr "Développement interne"
 
@@ -7222,9 +7471,9 @@ msgstr "Pays"
 #: src/components/_layout/MoreButtonNav.tsx:129
 #: src/components/_military/battle/ActiveBattlesList.tsx:145
 #: src/components/_military/tournament/TournamentHeader.tsx:54
-#: src/components/_political/country/CountryHeader.tsx:82
+#: src/components/_political/country/CountryHeader.tsx:84
 #: src/components/_political/map/MapMenu.tsx:404
-#: src/components/_political/message/entityLink.frontConfig.tsx:35
+#: src/components/_political/message/entityLink.frontConfig.tsx:37
 #: src/components/_political/party/PartyHeader.tsx:83
 #: src/pages/market/jobs.tsx:31
 msgid "Country"
@@ -7464,7 +7713,7 @@ msgstr "Arbalète"
 msgid "Crush the union"
 msgstr "Écraser le syndicat"
 
-#: src/components/_political/country/CountryHeader.tsx:278
+#: src/components/_political/country/CountryHeader.tsx:290
 msgid "Current"
 msgstr "Actuel"
 
@@ -7501,11 +7750,11 @@ msgstr "Valeur actuelle"
 msgid "Currently"
 msgstr "Actuellement"
 
-#: src/components/_layout/LayoutOptions.tsx:409
+#: src/components/_layout/LayoutOptions.tsx:441
 msgid "Curved country names"
 msgstr "Noms de pays en arc"
 
-#: src/components/_layout/LayoutOptions.tsx:224
+#: src/components/_layout/LayoutOptions.tsx:228
 msgid "Custom"
 msgstr "Personnalisé"
 
@@ -7513,7 +7762,7 @@ msgstr "Personnalisé"
 msgid "Custom fonts are a Supporter Plan feature."
 msgstr "Les polices personnalisées sont une fonctionnalité du forfait Supporter."
 
-#: src/components/_political/government/Government.tsx:382
+#: src/components/_political/government/Government.tsx:351
 msgid "Custom title"
 msgstr "Titre personnalisé"
 
@@ -7536,6 +7785,10 @@ msgstr "Couper par des cartes de formation à la négociation."
 #: src/components/_economy/employee/training.frontConfig.tsx:262
 msgid "Cut corners"
 msgstr "Prendre des raccourcis"
+
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:233
+msgid "Cut if the attacker wins at sea."
+msgstr ""
 
 #: src/components/_economy/manager/ManagerRateFormModal.tsx:135
 msgid "Cut pay"
@@ -7566,8 +7819,8 @@ msgstr "Énergie quotidienne"
 msgid "Daily hits"
 msgstr "Coups quotidiens"
 
-#: src/components/_political/country/CountryHeader.tsx:197
-#: src/components/_political/country/CountryHeader.tsx:316
+#: src/components/_political/country/CountryHeader.tsx:209
+#: src/components/_political/country/CountryHeader.tsx:328
 #: src/components/_political/region/RegionHeader.tsx:79
 msgid "Daily income"
 msgstr "Recettes quotidiennes"
@@ -7608,11 +7861,10 @@ msgstr "Revenu quotidien"
 
 #: src/components/_economy/employee/CandidateCard.tsx:180
 #: src/components/_economy/employee/EmployeeModal.tsx:831
-#: src/components/_political/government/Government.tsx:300
 msgid "Daily wage"
 msgstr "Salaire quotidien"
 
-#: src/components/_political/government/Government.tsx:277
+#: src/components/_political/government/Government.tsx:198
 msgid "Daily wage paid from the country treasury."
 msgstr "Salaire quotidien versé par la trésorerie du pays."
 
@@ -7631,6 +7883,10 @@ msgstr "Dégâts par utilisateur"
 #: src/components/_military/damageRanking/BattleLoot.tsx:81
 msgid "Damage per item"
 msgstr "Dégâts par objet"
+
+#: src/components/_military/naval/Naval4Header.tsx:381
+msgid "Damage race"
+msgstr ""
 
 #: src/components/_military/damageRanking/DamageRankingSides.tsx:138
 msgid "Damage ranking"
@@ -7679,7 +7935,7 @@ msgstr "Ère sombre"
 msgid "Dark Era Pack"
 msgstr "Pack Ère sombre"
 
-#: src/components/_layout/LayoutOptions.tsx:430
+#: src/components/_layout/LayoutOptions.tsx:462
 msgid "Dark map"
 msgstr "Carte sombre"
 
@@ -7854,7 +8110,11 @@ msgstr "Par défaut"
 msgid "Default skins equipped!"
 msgstr "Skins par défaut équipés!"
 
-#: src/components/_military/hit/HitButton.tsx:640
+#: src/components/_military/naval/Naval4Header.tsx:584
+msgid "Defeat {ours} to {theirs}"
+msgstr ""
+
+#: src/components/_military/hit/HitButton.tsx:659
 msgid "Defend"
 msgstr "Défendre"
 
@@ -7871,7 +8131,7 @@ msgstr "Défenseur"
 msgid "Defenders"
 msgstr "Défenseurs"
 
-#: src/pages/region/[regionId]/index.tsx:165
+#: src/pages/region/[regionId]/index.tsx:174
 msgid "Defense damage"
 msgstr "Dégâts défensifs"
 
@@ -8018,6 +8278,11 @@ msgstr "Description (Optionnelle)"
 msgid "Description updated!"
 msgstr "Description mise à jour!"
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:50
+#: src/components/_military/naval/navalShips.frontConfig.ts:33
+msgid "Destroyer"
+msgstr ""
+
 #: src/components/_economy/company/CompanyDropdown.tsx:542
 msgid "Destruct"
 msgstr "Démolir"
@@ -8029,8 +8294,8 @@ msgid "Details"
 msgstr "Détails"
 
 #: src/components/_layout/map.frontConfig.tsx:45
-#: src/components/_political/country/CountryHeader.tsx:258
-#: src/components/_political/country/CountryHeader.tsx:268
+#: src/components/_political/country/CountryHeader.tsx:270
+#: src/components/_political/country/CountryHeader.tsx:280
 #: src/components/_political/region/RegionHeader.tsx:90
 #: src/components/_political/region/RegionTooltip.tsx:94
 #: src/components/_user/user/Development.tsx:11
@@ -8162,7 +8427,7 @@ msgstr "Désactivée"
 msgid "Disabled by a sanction until"
 msgstr ""
 
-#: src/components/_layout/LayoutOptions.tsx:420
+#: src/components/_layout/LayoutOptions.tsx:452
 msgid "Disabled upgrades"
 msgstr "Améliorations désactivées"
 
@@ -8224,6 +8489,11 @@ msgstr "Divisions"
 msgid "Do you even know what luck is?"
 msgstr "Tu sais ce que c'est la chance?"
 
+#: src/components/_military/fleet/CountryFleet.tsx:140
+#: src/components/_military/fleet/fleet.frontConfig.ts:84
+msgid "Docked"
+msgstr ""
+
 #: src/components/_user/mission/mission.frontConfig.tsx:431
 #: src/components/_user/user/skills.frontConfig.tsx:166
 #: src/components/_user/user/skills.frontConfig.tsx:167
@@ -8259,7 +8529,7 @@ msgid "Donation Summary"
 msgstr "Résumé des dons"
 
 #: src/components/_military/mu/MuHeader.tsx:202
-#: src/components/_political/country/CountryHeader.tsx:114
+#: src/components/_political/country/CountryHeader.tsx:116
 #: src/components/_political/party/PartyHeader.tsx:121
 #: src/pages/country/[countryId]/donations.tsx:17
 #: src/pages/mu/[muId]/donations.tsx:17
@@ -8285,6 +8555,11 @@ msgstr "Doubler la mise"
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:592
 msgid "Double or nothing: flip a coin with them"
 msgstr "Quitte ou double: joue à pile ou face avec eux"
+
+#: src/components/_military/naval/Naval4Header.tsx:137
+#: src/components/_military/naval/Naval4Header.tsx:237
+msgid "Doubled"
+msgstr ""
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:200
 msgid "Downgrade"
@@ -8354,7 +8629,7 @@ msgstr "Chances d'obtention"
 msgid "Durability"
 msgstr "Durabilité"
 
-#: src/components/_political/region/RegionAttackModal.tsx:253
+#: src/components/_political/region/RegionAttackModal.tsx:279
 #: src/components/_social/poll/PollEditorModal.tsx:253
 msgid "Duration"
 msgstr "Durée"
@@ -8499,7 +8774,7 @@ msgid "Economic skills"
 msgstr "Compétences économiques"
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:574
-#: src/components/_political/government/government.frontConfig.ts:97
+#: src/components/_political/government/government.frontConfig.ts:99
 msgid "Economy"
 msgstr "Économie"
 
@@ -8603,7 +8878,7 @@ msgid "Election vote open"
 msgstr "Le vote est ouvert"
 
 #: src/components/_other/events/EventElections.tsx:19
-#: src/components/_political/country/CountryHeader.tsx:133
+#: src/components/_political/country/CountryHeader.tsx:145
 #: src/pages/country/[countryId]/elections.tsx:28
 #: src/pages/country/[countryId]/index.tsx:269
 #: src/pages/party/[partyId]/index.tsx:91
@@ -8739,7 +9014,7 @@ msgstr "Employés des entreprises actives."
 msgid "Employees only age on days they work or train. Nothing yet today, so they stay the same age."
 msgstr "Les employés ne vieillissent que les jours où ils travaillent ou suivent une formation. Rien n’a eu lieu aujourd’hui, ils conservent donc le même âge."
 
-#: src/pages/region/[regionId]/index.tsx:153
+#: src/pages/region/[regionId]/index.tsx:162
 msgid "Empty"
 msgstr "Vide"
 
@@ -8792,6 +9067,9 @@ msgstr "Clôturer ce sondage?"
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:268
 #: src/components/_military/battle/BattleSystem.tsx:808
+#: src/components/_military/naval/Naval4BattleItem.tsx:323
+#: src/components/_military/naval/Naval4Header.tsx:262
+#: src/components/_military/naval/Naval4Header.tsx:498
 #: src/components/_military/tournament/TournamentHeader.tsx:84
 #: src/components/_military/war/WarHeader.tsx:69
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -8811,6 +9089,10 @@ msgstr "Se termine dans <0/>"
 #: src/components/_military/battle/ActiveBattlesList.tsx:159
 msgid "Enemies"
 msgstr "Ennemis"
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:181
+msgid "enemy"
+msgstr ""
 
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:333
 msgid "Enemy multiplier"
@@ -8920,7 +9202,7 @@ msgstr "Erreur"
 msgid "Est. daily income"
 msgstr "Recette quotidienne estimée"
 
-#: src/components/_political/country/CountryHeader.tsx:201
+#: src/components/_political/country/CountryHeader.tsx:213
 #: src/components/_political/map/MapMenu.tsx:508
 #: src/components/_political/region/RegionHeader.tsx:83
 msgid "Estimated daily income"
@@ -8952,6 +9234,10 @@ msgstr "Valeur estimée"
 msgid "Eureka"
 msgstr "Eurêka"
 
+#: src/components/_military/navalBattle/navalLive.tsx:185
+msgid "Even damage."
+msgstr ""
+
 #: src/components/_economy/employee/employeeStats.tsx:70
 #: src/components/_economy/employee/employeeStats.tsx:502
 #: src/components/_economy/employee/employeeStats.tsx:671
@@ -8978,9 +9264,21 @@ msgstr "Des événements concernant {lead} et d’autres personnes ont été tra
 msgid "Every {OUTPUT_DIVISOR} Production banks one point per hour, before bonuses."
 msgstr "Chaque {OUTPUT_DIVISOR} de production génère un point par heure, avant bonus."
 
+#: src/components/_military/naval/Naval4Header.tsx:218
+msgid "Every 2 min, the side ahead in damage gains the tick's points. Hull tick every 30 min."
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:217
+msgid "Every 2 min, the side ahead in damage gains the tick's points. Hull tick every 30 min. Demo: a game minute lasts {demoSeconds} s."
+msgstr ""
+
 #: src/components/_other/tour/tuto.frontConfig.tsx:330
 msgid "Every 2 minutes, the side with more <0>Damages</0> gains <1>Ground</1>. Your hits count."
 msgstr "Toutes les 2 minutes, le camp ayant infligé le plus de <0>Dégâts</0> gagne du <1>Terrain</1>. Tes coups comptent."
+
+#: src/components/_military/naval/Naval4Header.tsx:458
+msgid "Every 30 min, both lines take hull: {perTick} in all, more for the side that did more damage in these 30 min. Each side's part is split over the other's ships by where it aimed."
+msgstr ""
 
 #. placeholder {0}: contract.productionBonusPercent
 #. placeholder {1}: employeeConfig.skills.managementBonusPercentPerLevel
@@ -9153,7 +9451,7 @@ msgstr "Expérience"
 #: src/components/_military/mercenaryContract/MercenaryContractModal.tsx:146
 #: src/components/_user/welcomeGift/WelcomeGiftCard.tsx:158
 #: src/components/_user/welcomeGift/WelcomeGiftCard.tsx:162
-#: src/utils/translations.tsx:312
+#: src/utils/translations.tsx:313
 msgid "Expired"
 msgstr "Expiré"
 
@@ -9472,7 +9770,8 @@ msgstr "Terminé: ta récompense t'attend"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:432
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:287
-#: src/components/_political/government/Government.tsx:211
+#: src/components/_military/navalBattle/NavalBattleHeader.tsx:76
+#: src/components/_political/government/Government.tsx:240
 #: src/components/_political/government/Ministers.tsx:147
 msgid "Fire"
 msgstr "Licencier"
@@ -9486,7 +9785,7 @@ msgstr "Feu"
 msgid "Fire employee?"
 msgstr "Licencier ton employé?"
 
-#: src/components/_political/government/Government.tsx:223
+#: src/components/_political/government/Government.tsx:252
 msgid "Fire government member"
 msgstr "Révoquer un membre du gouvernement"
 
@@ -9513,6 +9812,10 @@ msgstr "Le premier des deux camps à atteindre <0>{pointsToWinRound}</0> points 
 msgid "First side to win {roundsToWin} rounds wins the battle."
 msgstr "Le premier des deux camps à remporter {roundsToWin} manches gagne la bataille."
 
+#: src/components/_military/naval/Naval4Header.tsx:126
+msgid "First to {pointsToWin} wins. The side ahead in damage gains the tick's points, a sink is worth {sinkTicks} ticks."
+msgstr ""
+
 #: src/utils/translations.tsx:57
 msgid "Fish"
 msgstr "Poisson"
@@ -9521,13 +9824,21 @@ msgstr "Poisson"
 msgid "Fixed. It looks great."
 msgstr "C’est corrigé. Le résultat est superbe."
 
-#: src/components/_layout/LayoutOptions.tsx:403
+#: src/components/_layout/LayoutOptions.tsx:435
 msgid "Flags"
 msgstr "Drapeaux"
 
 #: src/components/_other/shop/skin.frontConfig.tsx:158
 msgid "Flail"
 msgstr "Fléau"
+
+#: src/components/_political/country/CountryHeader.tsx:136
+msgid "Fleet"
+msgstr ""
+
+#: src/components/_military/fleet/NavalSendShipsModal.tsx:68
+msgid "Fleet right needed"
+msgstr ""
 
 #: src/components/_economy/employee/employee.traitMeta.ts:141
 msgid "Flight Risk"
@@ -9546,15 +9857,19 @@ msgstr "Priorité de résistance ici"
 msgid "Follow the battle orders of your country and your Military Unit: each one gives up to +{maxOrderBonus}% damage on the side it points to."
 msgstr "Suivre les ordres de bataille de ton pays et de ton unité militaire: chacun d'eux confère jusqu'à +{maxOrderBonus}% de dégâts pour le camp indiqué."
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:313
+msgid "Follow the fleet's target"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:153
 msgid "Follow-up"
 msgstr "Suivi"
 
-#: src/components/_layout/LayoutOptions.tsx:447
+#: src/components/_layout/LayoutOptions.tsx:479
 msgid "Font"
 msgstr "Police"
 
-#: src/components/_layout/LayoutOptions.tsx:463
+#: src/components/_layout/LayoutOptions.tsx:495
 msgid "Font size"
 msgstr "Taille de police"
 
@@ -9632,12 +9947,17 @@ msgid "Founding Father"
 msgstr "Père fondateur"
 
 #: src/components/_economy/caseBattle/CreateCaseBattleModal.tsx:172
+#: src/components/_military/fleet/BuildShipModal.tsx:41
 msgid "Free"
 msgstr ""
 
 #: src/pages/shop/index.tsx:183
 msgid "Free daily reward"
 msgstr "Récompense quotidienne gratuite"
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:327
+msgid "Free fire"
+msgstr ""
 
 #: src/components/_political/govType/govType.frontConfig.tsx:286
 msgid "Free national orders to defend, revolt in or retake its core regions"
@@ -9646,6 +9966,19 @@ msgstr "Ordres nationaux gratuits visant à défendre, se soulever ou reprendre 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:2533
 msgid "Free paper, blank on the back. The coworkers are delighted."
 msgstr "Papier gratuit, vierge au verso. Les collègues sont ravis."
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:69
+msgid "Free, no buff, fills a slot"
+msgstr ""
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:52
+msgid "Free, no buff. Fills a slot and allows a withdrawal; sinking it gives the usual points."
+msgstr ""
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:56
+#: src/components/_military/naval/navalShips.frontConfig.ts:40
+msgid "Frigate"
+msgstr ""
 
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:48
 msgid "from"
@@ -9669,7 +10002,7 @@ msgstr "Venant du développement et des taxes. Mis à jour horairement."
 msgid "From missions and milestones."
 msgstr "Venant des missions et étapes-clés."
 
-#: src/components/_political/country/CountryHeader.tsx:286
+#: src/components/_political/country/CountryHeader.tsx:298
 msgid "From population and average level, shared by the core regions. Sets unrest, government wages and revolution cost."
 msgstr "Venant de la population et du niveau moyen, partagés par les régions légitimes. Règle le niveau de troubles, les salaires gouvernementaux et le coût des révolutions."
 
@@ -9677,7 +10010,7 @@ msgstr "Venant de la population et du niveau moyen, partagés par les régions l
 msgid "From the alliance's share of world development."
 msgstr "Venant de la part de l’alliance dans le développement mondial."
 
-#: src/components/_political/country/CountryHeader.tsx:318
+#: src/components/_political/country/CountryHeader.tsx:330
 msgid "From the development of the regions held"
 msgstr "Venant du développement des régions détenues"
 
@@ -9809,7 +10142,7 @@ msgstr "Gemmes achetées"
 msgid "General"
 msgstr "Général d'armée"
 
-#: src/components/_layout/LayoutOptions.tsx:638
+#: src/components/_layout/LayoutOptions.tsx:670
 msgctxt "settings tab"
 msgid "General"
 msgstr "Général"
@@ -10007,11 +10340,11 @@ msgstr "Donne <0>{0}</0>"
 msgid "Gives coworkers <0>{trainerSessions}</0> extra training sessions a day, shared between them"
 msgstr "Donne aux collègues <0>{trainerSessions} </0> des sessions de formation supplémentaires par jour, partagées entre eux"
 
-#: src/components/_layout/LayoutOptions.tsx:322
+#: src/components/_layout/LayoutOptions.tsx:326
 msgid "Globe (experimental)"
 msgstr "Globe (expérimental)"
 
-#: src/components/_political/map/MapLibre.tsx:346
+#: src/components/_political/map/MapLibre.tsx:348
 msgid "Globe view isn't supported on this device"
 msgstr "La vue du globe n'est pas prise en charge sur cet appareil."
 
@@ -10070,9 +10403,10 @@ msgstr "Disparu"
 msgid "Good scrap, and at the bottom, a whole toolbox."
 msgstr "Bonne ferraille, et au fond, toute une boîte à outils."
 
-#: src/components/_political/country/CountryHeader.tsx:120
-#: src/components/_political/country/CountryHeader.tsx:213
+#: src/components/_political/country/CountryHeader.tsx:122
+#: src/components/_political/country/CountryHeader.tsx:225
 #: src/components/_political/country/CountryTooltip.tsx:116
+#: src/components/_political/government/Government.tsx:81
 #: src/components/_political/unrest/UnrestBar.tsx:82
 #: src/pages/country/[countryId]/index.tsx:179
 msgid "Government"
@@ -10107,7 +10441,7 @@ msgstr "Pénalité gouvernementale"
 msgid "Government type"
 msgstr "Régime politique"
 
-#: src/components/_political/government/Government.tsx:288
+#: src/components/_political/government/Government.tsx:195
 msgid "Government wage"
 msgstr "Salaire gouvernemental"
 
@@ -10131,7 +10465,7 @@ msgstr "Grand-mère l’a tricoté"
 msgid "Grant the title"
 msgstr "Accorder le titre"
 
-#: src/components/_layout/LayoutOptions.tsx:633
+#: src/components/_layout/LayoutOptions.tsx:665
 msgid "Graphics"
 msgstr "Graphismes"
 
@@ -10490,6 +10824,10 @@ msgstr "Munitions lourdes"
 msgid "Helmet"
 msgstr "Casque"
 
+#: src/components/_military/fleet/HelpBuildButton.tsx:38
+msgid "Help build"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:2793
 msgid "Help decipher it"
 msgstr "L'aider à le déchiffrer"
@@ -10522,8 +10860,8 @@ msgstr "Cacher l'e-mail"
 msgid "Hide results"
 msgstr "Cacher les résultats"
 
-#: src/components/_layout/LayoutOptions.tsx:223
-#: src/components/_layout/LayoutOptions.tsx:231
+#: src/components/_layout/LayoutOptions.tsx:227
+#: src/components/_layout/LayoutOptions.tsx:235
 msgid "High"
 msgstr "Élevé"
 
@@ -10719,9 +11057,18 @@ msgstr "Pétrole du QG"
 msgid "HQ oil costs x{multiplier}"
 msgstr "Le pétrole du QG coûte x{multiplier}"
 
-#: src/components/_social/Tiptap.tsx:839
+#: src/components/_social/Tiptap.tsx:850
 msgid "Huge"
 msgstr "Énorme"
+
+#: src/components/_military/naval/Naval4Header.tsx:457
+#: src/components/_military/naval/Naval4Header.tsx:494
+msgid "Hull tick"
+msgstr ""
+
+#: src/components/_military/navalBattle/navalLive.tsx:183
+msgid "Hull tick: we dealt {dealt}, took {took}"
+msgstr ""
 
 #: src/components/_user/user/skills.frontConfig.tsx:139
 #: src/components/_user/user/skills.frontConfig.tsx:140
@@ -10830,9 +11177,17 @@ msgstr "Improvisateur"
 msgid "In a Military Unit, ask your mates for help every {helpCooldownHours}h: each help gives you <0>{healthPerHelp}</0>."
 msgstr "Au sein d'une unité militaire, sollicite l'aide de tes camarades toutes les {helpCooldownHours}h : chaque aide t'apporte <0>{healthPerHelp}</0>."
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:94
+msgid "In battle"
+msgstr ""
+
 #: src/components/_military/battle/MyBattlesRecapCard.tsx:105
 msgid "In line for"
 msgstr "En attente de"
+
+#: src/components/_military/naval/Naval4Panels.tsx:80
+msgid "In port"
+msgstr ""
 
 #: src/components/_other/tour/TutorialGuidesList.tsx:43
 msgid "In progress"
@@ -10939,7 +11294,7 @@ msgstr "Exercice intensif"
 msgid "Intentional or repeated violations of this policy will result in a permanent ban."
 msgstr "Les violations intentionnelles ou répétées de cette politique entraîneront une interdiction permanente."
 
-#: src/components/_layout/LayoutOptions.tsx:635
+#: src/components/_layout/LayoutOptions.tsx:667
 msgid "Interface"
 msgstr "Interface"
 
@@ -10959,9 +11314,13 @@ msgstr "Tension interne au pays, accrue ou atténuée par ses citoyens."
 msgid "Interview him"
 msgstr "L'interroger"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:155
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:159
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:216
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:220
 msgid "Invasion"
+msgstr ""
+
+#: src/components/_military/fleet/NavalInvasionAlert.tsx:65
+msgid "Invasion at sea"
 msgstr ""
 
 #: src/components/_layout/LayoutMenu.tsx:137
@@ -11032,6 +11391,14 @@ msgstr "Cela ajoute également <0>1%</0> à la probabilité horaire d'apparition
 msgid "It applies right away, and they can resign over it."
 msgstr "Cela s’applique immédiatement, et ils peuvent démissionner pour cette raison."
 
+#: src/components/_military/navalBattle/navalLive.tsx:250
+msgid "It can be hit until it gets away: fire on it."
+msgstr ""
+
+#: src/components/_military/navalBattle/navalLive.tsx:249
+msgid "It can be hit until it gets away."
+msgstr ""
+
 #: src/components/_user/gdprRequest/GdprRequestPanel.tsx:38
 msgid "It can take a while to process and arrives by email. You won't be able to ask again for 1 month."
 msgstr ""
@@ -11064,13 +11431,17 @@ msgstr "Apparemment, cela a toujours été ainsi."
 msgid "It holds random items. Tap it."
 msgstr "Il contient des objets aléatoires. Appuie dessus."
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:177
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:264
 msgid "It is cut at once."
 msgstr ""
 
 #: src/components/_economy/employee/MoveEmployeeModal.tsx:297
 msgid "It is disabled: they will not work, age or train there."
 msgstr "C’est désactivé: ils n’y travailleront pas, n’y vieilliront pas et n’y suivront pas de formation."
+
+#: src/components/_military/fleet/ShipModal.tsx:187
+msgid "It is gone for good."
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1587
 msgid "It is not cursed"
@@ -11092,13 +11463,25 @@ msgstr "Ça ne peut que s'améliorer… peut-être"
 msgid "It smells like the dump. So does the workshop now."
 msgstr "Ça sent la décharge. L’atelier aussi, maintenant."
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:260
+msgid "It stays in line"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1572
 msgid "It still squeaks. It is definitely cursed now."
 msgstr "Ça grince toujours. C’est bel et bien maudit, maintenant."
 
+#: src/components/_military/navalBattle/navalLive.tsx:257
+msgid "It takes a free slot."
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1873
 msgid "It took eleven days and one sandwich. {name} and {partnerName} are old friends now."
 msgstr "Il a fallu onze jours et un sandwich. {name} et {partnerName} sont désormais de vieux amis."
+
+#: src/components/_military/navalBattle/navalLive.tsx:268
+msgid "It waits in the support list for a free slot."
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1570
 msgid "It was just the hinge."
@@ -11403,6 +11786,10 @@ msgstr "Continue à les former pour accroître tes profits."
 msgid "Keep working"
 msgstr "Continuer à travailler"
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:343
+msgid "Keeps its buff"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:95
 msgid "Kept between {minChance}% and {maxChance}%, fixed when the event appeared."
 msgstr "Maintenu entre {minChance}% et {maxChance}%, valeur fixée au moment de l'apparition de l'événement."
@@ -11537,17 +11924,21 @@ msgstr "Les couteaux n'acceptent pas de munitions"
 msgid "Laborer"
 msgstr "Ouvrier"
 
-#: src/components/_layout/LayoutOptions.tsx:539
+#: src/components/_military/fleet/InvasionFleet.tsx:65
+msgid "Land battle in <0/>"
+msgstr ""
+
+#: src/components/_layout/LayoutOptions.tsx:571
 #: src/components/_user/auth/WelcomeModal.tsx:216
 #: src/pages/index.tsx:272
 msgid "Language"
 msgstr "Langue"
 
-#: src/components/_social/Tiptap.tsx:837
+#: src/components/_social/Tiptap.tsx:848
 msgid "Large"
 msgstr "Grand"
 
-#: src/components/_social/Tiptap.tsx:838
+#: src/components/_social/Tiptap.tsx:849
 msgid "Larger"
 msgstr "Plus grand"
 
@@ -11618,7 +12009,7 @@ msgstr "Rire avec"
 msgid "Launch council election"
 msgstr "Lancer l'élection du conseil"
 
-#: src/components/_political/region/RegionAttackModal.tsx:340
+#: src/components/_political/region/RegionAttackModal.tsx:380
 msgid "Launch invasion"
 msgstr ""
 
@@ -11634,6 +12025,10 @@ msgstr "Lancer l'élection primaire"
 msgid "Launcher Sleigh"
 msgstr "Traîneau-lanceur"
 
+#: src/components/_political/message/entityLink.frontConfig.tsx:41
+msgid "Law"
+msgstr ""
+
 #: src/components/_political/allianceLaw/AllianceLaw.tsx:66
 #: src/components/_political/law/Law.tsx:70
 msgid "Law failed"
@@ -11646,7 +12041,7 @@ msgid "Law proposed"
 msgstr "Loi proposée"
 
 #: src/components/_political/alliance/AllianceHeader.tsx:112
-#: src/components/_political/country/CountryHeader.tsx:95
+#: src/components/_political/country/CountryHeader.tsx:97
 #: src/pages/alliance/[allianceId]/index.tsx:118
 #: src/pages/country/[countryId]/index.tsx:185
 #: src/pages/country/[countryId]/laws.tsx:27
@@ -11870,8 +12265,15 @@ msgstr "Les laisser se porter volontaires"
 msgid "Level"
 msgstr "Niveau"
 
+#. placeholder {0}: port.level
+#: src/components/_military/fleet/BuildShipModal.tsx:123
+msgid "level {0}"
+msgstr ""
+
 #. placeholder {0}: currentLevel + 1
 #. placeholder {0}: leveling.level
+#. placeholder {0}: port.level
+#: src/components/_military/fleet/CountryFleet.tsx:134
 #: src/components/_other/upgrade/UpgradeModal.tsx:356
 #: src/components/_user/user/Level.tsx:76
 msgid "Level {0}"
@@ -11988,7 +12390,7 @@ msgstr "Limite atteinte"
 msgid "Limited"
 msgstr "Limité"
 
-#: src/components/_layout/LayoutOptions.tsx:498
+#: src/components/_layout/LayoutOptions.tsx:530
 msgid "Line"
 msgstr "Ligne"
 
@@ -12169,12 +12571,16 @@ msgstr "Perdu"
 msgid "Lost region"
 msgstr "Région perdue"
 
+#: src/components/_military/navalBattle/navalLive.tsx:188
+msgid "Lost with {share}% of the damage."
+msgstr ""
+
 #: src/components/_other/shop/skin.frontConfig.tsx:23
 msgid "Love Paper Jet"
 msgstr "Chasseur en papier d'amour"
 
-#: src/components/_layout/LayoutOptions.tsx:221
-#: src/components/_layout/LayoutOptions.tsx:229
+#: src/components/_layout/LayoutOptions.tsx:225
+#: src/components/_layout/LayoutOptions.tsx:233
 msgid "Low"
 msgstr "Faible"
 
@@ -12182,11 +12588,11 @@ msgstr "Faible"
 msgid "Low tax"
 msgstr "Faible taxe"
 
-#: src/components/_layout/LayoutOptions.tsx:274
+#: src/components/_layout/LayoutOptions.tsx:278
 msgid "Lower is softer but saves battery and memory"
 msgstr "Faible est plus doux, mais économise la batterie et la mémoire."
 
-#: src/components/_layout/LayoutOptions.tsx:299
+#: src/components/_layout/LayoutOptions.tsx:303
 msgid "Lower simplifies borders, lighter when zoomed out"
 msgstr "Faible simplifie les bordures, elles deviennent plus légères lors d’un dézoom."
 
@@ -12347,7 +12753,7 @@ msgid "map"
 msgstr "carte"
 
 #: src/components/_layout/LayoutMapOptions.tsx:84
-#: src/components/_layout/LayoutOptions.tsx:634
+#: src/components/_layout/LayoutOptions.tsx:666
 msgid "Map"
 msgstr "Carte"
 
@@ -12356,24 +12762,40 @@ msgstr "Carte"
 msgid "Map Accent"
 msgstr "Carte des accents"
 
-#: src/components/_layout/LayoutOptions.tsx:415
+#: src/components/_layout/LayoutOptions.tsx:447
 msgid "Map icons"
 msgstr "Icônes sur la carte"
 
-#: src/components/_layout/LayoutOptions.tsx:271
+#: src/components/_layout/LayoutOptions.tsx:275
 msgid "Map pixel ratio"
 msgstr "Ratio de pixels de la carte"
 
-#: src/components/_layout/LayoutOptions.tsx:296
+#: src/components/_layout/LayoutOptions.tsx:300
 msgid "Map shape detail"
 msgstr "Détail de la forme sur la carte"
 
-#: src/components/_layout/LayoutOptions.tsx:425
+#: src/components/_layout/LayoutOptions.tsx:457
 msgid "Map textures"
 msgstr "Textures de la carte"
 
+#: src/components/_layout/LayoutOptions.tsx:381
+msgid "Map v1"
+msgstr ""
+
+#: src/components/_layout/LayoutOptions.tsx:383
+msgid "Map v2"
+msgstr ""
+
+#: src/components/_political/map/v2/MapLibreV2.tsx:217
+msgid "Map v2 couldn't load"
+msgstr ""
+
 #: src/components/_political/chat/ChatUnreadBar.tsx:83
 msgid "Mark as read"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:327
+msgid "Mark for the fleet"
 msgstr ""
 
 #: src/components/_economy/market/MarketHeader.tsx:37
@@ -12385,7 +12807,7 @@ msgstr ""
 msgid "Market"
 msgstr "Marché"
 
-#: src/components/_economy/transaction/TransactionItem.tsx:244
+#: src/components/_economy/transaction/TransactionItem.tsx:245
 msgid "Market average"
 msgstr "Moyenne du marché"
 
@@ -12402,7 +12824,7 @@ msgstr "Taxe du marché"
 msgid "Market tax {taxRate}% to <0/>"
 msgstr "Taxe de marché {taxRate}% à <0/>"
 
-#: src/components/_political/country/CountryHeader.tsx:205
+#: src/components/_political/country/CountryHeader.tsx:217
 msgid "Market taxes not included."
 msgstr "Les taxes du marché ne sont pas incluses."
 
@@ -12490,7 +12912,7 @@ msgstr "Peut-être qu'une musique épique aiderait ?"
 msgid "Maybe next time ^^"
 msgstr "Peut-être la prochaine fois ^^"
 
-#: src/components/_social/Tiptap.tsx:1057
+#: src/components/_social/Tiptap.tsx:1068
 msgid "Media"
 msgstr ""
 
@@ -12538,8 +12960,8 @@ msgstr "Flèches en acier médiévales"
 msgid "Medieval Stone Arrow"
 msgstr "Flèches en pierre médiévales"
 
-#: src/components/_layout/LayoutOptions.tsx:222
-#: src/components/_layout/LayoutOptions.tsx:230
+#: src/components/_layout/LayoutOptions.tsx:226
+#: src/components/_layout/LayoutOptions.tsx:234
 msgid "Medium"
 msgstr "Moyen"
 
@@ -12648,7 +13070,7 @@ msgstr "Enchères de mercenaires"
 msgid "Mercenary Contract"
 msgstr "Contrat de mercenariat"
 
-#: src/components/_political/government/government.frontConfig.ts:90
+#: src/components/_political/government/government.frontConfig.ts:92
 msgid "Mercenary contracts"
 msgstr "Contrats de mercenariat"
 
@@ -12782,7 +13204,7 @@ msgid "Milestones are lifetime goals that never reset. Check Progression for tie
 msgstr "Les étapes-clés sont des objectifs de vie qui ne sont jamais réinitialisés. Consulte la section Progression pour découvrir les paliers en attente d'être récupérés."
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:588
-#: src/components/_political/government/government.frontConfig.ts:80
+#: src/components/_political/government/government.frontConfig.ts:81
 msgid "Military"
 msgstr "Militaire"
 
@@ -12873,23 +13295,23 @@ msgstr "Niveau minimal pour voter"
 msgid "Minimum Management"
 msgstr "Gestion minimale"
 
-#: src/components/_political/government/government.frontConfig.ts:66
+#: src/components/_political/government/government.frontConfig.ts:67
 msgid "Minister of Communication"
 msgstr "Ministre de la Communication"
 
-#: src/components/_political/government/government.frontConfig.ts:62
+#: src/components/_political/government/government.frontConfig.ts:63
 msgid "Minister of Defense"
 msgstr "Ministre de la Défense"
 
-#: src/components/_political/government/government.frontConfig.ts:63
+#: src/components/_political/government/government.frontConfig.ts:64
 msgid "Minister of Economy"
 msgstr "Ministre de l'Économie"
 
-#: src/components/_political/government/government.frontConfig.ts:64
+#: src/components/_political/government/government.frontConfig.ts:65
 msgid "Minister of Foreign Affairs"
 msgstr "Ministre des Affaires étrangères"
 
-#: src/components/_political/government/government.frontConfig.ts:65
+#: src/components/_political/government/government.frontConfig.ts:66
 msgid "Minister of Interior"
 msgstr "Ministre de l'Intérieur"
 
@@ -12918,7 +13340,7 @@ msgstr "Manqué, {chance}% de probabilité"
 msgid "Missing <0>{missing}</0> to produce"
 msgstr "Manque <0>{missing}</0> pour produire"
 
-#: src/components/_layout/LayoutOptions.tsx:524
+#: src/components/_layout/LayoutOptions.tsx:556
 msgid "Mission tags"
 msgstr "Étiquettes de mission"
 
@@ -13059,6 +13481,10 @@ msgstr "Le plus cher"
 msgid "Most followed"
 msgstr ""
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:330
+msgid "Most of our players fire on it"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3639
 msgid "Mostly scrap, but good scrap."
 msgstr "Principalement de la ferraille, mais de la bonne ferraille."
@@ -13130,6 +13556,10 @@ msgstr "Transférer l'entreprise"
 msgid "Move to"
 msgstr "Transférer à"
 
+#: src/components/_military/naval/Naval4Panels.tsx:140
+msgid "Move up"
+msgstr ""
+
 #: src/components/_economy/manager/MoveManagerModal.tsx:198
 msgid "Move your manager?"
 msgstr "Transférer ton manager?"
@@ -13165,7 +13595,7 @@ msgstr "Déménager ton domicile vers une autre région coûte <0>{homeMoveConcr
 
 #: src/components/_layout/LayoutMenu.tsx:168
 #: src/components/_military/tournament/TournamentHeader.tsx:54
-#: src/components/_political/message/entityLink.frontConfig.tsx:34
+#: src/components/_political/message/entityLink.frontConfig.tsx:36
 #: src/components/_user/user/UserTooltip.tsx:167
 msgid "MU"
 msgstr "UM"
@@ -13310,6 +13740,7 @@ msgstr "Pantalon mythique"
 msgid "Mythic?! Your account is blessed"
 msgstr "Mythique ?! Ton compte est béni"
 
+#: src/components/_military/fleet/BuildShipModal.tsx:183
 #: src/components/_military/mu/MuFormModal.tsx:107
 #: src/components/_political/party/PartyFormModal.tsx:97
 msgid "Name"
@@ -13354,9 +13785,13 @@ msgstr "Nationalité"
 msgid "Nationality updated"
 msgstr "Nationalité mise à jour"
 
-#: src/components/_layout/LayoutOptions.tsx:348
+#: src/components/_layout/LayoutOptions.tsx:352
 msgid "Native map (experimental)"
 msgstr "Carte native (expérimental)"
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:132
+msgid "Nearest port: <0/>"
+msgstr ""
 
 #: src/components/_economy/inventory/ItemTooltip.tsx:156
 msgid "Needed to produce"
@@ -13392,7 +13827,7 @@ msgstr "Négocier: raisins mélangés"
 msgid "Negotiation"
 msgstr "Négociation"
 
-#: src/components/_layout/LayoutOptions.tsx:329
+#: src/components/_layout/LayoutOptions.tsx:333
 msgid "Neighbor and attack arcs on the map"
 msgstr "Arcs de voisinage et d'attaque sur la carte"
 
@@ -13491,6 +13926,10 @@ msgstr ""
 msgid "Never stop gambling"
 msgstr "N'arrête jamais de jouer"
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:287
+msgid "Never withdraw"
+msgstr ""
+
 #: src/components/_economy/itemOffer/itemOffer.frontConfig.tsx:9
 #: src/components/_other/shop/SkinPackItem.tsx:109
 #: src/components/_other/ticket/MyTicketList.tsx:42
@@ -13538,7 +13977,7 @@ msgstr "Nouvelle main"
 msgid "New leader"
 msgstr "Nouveau chef"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:105
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:152
 msgid "New link"
 msgstr ""
 
@@ -13793,6 +14232,18 @@ msgstr "Pas encore d'enchères"
 msgid "No boots"
 msgstr "Aucunes bottes"
 
+#: src/components/_military/navalBattle/navalLive.tsx:227
+msgid "No buff this tick, out of reach unless chased."
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:345
+msgid "No buff to lose"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:346
+msgid "No buff until the next hull tick"
+msgstr ""
+
 #: src/components/_economy/employee/RecruitModal.tsx:426
 msgid "No candidates"
 msgstr "Aucun candidat"
@@ -13844,6 +14295,10 @@ msgstr "Aucun jour travaillé pour l'instant"
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:421
 msgid "No defensive pact"
 msgstr "Aucun pacte de défense"
+
+#: src/components/_military/fleet/ShipPicker.tsx:106
+msgid "No docked ship"
+msgstr ""
 
 #: src/components/_economy/donation/DonationList.tsx:82
 msgid "No donations yet"
@@ -13902,6 +14357,11 @@ msgstr "Aucun casque"
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:294
 msgid "No history yet"
 msgstr "Aucun historique encore"
+
+#: src/components/_military/naval/Naval4Header.tsx:473
+#: src/components/_military/navalBattle/navalLive.tsx:172
+msgid "No hull damage"
+msgstr ""
 
 #: src/components/_economy/inventory/Inventory.tsx:245
 msgid "No items"
@@ -14009,7 +14469,7 @@ msgstr "Aucun trait négatif"
 msgid "No newcomers to welcome right now"
 msgstr "Aucun joueur débutant à accueillir pour le moment"
 
-#: src/components/_political/government/Government.tsx:266
+#: src/components/_political/government/Government.tsx:184
 msgid "No one nominated yet"
 msgstr "Aucun n'a encore été nommé"
 
@@ -14019,6 +14479,10 @@ msgstr "Aucun ordre"
 
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:49
 msgid "No other port"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Panels.tsx:194
+msgid "No other ships"
 msgstr ""
 
 #: src/components/_economy/inventory/Inventory.tsx:585
@@ -14046,6 +14510,14 @@ msgstr ""
 #: src/components/_user/user/SkillUpgrade.tsx:325
 msgid "No points left"
 msgstr "Aucun point restant"
+
+#: src/components/_military/fleet/BuildShipModal.tsx:144
+msgid "No port"
+msgstr ""
+
+#: src/components/_military/fleet/CountryFleet.tsx:118
+msgid "No ports"
+msgstr ""
 
 #: src/components/_user/user/SkillPresetsModal.tsx:309
 msgid "No presets saved yet."
@@ -14079,6 +14551,7 @@ msgstr "Aucun droit, titre uniquement"
 msgid "No romance on the clock"
 msgstr "Pas de romance pendant les heures de travail"
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:107
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:38
 msgid "No running port"
 msgstr ""
@@ -14087,13 +14560,22 @@ msgstr ""
 msgid "No scout left: <0/>"
 msgstr "Aucun scout restant: <0/>"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:95
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:142
 msgid "No sea links"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:141
 msgid "No session left: <0/>"
 msgstr "Aucune session restante: <0/>"
+
+#: src/components/_military/fleet/PortFleet.tsx:104
+msgid "No ship in construction"
+msgstr ""
+
+#: src/components/_military/fleet/CountryFleet.tsx:77
+#: src/components/_military/fleet/NavalSendShipsModal.tsx:68
+msgid "No ships"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:319
 msgid "No skill or stat moves these odds."
@@ -14156,6 +14638,11 @@ msgstr "Aucun vote pour l’instant"
 msgid "No wars found"
 msgstr "Aucune guerre retrouvée"
 
+#: src/components/_military/naval/Naval4Header.tsx:494
+msgid "No warship, no hull"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:117
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:32
 msgid "No way by sea"
 msgstr ""
@@ -14237,7 +14724,7 @@ msgstr "Personne ne travaille ici pour l’instant."
 msgid "Nobody yet"
 msgstr "Personne encore"
 
-#: src/components/_political/government/Government.tsx:201
+#: src/components/_political/government/Government.tsx:231
 #: src/components/_political/government/MinisterModal.tsx:200
 #: src/components/_political/government/NominateForm.tsx:81
 msgid "Nominate"
@@ -14247,7 +14734,7 @@ msgstr "Nommer"
 msgid "Nominate <0/> as leader"
 msgstr "Nommer <0/> comme chef"
 
-#: src/components/_political/government/Government.tsx:320
+#: src/components/_political/government/Government.tsx:289
 msgid "Nominate a {title}"
 msgstr "Nommer un {title}"
 
@@ -14270,18 +14757,23 @@ msgstr "Nommé au gouvernement"
 
 #: src/components/_economy/employee/employeeStats.tsx:472
 #: src/components/_economy/employee/EmployeeTooltip.tsx:224
-#: src/components/_layout/LayoutOptions.tsx:496
+#: src/components/_layout/LayoutOptions.tsx:528
+#: src/components/_military/naval/Naval4Actions.tsx:113
 #: src/components/_user/user/UserEffectSelector.tsx:55
 msgid "None"
 msgstr "Aucun"
 
-#: src/components/_political/region/RegionAttackModal.tsx:279
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:36
+msgid "None of your ports reaches it"
+msgstr ""
+
+#: src/components/_political/region/RegionAttackModal.tsx:305
 msgid "None of your ports reaches it by sea"
 msgstr ""
 
 #: src/components/_political/law/LawFormModal.tsx:279
 #: src/components/_political/law/LawFormModal.tsx:361
-#: src/components/_social/Tiptap.tsx:836
+#: src/components/_social/Tiptap.tsx:847
 msgid "Normal"
 msgstr "Neutre"
 
@@ -14301,6 +14793,10 @@ msgstr "Toutes les formes d'aide ne sont pas considérées comme un renforcement
 msgid "Not applied while they are away"
 msgstr "Ne s’applique pas pendant leur absence"
 
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:35
+msgid "Not at war with this country"
+msgstr ""
+
 #: src/components/_other/ticket/ticket.hooks.ts:213
 msgid "Not available while banned"
 msgstr ""
@@ -14317,6 +14813,10 @@ msgstr "Pas mal!"
 msgid "Not connected for days: no bonus and no pay until they return."
 msgstr "Absence de connexion pendant plusieurs jours: aucun bonus ni aucune rémunération jusqu’au retour."
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:116
+msgid "Not docked"
+msgstr ""
+
 #: src/components/_user/userReports/userReports.hooks.ts:21
 msgid "Not English in global chat"
 msgstr "Pas d'anglais dans le chat global"
@@ -14329,6 +14829,10 @@ msgstr "Pas assez de papier pour l'entretien quotidien: les bonus de dégâts d'
 msgid "Not enough participants"
 msgstr "Pas assez de participants"
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:109
+msgid "Not enough steel or concrete"
+msgstr ""
+
 #: src/components/_economy/inventory/case/cases.frontConfig.tsx:36
 msgid "Not impressive, but not shameful"
 msgstr "Pas impressionnant, mais pas honteux"
@@ -14337,11 +14841,15 @@ msgstr "Pas impressionnant, mais pas honteux"
 msgid "Not in any alliance"
 msgstr "N'est dans aucune alliance"
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:250
+msgid "Not in line"
+msgstr ""
+
 #: src/components/_military/battle/BattleDamageBonuses.tsx:222
 msgid "Not linked to capital"
 msgstr "Non reliée à la capitale"
 
-#: src/pages/region/[regionId]/index.tsx:161
+#: src/pages/region/[regionId]/index.tsx:170
 msgid "Not linked to its owner's capital."
 msgstr "Non reliée à la capitale de son propriétaire."
 
@@ -14392,7 +14900,7 @@ msgstr "Ni ton pays ni un allié"
 msgid "Notes on an arm"
 msgstr "Notes sur un bras"
 
-#: src/components/_political/message/EntityLinkPicker.tsx:297
+#: src/components/_political/message/EntityLinkPicker.tsx:318
 msgid "Nothing found"
 msgstr ""
 
@@ -14426,6 +14934,10 @@ msgstr "Préférences de notification"
 #: src/pages/notifications.tsx:30
 msgid "Notifications"
 msgstr "Notifications"
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:137
+msgid "now"
+msgstr ""
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:316
 msgid "Now"
@@ -14484,7 +14996,7 @@ msgstr "Chances"
 #: src/components/_political/alliance/AllianceMemberRow.tsx:79
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:246
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:263
-#: src/components/_political/government/Government.tsx:282
+#: src/components/_political/government/Government.tsx:201
 #: src/components/_user/user/MilitaryRank.tsx:97
 #: src/components/_user/user/MilitaryRankIcon.tsx:53
 msgid "of"
@@ -14506,7 +15018,7 @@ msgstr "De versement"
 msgid "Of region development"
 msgstr "Du développement de la région"
 
-#: src/components/_layout/LayoutOptions.tsx:116
+#: src/components/_layout/LayoutOptions.tsx:117
 msgid "Off"
 msgstr "Désactivé"
 
@@ -14531,7 +15043,7 @@ msgstr "Proposez à <0/> de devenir une armée d'État. Le pays fournit du pétr
 msgid "Offer declined"
 msgstr "Offre déclinée"
 
-#: src/components/_economy/transaction/TransactionItem.tsx:301
+#: src/components/_economy/transaction/TransactionItem.tsx:302
 msgid "Offer placed"
 msgstr "Offre placée"
 
@@ -14580,7 +15092,7 @@ msgstr "Le plus ancien"
 msgid "Omg, so OP"
 msgstr "Oh mon dieu, trop OP"
 
-#: src/components/_layout/LayoutOptions.tsx:125
+#: src/components/_layout/LayoutOptions.tsx:126
 msgid "On"
 msgstr "Activé"
 
@@ -14623,6 +15135,10 @@ msgstr "Un cadeau de gemmes par jour."
 #: src/components/_economy/employee/RecruitDrawOdds.tsx:141
 msgid "One of your Recruiters scouted this hand: rolled as if you had {recruiterBoost} more Management levels."
 msgstr "L'un de tes recruteurs a déniché cette main: le tirage a été effectué comme si tu disposais de {recruiterBoost} niveaux de Gestion supplémentaires."
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:108
+msgid "One patrol boat per port"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3811
 msgid "One prank goes too far. {name} and {partnerName} are sworn enemies now."
@@ -14778,6 +15294,10 @@ msgstr "Ouvrir toutes les caisses"
 msgid "Open article"
 msgstr "Ouvrir l’article"
 
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:39
+msgid "Open battle right needed"
+msgstr ""
+
 #: src/components/_economy/transaction/TransactionList.tsx:85
 msgid "Open Case"
 msgstr "Ouvrir la caisse"
@@ -14875,6 +15395,10 @@ msgstr ""
 msgid "Opens itself in <0/>"
 msgstr ""
 
+#: src/components/_military/fleet/InvasionFleet.tsx:71
+msgid "Opens when you win at sea. Lose and the invasion ends."
+msgstr ""
+
 #: src/components/_other/shop/skinPack.frontConfig.tsx:76
 msgid "Operation Rudolph"
 msgstr "Opération Rudolph"
@@ -14962,9 +15486,37 @@ msgstr "Autres"
 msgid "Other bugs go to #bugs on our Discord"
 msgstr ""
 
+#: src/components/_military/naval/Naval4Header.tsx:462
+msgid "Our damage share"
+msgstr ""
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:68
+msgid "Our patrol boat"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:125
+msgid "Our points"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Panels.tsx:250
+msgid "Our reserves"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:386
+msgid "Ours"
+msgstr ""
+
 #: src/components/_other/tour/tuto.frontConfig.tsx:349
 msgid "Out of Health?"
 msgstr "En manque de santé?"
+
+#: src/components/_military/navalBattle/navalLive.tsx:230
+msgid "Out of reach unless we chase it."
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:298
+msgid "Out of reach while it withdraws"
+msgstr ""
 
 #: src/components/_political/allianceLaw/AllianceLaw.tsx:72
 #: src/components/_political/law/Law.tsx:78
@@ -15119,7 +15671,7 @@ msgstr "Les partis ne peuvent plus initier de résistance"
 
 #: src/components/_layout/LayoutRightIcons.tsx:304
 #: src/components/_layout/MoreButtonNav.tsx:138
-#: src/components/_political/message/entityLink.frontConfig.tsx:38
+#: src/components/_political/message/entityLink.frontConfig.tsx:40
 #: src/components/_political/party/PartyHeader.tsx:73
 #: src/components/_user/notification/notificationPrefs.categories.ts:181
 #: src/pages/user/[userId]/index.tsx:215
@@ -15258,6 +15810,16 @@ msgstr "Patriotique"
 msgid "Patriotic bonus {0} → {1}"
 msgstr "Bonus patriotique {0} → {1}"
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:478
+msgid "Patrol"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:68
+#: src/components/_military/naval/navalShips.frontConfig.ts:51
+#: src/components/_military/naval/navalShips.frontConfig.ts:59
+msgid "Patrol boat"
+msgstr ""
+
 #: src/components/_economy/employee/WorkforceReorganize.tsx:492
 #: src/components/_economy/employee/WorkforceReorganize.tsx:495
 #: src/components/_economy/employee/WorkforceReorganize.tsx:501
@@ -15371,7 +15933,7 @@ msgid "Peace made"
 msgstr "Paix conclue"
 
 #: src/components/_user/welcomeGift/WelcomeNewcomerList.tsx:229
-#: src/utils/translations.tsx:314
+#: src/utils/translations.tsx:315
 msgid "Pending"
 msgstr "En attente"
 
@@ -15441,6 +16003,14 @@ msgstr "Par point"
 #: src/components/_political/alliance/AllianceBattleBonus.tsx:147
 msgid "Per point of share above {plateauPercent}%"
 msgstr "Par point de part au-delà de {plateauPercent}%"
+
+#: src/components/_military/naval/Naval4Header.tsx:131
+msgid "Per point tick"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:141
+msgid "Per sink"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3628
 msgid "Perfectly good stuff"
@@ -15518,6 +16088,10 @@ msgstr "Choisir une catégorie"
 msgid "Pick a fight!"
 msgstr "Choisis un combat!"
 
+#: src/components/_military/fleet/ShipModal.tsx:169
+msgid "Pick a port"
+msgstr ""
+
 #: src/components/_user/kits/KitEditor.tsx:153
 msgid "Pick a rarity, then click slots. The kit number paints the whole kit."
 msgstr "Choisis un niveau de rareté, puis cliques sur les emplacements. Le numéro du kit définit l'apparence de l'ensemble du kit."
@@ -15543,6 +16117,7 @@ msgid "Pick up to {maxItemsPerListing} weapons or equipment in perfect condition
 msgstr "Sélectionne jusqu’à {maxItemsPerListing} armes ou équipements en parfait état à mettre en vente."
 
 #: src/components/_economy/employee/TrainingHistory.tsx:338
+#: src/components/_military/fleet/ShipPicker.tsx:45
 msgid "Picked"
 msgstr "Choisi"
 
@@ -15599,12 +16174,16 @@ msgstr "Plante un arbre dans le data center"
 msgid "Platinum MU League Champion"
 msgstr "Champion de la ligue des UM - Platine"
 
+#: src/components/_military/naval/Naval4Header.tsx:593
+msgid "Play again"
+msgstr ""
+
 #: src/components/_other/shop/SkinSoundIcon.tsx:33
 msgid "Play hit sound"
 msgstr "Jouer le bruit d'impact"
 
 #: src/components/_other/ticket/ticket.hooks.ts:84
-#: src/components/_political/message/entityLink.frontConfig.tsx:33
+#: src/components/_political/message/entityLink.frontConfig.tsx:35
 msgid "Player"
 msgstr ""
 
@@ -15625,6 +16204,10 @@ msgstr ""
 #: src/components/_political/region/RegionHeader.tsx:110
 msgid "Players currently in this region."
 msgstr "Joueurs présents actuellement dans cette région."
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:329
+msgid "Players spread their fire, lowest hull first"
+msgstr ""
 
 #: src/components/_military/battle/BattleHeader.tsx:253
 msgid "Players watching this battle right now (refreshes every 30 seconds)."
@@ -15661,6 +16244,18 @@ msgstr "Ploutocratie"
 #: src/components/_economy/employee/employee.frontConfig.tsx:108
 msgid "Poached"
 msgstr "A été débauché"
+
+#: src/components/_military/naval/Naval4Header.tsx:214
+msgid "Point tick"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:225
+msgid "Points a tick"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.hooks.ts:181
+msgid "Points added"
+msgstr ""
 
 #: src/components/_economy/employee/employeeStats.tsx:231
 msgid "Points per hour"
@@ -15735,8 +16330,21 @@ msgstr "Article populaire"
 msgid "Population"
 msgstr "Population"
 
+#: src/components/_military/fleet/BuildShipModal.tsx:137
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:113
 msgid "Port"
+msgstr ""
+
+#: src/components/_military/fleet/PortFleet.tsx:79
+msgid "Port level {level}"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:106
+msgid "Port level too low"
+msgstr ""
+
+#: src/components/_military/fleet/CountryFleet.tsx:116
+msgid "Ports"
 msgstr ""
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
@@ -15814,7 +16422,7 @@ msgstr "Le premium commence à marcher"
 msgid "Preparing"
 msgstr ""
 
-#: src/components/_layout/LayoutOptions.tsx:237
+#: src/components/_layout/LayoutOptions.tsx:241
 msgid "Preset"
 msgstr "Préréglage"
 
@@ -15832,7 +16440,7 @@ msgid "Presets"
 msgstr "Préréglages"
 
 #: src/components/_political/country/CountryTooltip.tsx:123
-#: src/components/_political/government/Government.tsx:105
+#: src/components/_political/government/Government.tsx:104
 #: src/components/_political/government/GovernmentScroll.tsx:43
 #: src/components/_user/user/UserBadges.tsx:184
 msgid "President"
@@ -15968,7 +16576,7 @@ msgstr "Le prix s'aligne automatiquement sur les commandes existantes"
 msgid "Price for you, tax included"
 msgstr "Prix pour toi, taxes incluses"
 
-#: src/components/_economy/transaction/TransactionItem.tsx:237
+#: src/components/_economy/transaction/TransactionItem.tsx:238
 msgid "Price vs average"
 msgstr "Prix par rapport à la moyenne"
 
@@ -16131,7 +16739,7 @@ msgstr "Professionnels uniquement (5+ rep)"
 #: src/components/_military/tournament/TournamentHeader.tsx:143
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:95
 #: src/components/_political/alliance/AllianceHeader.tsx:106
-#: src/components/_political/country/CountryHeader.tsx:89
+#: src/components/_political/country/CountryHeader.tsx:91
 #: src/components/_political/party/PartyHeader.tsx:97
 #: src/components/_political/region/RegionHeader.tsx:61
 #: src/components/_user/user/MyAvatar.tsx:29
@@ -16668,7 +17276,7 @@ msgstr "Le recrutement coûte de l'<0>Énergie</0>."
 msgid "Recruitment"
 msgstr "Recrutement"
 
-#: src/components/_layout/LayoutOptions.tsx:394
+#: src/components/_layout/LayoutOptions.tsx:426
 msgid "Red between countries at war, blue between allies, gray otherwise. Replaces your country outline"
 msgstr "Rouge entre pays en guerre, bleu entre alliés, gris dans les autres cas. Remplace le contour de ton pays."
 
@@ -16759,7 +17367,7 @@ msgstr "Régénère <0>{0}</0> lors de la consommation"
 #: src/components/_military/mu/MuHeader.tsx:135
 #: src/components/_military/mu/MuTooltip.tsx:109
 #: src/components/_political/map/MapMenu.tsx:398
-#: src/components/_political/message/entityLink.frontConfig.tsx:36
+#: src/components/_political/message/entityLink.frontConfig.tsx:38
 #: src/components/_political/party/PartyFormModal.tsx:107
 #: src/components/_political/party/PartyHeader.tsx:89
 #: src/components/_political/party/PartyTooltip.tsx:93
@@ -16795,7 +17403,7 @@ msgid "regions"
 msgstr "régions"
 
 #: src/components/_economy/strategicResource/StrategicResourceBloc.tsx:75
-#: src/components/_political/country/CountryHeader.tsx:146
+#: src/components/_political/country/CountryHeader.tsx:158
 msgid "Regions"
 msgstr "Régions"
 
@@ -16889,7 +17497,7 @@ msgstr "Le rejeter"
 #: src/components/_other/ticket/ticket.hooks.ts:148
 #: src/components/_other/ticket/ticket.hooks.ts:166
 #: src/components/_political/law/GenericLawStatus.tsx:42
-#: src/utils/translations.tsx:315
+#: src/utils/translations.tsx:316
 msgid "Rejected"
 msgstr "Rejetée"
 
@@ -16901,7 +17509,7 @@ msgstr ""
 msgid "Relegation"
 msgstr "Relégation"
 
-#: src/components/_layout/LayoutOptions.tsx:349
+#: src/components/_layout/LayoutOptions.tsx:353
 msgid "Reloads the app"
 msgstr "Recharge l’application"
 
@@ -17004,7 +17612,7 @@ msgstr "Supprimer la citation"
 msgid "Remove the current party leader from their position"
 msgstr "Destituer le chef de parti actuel de ses fonctions"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:176
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:263
 msgid "Remove this link?"
 msgstr ""
 
@@ -17032,13 +17640,13 @@ msgstr "Retiré des éléments enregistrés"
 #: src/components/_economy/company/CompanyDropdown.tsx:363
 #: src/components/_economy/employee/EmployeeModal.tsx:418
 #: src/components/_economy/employee/EmployeeRenameModal.tsx:83
-#: src/components/_political/government/Government.tsx:193
+#: src/components/_political/government/Government.tsx:224
 #: src/components/_user/user/SkillPresetsModal.tsx:231
 msgid "Rename"
 msgstr "Renommer"
 
 #. placeholder {0}: formProps.defaultTitle
-#: src/components/_political/government/Government.tsx:353
+#: src/components/_political/government/Government.tsx:322
 msgid "Rename {0}"
 msgstr "Renommer {0}"
 
@@ -17081,11 +17689,15 @@ msgstr "Réorganiser"
 msgid "Reorder companies"
 msgstr "Réorganiser les entreprises"
 
-#: src/components/_political/government/Government.tsx:201
+#: src/components/_military/fleet/ShipModal.tsx:215
+msgid "Repair {missingHull} hull"
+msgstr ""
+
+#: src/components/_political/government/Government.tsx:231
 msgid "Replace"
 msgstr "Remplacer"
 
-#: src/components/_political/government/Government.tsx:320
+#: src/components/_political/government/Government.tsx:289
 msgid "Replace {title}"
 msgstr "Remplacer {title}"
 
@@ -17222,6 +17834,10 @@ msgstr "Relancer tout"
 msgid "Reroll Mission"
 msgstr "Relancer la mission"
 
+#: src/components/_military/naval/Naval4Panels.tsx:244
+msgid "Reserves"
+msgstr ""
+
 #: src/components/_economy/employee/WorkforceReorganize.tsx:702
 #: src/components/_user/user/UserSkills.tsx:263
 msgid "Reset"
@@ -17255,7 +17871,7 @@ msgstr "Réinitialiser tes compétences"
 msgid "Reset your skills to reassign"
 msgstr "Réinitialiser tes compétences pour les réassigner"
 
-#: src/pages/region/[regionId]/index.tsx:101
+#: src/pages/region/[regionId]/index.tsx:110
 msgid "Reshuffle in"
 msgstr "Redistribution dans"
 
@@ -17269,7 +17885,7 @@ msgstr "Résidents"
 msgid "Resign from this position?"
 msgstr "Démissionner de ce poste?"
 
-#: src/components/_military/hit/HitButton.tsx:635
+#: src/components/_military/hit/HitButton.tsx:654
 #: src/components/_user/mission/mission.frontConfig.tsx:894
 msgid "Resist"
 msgstr "Résister"
@@ -17279,7 +17895,7 @@ msgstr "Résister"
 #: src/components/_military/battle/BattleDamageBonuses.tsx:246
 #: src/components/_political/region/ResistanceBar.tsx:75
 #: src/components/_political/region/ResistanceFocusItem.tsx:43
-#: src/pages/region/[regionId]/index.tsx:119
+#: src/pages/region/[regionId]/index.tsx:128
 msgid "Resistance"
 msgstr "Résistance"
 
@@ -17296,7 +17912,7 @@ msgstr "Contributeurs à la résistance"
 msgid "Resistance focused by <0/>"
 msgstr "Résistance priorisée par <0/>"
 
-#: src/components/_military/battle/BattleName.tsx:155
+#: src/components/_military/battle/BattleName.tsx:158
 msgid "Resistance for {regionName} {score}"
 msgstr "Résistance pour {regionName} {score}"
 
@@ -17401,7 +18017,7 @@ msgstr "Révolte"
 msgid "Revolt started!"
 msgstr "Révolte commencée!"
 
-#: src/components/_military/battle/BattleName.tsx:160
+#: src/components/_military/battle/BattleName.tsx:163
 msgid "Revolution {score}"
 msgstr "Révolution {score}"
 
@@ -17448,7 +18064,7 @@ msgstr "Fusil"
 msgid "Right after you pick {answer} in {source}."
 msgstr "Juste après avoir choisi {answer} dans {source}."
 
-#: src/components/_political/government/Government.tsx:182
+#: src/components/_political/government/Government.tsx:213
 #: src/components/_political/government/Ministers.tsx:121
 msgid "Rights"
 msgstr "Droits"
@@ -17469,7 +18085,7 @@ msgstr "Intégré {rolled}"
 msgid "Rolled at hire"
 msgstr "Intégré lors de l’embauche"
 
-#: src/utils/translations.tsx:310
+#: src/utils/translations.tsx:311
 msgid "Rolled back by admin"
 msgstr "Annulé par l'administrateur"
 
@@ -17680,6 +18296,18 @@ msgstr "À court de ressources"
 msgid "Rusty Sickle"
 msgstr "Faucille rouillée"
 
+#: src/components/_military/fleet/ShipModal.tsx:228
+msgid "Sail"
+msgstr ""
+
+#: src/components/_military/fleet/ShipModal.tsx:164
+msgid "Sail to"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.frontConfig.ts:89
+msgid "Sailing"
+msgstr ""
+
 #: src/components/_economy/employee/employee.traitMeta.ts:146
 msgid "Salvager"
 msgstr "Récupérateur"
@@ -17770,7 +18398,7 @@ msgstr "Pantalon de père Noël"
 #: src/components/_economy/manager/ManagerOfferFormModal.tsx:199
 #: src/components/_economy/manager/ManagerRateFormModal.tsx:135
 #: src/components/_military/order/BattleOrderList.tsx:220
-#: src/components/_political/government/Government.tsx:408
+#: src/components/_political/government/Government.tsx:377
 #: src/components/_political/government/MinisterModal.tsx:200
 #: src/components/_political/party/PartyCongressListModal.tsx:235
 #: src/components/_political/party/PartyDescriptionModal.tsx:72
@@ -17861,6 +18489,14 @@ msgstr "La science le confirme : le jambon, ça marche. L’ensemble du processu
 msgid "Scouts <0>{recruiterScouts}</0> recruit hand a day for any of your companies: rarer candidates, as if you had <1>+{recruiterBoost}</1> Management"
 msgstr "Les recruteurs <0>{recruiterScouts}</0> dénichent chaque jour une recrue pour l'une de tes entreprises: des candidats plus rares, comme si tu disposais de <1>+{recruiterBoost}</1> en Gestion."
 
+#: src/components/_military/fleet/ShipModal.tsx:191
+msgid "Scrap"
+msgstr ""
+
+#: src/components/_military/fleet/ShipModal.tsx:186
+msgid "Scrap this ship?"
+msgstr ""
+
 #: src/utils/translations.tsx:61
 msgid "Scraps"
 msgstr "Ferraille"
@@ -17877,16 +18513,38 @@ msgstr "Fais un screenshot ou personne ne te croira"
 msgid "Screenshots"
 msgstr ""
 
-#: src/components/_political/seaLink/seaLink.hooks.ts:120
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:232
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:236
+msgid "Sea battle"
+msgstr ""
+
+#: src/components/_military/fleet/InvasionFleet.tsx:54
+msgid "Sea battle at <0/>"
+msgstr ""
+
+#. placeholder {0}: seaTileName(option.seaTile)
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:128
+msgid "Sea battle in the {0}"
+msgstr ""
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:65
+msgid "Sea battle started"
+msgstr ""
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:40
+msgid "Sea battles are off"
+msgstr ""
+
+#: src/components/_political/seaLink/seaLink.hooks.ts:163
 msgid "Sea link removed"
 msgstr ""
 
-#: src/components/_political/seaLink/seaLink.hooks.ts:97
+#: src/components/_political/seaLink/seaLink.hooks.ts:140
 msgid "Sea link started"
 msgstr ""
 
-#: src/components/_layout/LayoutOptions.tsx:360
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:79
+#: src/components/_layout/LayoutOptions.tsx:392
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:124
 msgid "Sea links"
 msgstr ""
 
@@ -17902,7 +18560,7 @@ msgstr ""
 msgid "Sea links up to {0} sea tiles long.<0/>{1} link slots."
 msgstr ""
 
-#: src/components/_layout/LayoutOptions.tsx:366
+#: src/components/_layout/LayoutOptions.tsx:398
 msgid "Sea tiles"
 msgstr ""
 
@@ -18131,6 +18789,12 @@ msgstr "Envoyer un message"
 msgid "Send money to another country. Paper tax on top: {0}% within your alliance, {1}% for external transfers."
 msgstr "Envoie de l'argent dans un autre pays. Taxe papier en supplément: {0}% au sein de votre alliance, {1}% pour les transferts externes."
 
+#: src/components/_military/fleet/NavalInvasionAlert.tsx:85
+#: src/components/_military/fleet/NavalSendShipsModal.tsx:61
+#: src/components/_military/naval/Naval4Panels.tsx:265
+msgid "Send ships"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3415
 msgid "Send them back"
 msgstr "Les renvoyer"
@@ -18237,7 +18901,7 @@ msgstr "Paramétrer ton image de profil"
 msgid "Set your username"
 msgstr "Paramétrer ton nom d'utilisateur"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:143
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:204
 msgid "Setting up"
 msgstr ""
 
@@ -18273,6 +18937,45 @@ msgstr "Elle a insisté pour que tu le portes"
 #: src/components/_user/user/UserEffectSelector.tsx:56
 msgid "Shine"
 msgstr "Brillant"
+
+#: src/components/_military/fleet/fleet.hooks.ts:197
+msgid "Ship repaired"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:465
+msgid "Ship rules counted"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.hooks.ts:227
+msgid "Ship sailing"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.hooks.ts:212
+msgid "Ship scrapped"
+msgstr ""
+
+#: src/components/_military/fleet/CountryFleet.tsx:74
+#: src/components/_military/fleet/PortFleet.tsx:67
+msgid "Ships"
+msgstr ""
+
+#: src/components/_military/fleet/fleet.hooks.ts:242
+msgid "Ships sent"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:142
+msgid "Ships sunk"
+msgstr ""
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:154
+#: src/components/_military/fleet/InvasionFleet.tsx:79
+msgid "Ships to send"
+msgstr ""
+
+#: src/components/_military/fleet/CountryFleet.tsx:95
+#: src/components/_military/fleet/PortFleet.tsx:84
+msgid "Shipyard"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:647
 msgid "Shoo it away"
@@ -18334,7 +19037,7 @@ msgstr "Indiquer le type de régime que le parti privilégie (à titre indicatif
 msgid "Shown on the government page instead of the title above. Their profile keeps the title above."
 msgstr "Affiché sur la page du gouvernement à la place du titre ci-dessus. Leur profil conserve le titre ci-dessus."
 
-#: src/components/_political/government/Government.tsx:383
+#: src/components/_political/government/Government.tsx:352
 msgid "Shown on the government page only. Leave empty to use the default title."
 msgstr "Affiché uniquement sur la page du gouvernement. Laisse ce champ vide pour utiliser le titre par défaut."
 
@@ -18460,7 +19163,7 @@ msgstr "Packs de skins"
 msgid "Skin Reward"
 msgstr "Skin de récompense"
 
-#: src/components/_layout/LayoutOptions.tsx:558
+#: src/components/_layout/LayoutOptions.tsx:590
 msgid "Skin sounds"
 msgstr "Bruits de skin"
 
@@ -18503,11 +19206,11 @@ msgstr "Pierres à fronde"
 msgid "Slots"
 msgstr "Emplacements"
 
-#: src/components/_social/Tiptap.tsx:835
+#: src/components/_social/Tiptap.tsx:846
 msgid "Small"
 msgstr ""
 
-#: src/components/_layout/LayoutOptions.tsx:529
+#: src/components/_layout/LayoutOptions.tsx:561
 msgid "Small GIFs"
 msgstr "GIFs miniatures"
 
@@ -18592,7 +19295,7 @@ msgstr "Quelque chose dans le local de stockage"
 msgid "Something snapped. The tool is worse off than before."
 msgstr "Quelque chose a lâché. L’outil est en plus mauvais état qu’auparavant."
 
-#: src/components/_layout/LayoutOptions.tsx:549
+#: src/components/_layout/LayoutOptions.tsx:581
 msgid "Sound effects"
 msgstr "Effets sonores"
 
@@ -18651,7 +19354,7 @@ msgstr "Dépense des ressources pour faire fonctionner tes entreprises, embauche
 msgid "Spent when moving on the map: 10 points per region crossed. The regions your stamina can't cover are paid in oil. It refills 10 points an hour and cannot be raised with skill points."
 msgstr "Coût de déplacement sur la carte : 10 points par région traversée. Les régions que votre endurance ne permet pas de couvrir sont payées en pétrole. Elle se régénère à raison de 10 points par heure et ne peut être augmentée avec des points de compétence."
 
-#: src/components/_social/Tiptap.tsx:1004
+#: src/components/_social/Tiptap.tsx:1015
 msgid "Spoiler"
 msgstr "Spoiler"
 
@@ -18696,6 +19399,10 @@ msgstr ""
 #: src/components/_user/user/skills.frontConfig.tsx:113
 msgid "Stamina"
 msgstr "Endurance"
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:280
+msgid "Standing order"
+msgstr ""
 
 #: src/components/_other/shop/skin.frontConfig.tsx:539
 msgid "Star Sniper"
@@ -18798,7 +19505,7 @@ msgstr "commence à 1 % et augmente de +1 % par jour jusqu'à <0>{0}</0>"
 msgid "Starts when the article is published"
 msgstr "Débute au moment de la publication de l’article"
 
-#: src/components/_political/country/CountryHeader.tsx:158
+#: src/components/_political/country/CountryHeader.tsx:170
 #: src/pages/country/[countryId]/stateArmies.tsx:27
 msgid "State Armies"
 msgstr "Armées d’État"
@@ -18865,7 +19572,7 @@ msgstr "Ne pas s'en mêler"
 msgid "Staying or leaving"
 msgstr "Rester ou partir"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:156
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:217
 msgid "Stays as a link if the battle is won and a port is built there."
 msgstr ""
 
@@ -18918,7 +19625,7 @@ msgstr "Stockage plein"
 msgid "Story"
 msgstr "Historique"
 
-#: src/pages/region/[regionId]/index.tsx:68
+#: src/pages/region/[regionId]/index.tsx:77
 msgid "Strategic resource"
 msgstr "Ressource stratégique"
 
@@ -18956,6 +19663,11 @@ msgstr "Coincé dans l’ascenseur"
 msgid "Study buddy"
 msgstr "Partenaire d’étude"
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:62
+#: src/components/_military/naval/navalShips.frontConfig.ts:46
+msgid "Submarine"
+msgstr ""
+
 #: src/components/_user/userReports/ReportFormModal.tsx:155
 #: src/components/_user/userReports/ReportFormModal.tsx:224
 msgid "Submit report"
@@ -18992,6 +19704,11 @@ msgstr "Connexion réussie!"
 msgid "Sugar Daddy"
 msgstr "Papa gâteau"
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:99
+#: src/components/_military/naval/Naval4Panels.tsx:86
+msgid "Sunk"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:69
 msgid "Support"
 msgstr "Soutien"
@@ -19001,6 +19718,10 @@ msgstr "Soutien"
 #: src/pages/support/index.tsx:40
 msgctxt "help desk"
 msgid "Support"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Panels.tsx:61
+msgid "Support {place}"
 msgstr ""
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
@@ -19128,9 +19849,17 @@ msgstr "Amoureux"
 msgid "Switch to {typeName}?"
 msgstr "Passer à {typeName}?"
 
-#: src/components/_political/map/MapLibre.tsx:347
+#: src/components/_political/map/v2/MapLibreV2.tsx:195
+#~ msgid "Switched back to the classic map."
+#~ msgstr ""
+
+#: src/components/_political/map/MapLibre.tsx:349
 msgid "Switched back to the flat map."
 msgstr "Je suis repassé à la carte plate."
+
+#: src/components/_political/map/v2/MapLibreV2.tsx:217
+msgid "Switched to Map v1."
+msgstr ""
 
 #: src/components/_military/battle/BattleDamageBonuses.tsx:116
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:313
@@ -19153,7 +19882,7 @@ msgstr "Entretien de l'ennemi juré"
 msgid "System revolt"
 msgstr "Système de révolte"
 
-#: src/components/_social/Tiptap.tsx:1037
+#: src/components/_social/Tiptap.tsx:1048
 msgid "Table"
 msgstr "Tableau"
 
@@ -19237,6 +19966,10 @@ msgstr "Appuie sur une bataille pour la rejoindre."
 #: src/components/_economy/employee/TrainingDraftModal.tsx:731
 msgid "Tap a card to look at it."
 msgstr "Appuie sur la carte pour y jeter un oeil"
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:78
+msgid "Tap a ship for orders"
+msgstr ""
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:85
 msgid "Tap Companies to start."
@@ -19387,7 +20120,11 @@ msgstr "Conditions"
 msgid "Terms of Service"
 msgstr "Conditions d'utilisation"
 
-#: src/components/_layout/LayoutOptions.tsx:500
+#: src/components/_layout/LayoutOptions.tsx:362
+#~ msgid "Terrain map"
+#~ msgstr ""
+
+#: src/components/_layout/LayoutOptions.tsx:532
 msgid "Texture"
 msgstr "Texture"
 
@@ -19414,6 +20151,10 @@ msgstr "C’est ce qu’ils produisent, moins leurs salaires."
 #: src/components/_economy/inventory/case/cases.frontConfig.tsx:68
 msgid "That's epic!"
 msgstr "C'est épique!"
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:70
+msgid "The {name}"
+msgstr ""
 
 #: src/components/_user/user/skills.frontConfig.tsx:120
 msgid "The <0>Production Points</0> you generate each time you work"
@@ -19634,6 +20375,14 @@ msgstr "L'employé"
 msgid "The exorcist says it is very cursed, and leaves quickly."
 msgstr "L’exorciste affirme que c’est très maudit, et s’en va rapidement."
 
+#: src/components/_military/naval/Naval4Panels.tsx:257
+msgid "The first fills the next free slot at a hull tick"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Actions.tsx:117
+msgid "The fleet's target"
+msgstr ""
+
 #: src/components/_military/mu/MuTypeKickList.tsx:32
 msgid "The following members will be kicked because they are temporarily locked out of {typeName} Units."
 msgstr "Les membres suivants seront exclus car ils n’ont plus accès, de manière temporaire, aux unités de {typeName}."
@@ -19735,6 +20484,10 @@ msgstr "L’enfant a mieux négocié que tu ne l’as jamais fait."
 msgid "The ladders"
 msgstr "Les échelles"
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:252
+msgid "The last ship stays"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:2526
 msgid "The leaflets are too damp to burn. It is a sad little bonfire."
 msgstr "Les tracts sont trop humides pour brûler. C’est un triste petit feu."
@@ -19823,6 +20576,10 @@ msgstr "Le bricoleur de nuit"
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3854
 msgid "The note on the fridge now mentions lawyers."
 msgstr "Le mot sur le réfrigérateur mentionne désormais des avocats."
+
+#: src/components/_military/naval/Naval4Header.tsx:238
+msgid "The other side has no warship"
+msgstr ""
 
 #: src/components/_economy/company/CompanyTags.tsx:64
 msgid "The owner reached the company limit."
@@ -19952,7 +20709,7 @@ msgstr "L'État retient {managerTaxPercent}% de la rémunération d'un manager e
 msgid "The state's cut of this company's payroll."
 msgstr "La part de l'État sur la masse salariale de cette entreprise."
 
-#: src/pages/region/[regionId]/index.tsx:102
+#: src/pages/region/[regionId]/index.tsx:111
 msgid "The strategic resource will be reshuffled in the following amount of time."
 msgstr "La ressource stratégique sera redistribuée dans le temps suivant."
 
@@ -19976,6 +20733,10 @@ msgstr "Le Plan Supporter débloque davantage de kits."
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:882
 msgid "The talk goes badly. Now they are both angry."
 msgstr "La discussion tourne mal. À présent, ils sont tous les deux en colère."
+
+#: src/components/_political/map/v2/MapLibreV2.tsx:194
+#~ msgid "The terrain map can't be shown on this device"
+#~ msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3743
 msgid "The thermostat goes up and down all day. Nobody is comfortable."
@@ -20053,6 +20814,10 @@ msgstr "Le fourgon l’emporte. Tout comme le conducteur, qui a accepté votre p
 msgid "The wall is taller now."
 msgstr "Le mur est plus haut maintenant."
 
+#: src/components/_military/naval/Naval4Header.tsx:382
+msgid "The whole battle, never resets: every hit counts the same, whatever ship it aims at. The side ahead gains points every point tick."
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1845
 msgid "The whole lunchroom is united in outrage against you. For a few days, everyone gets along."
 msgstr "La salle à manger tout entière est unie dans l’indignation contre toi. Pendant quelques jours, tout le monde s’entend bien."
@@ -20073,6 +20838,10 @@ msgstr "L’atelier a désormais un chat, et tout le monde est de meilleure hume
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3913
 msgid "The workshop is a jungle now. Everyone loves it, and nobody can find the stapler."
 msgstr "L’atelier est devenu une jungle. Tout le monde adore, mais personne ne parvient à retrouver l’agrafeuse."
+
+#: src/components/_military/naval/navalShips.frontConfig.ts:70
+msgid "Their {name}"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:336
 msgid "Their coworkers"
@@ -20115,9 +20884,25 @@ msgstr "La main payante suivante est Peu commune ou supérieure, relances inclus
 msgid "Their output: every {OUTPUT_DIVISOR} Production banks one production point per hour, before bonuses."
 msgstr "Leur rendement: chaque {OUTPUT_DIVISOR} génère un point de production par heure, avant bonus."
 
+#: src/components/_military/naval/navalShips.frontConfig.ts:68
+msgid "Their patrol boat"
+msgstr ""
+
 #: src/components/_economy/employee/employee.frontConfig.tsx:829
 msgid "Their pay multiplier rises by <0>{climberDrift}</0> every week hired"
 msgstr "Leur multiplicateur de rémunération augmente de <0>{climberDrift}</0> chaque semaine d'embauche"
+
+#: src/components/_military/naval/Naval4Header.tsx:125
+msgid "Their points"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Panels.tsx:250
+msgid "Their reserves"
+msgstr ""
+
+#: src/components/_military/naval/Naval4Header.tsx:387
+msgid "Theirs"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3391
 msgid "There is no desk. Everyone now suspects everyone of being Gerald."
@@ -20138,6 +20923,14 @@ msgstr "Ils obtiennent <0>{amount}</0> de ta part et <1>{xp}</1> du jeu"
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:550
 msgid "They get through it somehow, and nobody mentions it again."
 msgstr "Ils finissent par surmonter l’épreuve, et plus personne n’en reparle."
+
+#: src/components/_military/naval/Naval4Header.tsx:137
+msgid "They have no warship"
+msgstr ""
+
+#: src/components/_military/fleet/NavalSendShipsModal.tsx:103
+msgid "They join the support list when they reach the battle."
+msgstr ""
 
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:293
 msgid "They keep what they earned."
@@ -20182,6 +20975,11 @@ msgstr "Ils se régénèrent à hauteur de {regenPercent}% chaque heure. Prochai
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:878
 msgid "They shake hands, grudgingly."
 msgstr "Ils se serrent la main, à contrecœur."
+
+#: src/components/_military/naval/Naval4Header.tsx:468
+#: src/components/_military/naval/Naval4Header.tsx:509
+msgid "They take"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:880
 msgid "They talk it out for real. Whatever was between them is over."
@@ -20228,11 +21026,11 @@ msgstr "Cette entreprise est désactivée et ne gagne rien. Une fois réactivée
 msgid "This country has no president or active congress member, you can take control of it."
 msgstr "Ce pays n'a pas de président ni de parlement actif, tu peux donc en prendre le contrôle."
 
-#: src/components/_political/government/Government.tsx:88
+#: src/components/_political/government/Government.tsx:87
 msgid "This country's government type has no ministers and no congress, only a president and vice president. The president takes over the ministers' powers and they alone vote laws."
 msgstr "Le type de régime politique de ce pays ne comporte ni ministres ni congrès ; il n’y a qu’un président et un vice-président. Le président assume les pouvoirs des ministres et est le seul habilité à voter les lois."
 
-#: src/components/_political/government/Government.tsx:94
+#: src/components/_political/government/Government.tsx:93
 msgid "This country's government type has no ministers, only a president and vice president. The president takes over the ministers' powers."
 msgstr "Le type de régime politique de ce pays ne prévoit pas de ministres; il n’y a qu’un président et un vice-président. Le président assume les pouvoirs qui reviendraient normalement aux ministres."
 
@@ -20319,7 +21117,7 @@ msgid "This list is empty"
 msgstr "Cette liste est vide"
 
 #. placeholder {0}: cooldownDays ?? 0
-#: src/components/_political/government/Government.tsx:224
+#: src/components/_political/government/Government.tsx:253
 msgid "This member won't be able to be nominated again for {0, plural, one {# day} other {# days}}."
 msgstr "Ce membre ne pourra pas être nommé de nouveau avant {0, plural, one {# jour} other {# jours}}."
 
@@ -20481,7 +21279,7 @@ msgstr "Temps dans l'entreprise"
 msgid "Time left"
 msgstr "Temps restant"
 
-#: src/components/_economy/transaction/TransactionItem.tsx:297
+#: src/components/_economy/transaction/TransactionItem.tsx:298
 msgid "Time on market"
 msgstr "Temps sur le marché"
 
@@ -20493,7 +21291,7 @@ msgstr "C'est l'heure de produire!"
 msgid "Time to retire"
 msgstr "L'heure de la retraite"
 
-#: src/components/_social/Tiptap.tsx:834
+#: src/components/_social/Tiptap.tsx:845
 msgid "Tiny"
 msgstr "Petit"
 
@@ -20574,6 +21372,14 @@ msgstr "Titre"
 msgid "to"
 msgstr "à"
 
+#: src/components/_military/fleet/ShipRow.tsx:105
+msgid "to <0/>"
+msgstr ""
+
+#: src/components/_military/fleet/ShipRow.tsx:109
+msgid "to battle"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:743
 msgid "To be continued"
 msgstr "À suivre"
@@ -20618,6 +21424,7 @@ msgstr "Tome des orages"
 msgid "Tome of Tides"
 msgstr "Tome des océans"
 
+#: src/components/_military/fleet/fleet.frontConfig.ts:118
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:33
 msgid "Too far"
 msgstr ""
@@ -20748,7 +21555,7 @@ msgstr "Classement des donateurs"
 msgid "Top gift givers of the month"
 msgstr "Classement des donateurs du mois"
 
-#: src/components/_layout/LayoutOptions.tsx:387
+#: src/components/_layout/LayoutOptions.tsx:419
 msgid "Top infos on layout"
 msgstr "Disposition des informations essentielles"
 
@@ -20804,7 +21611,7 @@ msgstr "Dégât total"
 msgid "Total damages"
 msgstr "Dégâts totaux"
 
-#: src/components/_political/country/CountryHeader.tsx:270
+#: src/components/_political/country/CountryHeader.tsx:282
 msgid "Total development of the regions the country holds now, conquests included."
 msgstr "Développement intégral des régions que le pays détient actuellement, conquêtes comprises."
 
@@ -20839,7 +21646,7 @@ msgstr "Total, aux prix d'aujourd'hui"
 msgid "Tournament"
 msgstr "Tournoi"
 
-#: src/components/_military/battle/BattleName.tsx:163
+#: src/components/_military/battle/BattleName.tsx:166
 msgid "Tournament battle for {tournamentName} {score}"
 msgstr "Bataille du tournoi pour {tournamentName} {score}"
 
@@ -21011,7 +21818,7 @@ msgid "Transac."
 msgstr "Transactions"
 
 #: src/components/_military/mu/MuHeader.tsx:196
-#: src/components/_political/country/CountryHeader.tsx:108
+#: src/components/_political/country/CountryHeader.tsx:110
 #: src/components/_political/party/PartyHeader.tsx:127
 #: src/pages/market/index.tsx:86
 #: src/pages/user/[userId]/index.tsx:260
@@ -21180,11 +21987,11 @@ msgstr "Type d'unité mis à jour"
 msgid "United in outrage against you, {name} and {partnerName} are inseparable now."
 msgstr "Unis dans leur indignation à ton égard, {name} et {partnerName} sont désormais inséparables."
 
-#: src/pages/region/[regionId]/index.tsx:175
+#: src/pages/region/[regionId]/index.tsx:184
 msgid "Unlinked"
 msgstr "Non reliée"
 
-#: src/pages/region/[regionId]/index.tsx:160
+#: src/pages/region/[regionId]/index.tsx:169
 msgid "Unlinked to capital"
 msgstr "Non reliée à la capitale"
 
@@ -21204,7 +22011,7 @@ msgstr "Débloque davantage de configurations de compétences"
 msgid "Unlock Produce all button"
 msgstr "Débloquer le bouton Produire tout"
 
-#: src/components/_military/hit/HitButton.tsx:198
+#: src/components/_military/hit/HitButton.tsx:208
 msgid "Unlock this side?"
 msgstr "Débloquer ce camp?"
 
@@ -21334,7 +22141,7 @@ msgstr "Améliore tes compétences!"
 #: src/components/_military/mu/MuTooltip.tsx:139
 #: src/components/_political/region/RegionTooltip.tsx:178
 #: src/pages/company/[companyId]/index.tsx:43
-#: src/pages/region/[regionId]/index.tsx:53
+#: src/pages/region/[regionId]/index.tsx:61
 msgid "Upgrades"
 msgstr "Améliorations"
 
@@ -21678,11 +22485,15 @@ msgstr "Code de vérification envoyé !"
 msgid "Verify"
 msgstr "Vérifier"
 
+#: src/components/_layout/LayoutOptions.tsx:366
+msgid "Version"
+msgstr ""
+
 #: src/components/_economy/employee/employee.traitMeta.ts:122
 msgid "Veteran"
 msgstr "Vétéran"
 
-#: src/components/_layout/LayoutOptions.tsx:567
+#: src/components/_layout/LayoutOptions.tsx:599
 msgid "Vibrations"
 msgstr "Vibrations"
 
@@ -21700,6 +22511,10 @@ msgstr "Vice-président"
 #: src/components/_user/user/UserBadges.tsx:208
 msgid "Vice president of <0/>"
 msgstr "Vice-président de <0/>"
+
+#: src/components/_military/naval/Naval4Header.tsx:583
+msgid "Victory {ours} to {theirs}"
+msgstr ""
 
 #: src/components/_military/mercenaryContract/MercenaryContractActions.tsx:58
 msgid "View details"
@@ -21831,8 +22646,8 @@ msgid "Voting closes now for everyone. This can't be undone."
 msgstr "Le vote est désormais clos pour tout le monde. Cette action est irréversible."
 
 #: src/components/_political/message/EntityLinkPicker.tsx:270
-msgid "vs"
-msgstr ""
+#~ msgid "vs"
+#~ msgstr ""
 
 #: src/components/_military/war/WarComparison.tsx:45
 msgid "VS"
@@ -21919,7 +22734,7 @@ msgstr "Guerre terminée"
 msgid "War Era is 100% free to play and has no <0>ads</0> or <1>pay-to-win</1>, If you enjoy the game, you can support its development by subscribing to the Supporter Plan <3"
 msgstr "War Era est 100% gratuit et n'a pas de <0>pubs</0> ni de <1>pay-to-win</1>, Si tu aimes le jeu, tu peux soutenir son développement en t'abonnant au Plan Supporter <3"
 
-#: src/components/_political/region/RegionAttackModal.tsx:242
+#: src/components/_political/region/RegionAttackModal.tsx:268
 msgid "War priority"
 msgstr "Priorité de la guerre"
 
@@ -21941,13 +22756,18 @@ msgstr "Avertissement"
 msgid "Warrant Officer"
 msgstr "Adjudant"
 
-#: src/components/_political/country/CountryHeader.tsx:126
+#: src/components/_political/country/CountryHeader.tsx:128
 msgid "Wars"
 msgstr "Guerres"
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:480
 msgid "We picked Steel: it's made from your Iron. Tap to build."
 msgstr "Nous avons choisi l'acier : il est fabriqué à partir de ton fer. Appuie pour construire."
+
+#: src/components/_military/naval/Naval4Header.tsx:465
+#: src/components/_military/naval/Naval4Header.tsx:488
+msgid "We take"
+msgstr ""
 
 #: src/components/_user/user/UserRankingsPanel.tsx:46
 #: src/pages/user/[userId]/index.tsx:148
@@ -22133,7 +22953,7 @@ msgstr "Lorsque le compte à rebours s'achève, le camp ayant infligé le plus d
 msgid "While data collection and display tools that use the official public API are allowed, for any other development or data access, please open a ticket."
 msgstr ""
 
-#: src/components/_political/region/RegionAttackModal.tsx:245
+#: src/components/_political/region/RegionAttackModal.tsx:271
 msgid "While it is active, only one of the two countries can attack."
 msgstr "Tant qu’il est actif, un seul des deux pays peut attaquer."
 
@@ -22169,6 +22989,10 @@ msgstr ""
 #: src/components/_economy/employee/training.frontConfig.tsx:132
 msgid "Wild card"
 msgstr "Carte joker"
+
+#: src/components/_military/fleet/AttackSeaLinkModal.tsx:143
+msgid "Win it and the link is cut"
+msgstr ""
 
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:39
 msgid "Winner"
@@ -22216,6 +23040,7 @@ msgstr "À force de te voir suer, toute l’équipe redouble d’efforts… et s
 
 #: src/components/_economy/itemOffer/ItemOfferCard.tsx:111
 #: src/components/_economy/itemOffer/ItemOfferModal.tsx:242
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:258
 #: src/components/_military/tournament/TournamentRegisterButton.tsx:103
 #: src/components/_political/election/CongressListElection.tsx:175
 msgid "Withdraw"
@@ -22229,6 +23054,10 @@ msgstr "Tout retirer"
 msgid "Withdraw all your offers?"
 msgstr "Retirer toutes tes offres?"
 
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:190
+msgid "Withdraw ordered: it finishes this hull tick, then withdraws for one more."
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:3015
 msgid "Withdraw the company"
 msgstr "Retirer l’entreprise"
@@ -22237,6 +23066,19 @@ msgstr "Retirer l’entreprise"
 #: src/components/_economy/itemOffer/ItemOfferModal.tsx:237
 msgid "Withdraw this offer?"
 msgstr "Retirer cette offre?"
+
+#. placeholder {0}: Math.round(line * 100)
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:286
+msgid "Withdraw under {0}% hull"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:186
+msgid "Withdrawing: no buff, can't be hit or chased. Gone at the next hull tick."
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:187
+msgid "Withdrawing: no buff, can't be hit unless chased. Gone at the next hull tick."
+msgstr ""
 
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:469
 msgid "Withheld from this pay at collection, for the company's country."
@@ -22266,6 +23108,10 @@ msgstr "Gagné"
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:197
 msgid "Won by"
 msgstr "Gagné par"
+
+#: src/components/_military/navalBattle/navalLive.tsx:187
+msgid "Won with {share}% of the damage."
+msgstr ""
 
 #: src/utils/translations.tsx:111
 msgid "Wood"
@@ -22357,7 +23203,7 @@ msgstr "Faux de la Racine du Monde"
 msgid "Worn Out"
 msgstr "Épuisé"
 
-#: src/components/_layout/LayoutOptions.tsx:607
+#: src/components/_layout/LayoutOptions.tsx:639
 #: src/components/_user/kits/KitsSettingsCog.tsx:93
 msgid "Worst"
 msgstr "Pire"
@@ -22521,7 +23367,7 @@ msgstr "Tu n'es pas membre du conseil de ce parti"
 msgid "You are paid hourly and can resign after 24h."
 msgstr "Tu es rémunéré à l’heure et tu peux démissionner après 24 heures."
 
-#: src/components/_military/hit/HitButton.tsx:589
+#: src/components/_military/hit/HitButton.tsx:607
 msgid "You are standing in this region, so you can fight here."
 msgstr "Tu te trouves dans cette région, tu peux donc y combattre."
 
@@ -22655,7 +23501,7 @@ msgstr "Tu as terminé #{rank}! Ta récompense est dans ton inventaire."
 msgid "You finished 1st of your weekly league"
 msgstr "Tu as fini 1er de ta ligue hebdomadaire"
 
-#: src/components/_military/hit/HitButton.tsx:199
+#: src/components/_military/hit/HitButton.tsx:209
 msgid "You fought for the other side of this battle, so this side was locked to prevent a misclick. Unlock it to fight here."
 msgstr "Tu as combattu dans le camp adverse; par conséquent, ce camp a été verrouillé afin d’éviter toute erreur de clic. Débloque-le pour combattre ici."
 
@@ -23269,6 +24115,10 @@ msgstr "Vos soirées passées ensemble portent leurs fruits, et même au-delà."
 msgid "Your evenings together pay off: a real improvement."
 msgstr "Vos soirées passées ensemble portent leurs fruits: une réelle amélioration."
 
+#: src/components/_military/fleet/InvasionFleet.tsx:58
+msgid "Your fleet against theirs"
+msgstr ""
+
 #: src/components/_other/tour/tuto.frontConfig.tsx:524
 msgid "Your gear boosts them all."
 msgstr "Ton équipement les renforce tous."
@@ -23299,7 +24149,7 @@ msgstr "Ton tirage au sort est terminé: <0>{0}</0> chacun remporté par <1/>"
 msgid "Your infos have been saved."
 msgstr "Tes informations ont été enregistrées."
 
-#: src/components/_military/hit/HitButton.tsx:588
+#: src/components/_military/hit/HitButton.tsx:606
 msgid "Your location"
 msgstr "Ton emplacement"
 
@@ -23454,6 +24304,10 @@ msgstr "Ton lien de parrainage"
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:280
 msgid "Your reward"
 msgstr "Ta récompense"
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:302
+msgid "Your shots"
+msgstr ""
 
 #: src/components/_other/seasonalEvent/SnowflakesQuantity.tsx:18
 msgid "Your snowflakes"
