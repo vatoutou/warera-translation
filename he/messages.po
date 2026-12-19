@@ -92,10 +92,12 @@ msgstr ""
 msgid "{0, plural, one {# coworker} other {# coworkers}}"
 msgstr ""
 
+#. placeholder {0}: Math.floor(data.oil.stock / oilPerDay)
 #. placeholder {0}: Math.floor(data.paper.stock / data.paper.perDay)
 #. placeholder {0}: hours / 24
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:60
-#: src/components/_political/country/CountryUpkeepPanel.tsx:138
+#: src/components/_political/country/CountryUpkeepPanel.tsx:132
+#: src/components/_political/country/CountryUpkeepPanel.tsx:153
 msgid "{0, plural, one {# day} other {# days}}"
 msgstr ""
 
@@ -109,10 +111,9 @@ msgstr ""
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr ""
 
-#. placeholder {0}: Math.floor(data.oil.stock / data.oil.perHour)
-#: src/components/_political/country/CountryUpkeepPanel.tsx:126
-msgid "{0, plural, one {# hour} other {# hours}}"
-msgstr ""
+#: src/components/_political/country/CountryUpkeepPanel.tsx:133
+#~ msgid "{0, plural, one {# hour} other {# hours}}"
+#~ msgstr ""
 
 #. placeholder {0}: data.managerCount
 #: src/components/_economy/employee/WorkforceSummary.tsx:479
@@ -438,19 +439,19 @@ msgstr ""
 msgid "{cooldownDays} days"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:66
+#: src/components/_political/country/CountryUpkeepPanel.tsx:67
 msgid "{count, plural, one {# pact} other {# pacts}}"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:31
+#: src/components/_political/country/CountryUpkeepPanel.tsx:32
 msgid "{count, plural, one {# region} other {# regions}}"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:57
+#: src/components/_political/country/CountryUpkeepPanel.tsx:58
 msgid "{count, plural, one {# ship} other {# ships}}"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:53
+#: src/components/_political/country/CountryUpkeepPanel.tsx:54
 msgid "{count, plural, one {# unit} other {# units}}"
 msgstr ""
 
@@ -2422,7 +2423,8 @@ msgstr ""
 #: src/components/_economy/employee/WorkforceSummary.tsx:533
 #: src/components/_economy/employee/WorkforceSummary.tsx:559
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
-#: src/components/_political/country/CountryUpkeepPanel.tsx:252
+#: src/components/_political/country/CountryUpkeepPanel.tsx:264
+#: src/components/_political/country/CountryUpkeepPanel.tsx:272
 #: src/components/_political/stateArmy/StateArmyList.tsx:88
 #: src/components/_political/stateArmy/StateArmyList.tsx:161
 msgid "/day"
@@ -2436,7 +2438,6 @@ msgstr "/יום"
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:45
 #: src/components/_economy/manager/MoveManagerModal.tsx:62
 #: src/components/_military/fleet/ShipRow.tsx:148
-#: src/components/_political/country/CountryUpkeepPanel.tsx:244
 msgid "/h"
 msgstr ""
 
@@ -4985,7 +4986,7 @@ msgstr ""
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:213
 #: src/components/_political/country/CountryHeader.tsx:234
 #: src/components/_political/country/CountryTooltip.tsx:140
-#: src/components/_political/country/CountryUpkeepPanel.tsx:62
+#: src/components/_political/country/CountryUpkeepPanel.tsx:63
 #: src/components/_political/map/MapMenu.tsx:288
 #: src/components/_political/message/entityLink.frontConfig.tsx:42
 msgid "Alliance"
@@ -8403,7 +8404,7 @@ msgid "Defensive pact signed"
 msgstr "ברית הגנה נחתמה"
 
 #: src/components/_political/country/CountryTooltip.tsx:156
-#: src/components/_political/country/CountryUpkeepPanel.tsx:65
+#: src/components/_political/country/CountryUpkeepPanel.tsx:66
 msgid "Defensive pacts"
 msgstr "בריתות הגנה"
 
@@ -9462,8 +9463,8 @@ msgstr ""
 #~ msgid "Estimated from the upgrades, units and ships running now"
 #~ msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:91
-#: src/components/_political/country/CountryUpkeepPanel.tsx:234
+#: src/components/_political/country/CountryUpkeepPanel.tsx:109
+#: src/components/_political/country/CountryUpkeepPanel.tsx:254
 msgid "Estimated from the upgrades, units, ships and pacts running now"
 msgstr ""
 
@@ -15099,7 +15100,7 @@ msgstr "לא נמצאו עסקאות"
 msgid "No treaties (alliance, pacts, sworn enemy)"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:98
+#: src/components/_political/country/CountryUpkeepPanel.tsx:116
 msgid "No upkeep"
 msgstr ""
 
@@ -15547,13 +15548,17 @@ msgstr ""
 msgid "Oil"
 msgstr "שמן"
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:123
+#: src/components/_political/country/CountryUpkeepPanel.tsx:129
 msgid "Oil lasts"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:104
-msgid "Oil per hour"
+#: src/components/_political/country/CountryUpkeepPanel.tsx:122
+msgid "Oil per day"
 msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:104
+#~ msgid "Oil per hour"
+#~ msgstr ""
 
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1568
 msgid "Oil the hinge"
@@ -16169,11 +16174,11 @@ msgstr "מכנסיים"
 msgid "Paper"
 msgstr "נייר"
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:135
+#: src/components/_political/country/CountryUpkeepPanel.tsx:150
 msgid "Paper lasts"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:113
+#: src/components/_political/country/CountryUpkeepPanel.tsx:143
 msgid "Paper per day"
 msgstr ""
 
@@ -19627,7 +19632,7 @@ msgstr ""
 #~ msgstr ""
 
 #: src/components/_layout/LayoutOptions.tsx:416
-#: src/components/_political/country/CountryUpkeepPanel.tsx:56
+#: src/components/_political/country/CountryUpkeepPanel.tsx:57
 msgid "Ships at sea"
 msgstr ""
 
@@ -20208,7 +20213,7 @@ msgstr ""
 msgid "State Army"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:52
+#: src/components/_political/country/CountryUpkeepPanel.tsx:53
 msgid "State Army HQ"
 msgstr ""
 
@@ -20570,7 +20575,7 @@ msgstr ""
 #: src/components/_military/battle/BattleDamageBonuses.tsx:118
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:313
 #: src/components/_political/country/CountryTooltip.tsx:148
-#: src/components/_political/country/CountryUpkeepPanel.tsx:63
+#: src/components/_political/country/CountryUpkeepPanel.tsx:64
 msgid "Sworn enemy"
 msgstr "אויב מושבע"
 
@@ -22918,9 +22923,9 @@ msgstr "שדרג את הכישורים שלך!"
 msgid "Upgrades"
 msgstr "שדרוגים"
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:93
-#: src/components/_political/country/CountryUpkeepPanel.tsx:233
-#: src/components/_political/country/CountryUpkeepPanel.tsx:238
+#: src/components/_political/country/CountryUpkeepPanel.tsx:111
+#: src/components/_political/country/CountryUpkeepPanel.tsx:253
+#: src/components/_political/country/CountryUpkeepPanel.tsx:258
 msgid "Upkeep"
 msgstr ""
 
@@ -23161,6 +23166,10 @@ msgstr "תרומות בעלות ערך יוכרו עם התג ״מאתר באג�
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:274
 msgid "Value"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:285
+msgid "Value per day"
 msgstr ""
 
 #: src/components/_other/shop/skin.frontConfig.tsx:482
