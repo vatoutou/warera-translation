@@ -66,6 +66,10 @@ msgstr ""
 msgid "-{longContractDrop} on their pay multiplier. They cannot be moved or fired for {longContractDays} days."
 msgstr ""
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:163
+#~ msgid "-{value}% / h"
+#~ msgstr ""
+
 #: src/components/_economy/employee/training.frontConfig.tsx:169
 msgid "-0.05 on their pay multiplier."
 msgstr ""
@@ -180,6 +184,10 @@ msgstr ""
 msgid "{0} {1} bonus"
 msgstr ""
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:243
+#~ msgid "{0} / day"
+#~ msgstr ""
+
 #. placeholder {0}: myCountry?.name
 #: src/components/_military/battle/EndedBattlesList.tsx:86
 msgid "{0} & allies"
@@ -284,6 +292,8 @@ msgid "{0} joined"
 msgstr ""
 
 #. placeholder {0}: formatNm(km)
+#. placeholder {0}: formatNumber(value)
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:225
 #: src/components/_political/seaLink/SeaDistance.tsx:16
 msgid "{0} NM"
 msgstr ""
@@ -332,13 +342,13 @@ msgstr ""
 
 #. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
 #. placeholder {1}: formatNumber(levelConfig.stats.seaRangeNm ?? 0)
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:138
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:192
 msgid "{0} x {1} NM"
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
 #. placeholder {1}: levelConfig.stats.seaRange ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:133
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:187
 msgid "{0} x {1} tiles"
 msgstr ""
 
@@ -359,10 +369,20 @@ msgstr "{0}/{1} aktivní"
 msgid "{0}/{1} left today"
 msgstr ""
 
+#. placeholder {0}: upkeepScale * 100
+#: src/components/_other/upgrade/UpgradeModal.tsx:354
+msgid "{0}% of country development"
+msgstr ""
+
 #. placeholder {0}: gameConfig.company.destructionValuePercent
 #: src/components/_economy/company/CompanyDropdown.tsx:565
 msgid "{0}% of invested"
 msgstr "{0}% of invested"
+
+#. placeholder {0}: upkeepScale * 100
+#: src/components/_other/upgrade/UpgradeModal.tsx:358
+msgid "{0}% of region development"
+msgstr ""
 
 #. placeholder {0}: days[code] ?? 0
 #. placeholder {1}: specializationBonusPercent(employee, code)
@@ -2269,6 +2289,10 @@ msgstr ""
 msgid "{username} won the primary election in {party} and can now run for president!"
 msgstr ""
 
+#: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:12
+msgid "{value} / h"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:482
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:114
 msgid "{value} days of experience"
@@ -2277,6 +2301,10 @@ msgstr ""
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:716
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:720
 msgid "{value} received"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:215
+msgid "{value} tiles"
 msgstr ""
 
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:118
@@ -3212,7 +3240,7 @@ msgid "<0/>Priority ends in <1/>"
 msgstr "<0/>Priority ends in <1/>"
 
 #. placeholder {0}: levelConfig.stats.resistanceGrowthReduction ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:98
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:143
 msgid "<0>-{0}%</0> Resistance growth per hour"
 msgstr "<0>-{0}%</0> Resistance growth per hour"
 
@@ -3273,12 +3301,12 @@ msgid "<0>{0}</0> and <1>{1}</1> while producing their good"
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.attackBonus || 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:79
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:115
 msgid "<0>{0}</0> Attack bonus when attacking from this region.<1/>Citizens get the full bonus, allied countries get half."
 msgstr "<0>{0}</0> Attack bonus when attacking from this region.<1/>Citizens get the full bonus, allied countries get half."
 
 #. placeholder {0}: levelConfig.stats.defenseBonus || 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:59
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:86
 msgid "<0>{0}</0> Defense bonus when defending this region.<1/>Citizens get the full bonus, allied countries get half. Defensive pact partners don't benefit."
 msgstr "<0>{0}</0> Defense bonus when defending this region.<1/>Citizens get the full bonus, allied countries get half. Defensive pact partners don't benefit."
 
@@ -3363,7 +3391,7 @@ msgid "<0>{0}</0> returned to <1/>."
 msgstr "<0>{0}</0> returned to <1/>."
 
 #. placeholder {0}: levelConfig.stats.maxProduction
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:162
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:261
 msgid "<0>{0}</0> Storage capacity"
 msgstr "<0>{0}</0> Storage capacity"
 
@@ -4620,7 +4648,7 @@ msgstr "Accounts created solely to benefit a player, group, military unit or cou
 msgid "Actions"
 msgstr "Actions"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:176
+#: src/components/_other/upgrade/UpgradeModal.tsx:182
 msgid "Activate"
 msgstr ""
 
@@ -4629,6 +4657,7 @@ msgstr ""
 #: src/components/_military/mercenaryContract/MercenaryContractList.tsx:85
 #: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:47
+#: src/components/_other/upgrade/UpgradeModal.tsx:268
 #: src/pages/banned.tsx:96
 #: src/utils/translations.tsx:346
 msgid "Active"
@@ -4664,7 +4693,7 @@ msgstr ""
 msgid "Active construction"
 msgstr "Active construction"
 
-#: src/components/_other/upgrade/Upgrade.tsx:168
+#: src/components/_other/upgrade/Upgrade.tsx:162
 msgid "Active in"
 msgstr ""
 
@@ -5048,6 +5077,14 @@ msgstr ""
 #: src/components/_military/battle/ActiveBattlesList.tsx:152
 msgid "Allies"
 msgstr "Allies"
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:135
+msgid "Allies get half"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:107
+msgid "Allies get half, defensive pacts none"
+msgstr ""
 
 #: src/components/_political/region/ResistanceBar.tsx:70
 msgid "Allies get up to +{allyBonus}%"
@@ -5570,6 +5607,8 @@ msgstr ""
 msgid "Attack"
 msgstr "Attack"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:132
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:298
 #: src/components/_user/user/MilitaryRank.tsx:113
 #: src/components/_user/user/MilitaryRankIcon.tsx:59
 msgid "Attack bonus"
@@ -5649,7 +5688,7 @@ msgstr ""
 #: src/components/_economy/company/CompanyProduce.tsx:118
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:309
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:147
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:234
 msgid "Automated engine"
 msgstr "Automated engine"
 
@@ -6185,7 +6224,7 @@ msgid "Break defensive pact"
 msgstr "Break defensive pact"
 
 #: src/components/_economy/company/CompanyTags.tsx:180
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:208
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:335
 msgid "Break room"
 msgstr "Break room"
 
@@ -6306,7 +6345,7 @@ msgstr ""
 msgid "Bully"
 msgstr ""
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:56
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:83
 msgid "Bunker"
 msgstr "Bunker"
 
@@ -7817,7 +7856,7 @@ msgstr ""
 msgid "Crayons in the corner"
 msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:384
+#: src/components/_other/upgrade/UpgradeModal.tsx:412
 #: src/components/_political/chat/ChatConversationsMenu.tsx:183
 #: src/components/_user/apiToken/ApiTokenList.tsx:269
 msgid "Create"
@@ -8376,6 +8415,10 @@ msgstr "Defender"
 msgid "Defenders"
 msgstr "Defenders"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:104
+msgid "Defense bonus"
+msgstr ""
+
 #: src/pages/region/[regionId]/index.tsx:174
 msgid "Defense damage"
 msgstr ""
@@ -8650,7 +8693,7 @@ msgstr "Diplomacy"
 
 #: src/components/_military/battle/SetOrderFormModal.tsx:525
 #: src/components/_military/order/BattleOrderActions.tsx:71
-#: src/components/_other/upgrade/UpgradeModal.tsx:189
+#: src/components/_other/upgrade/UpgradeModal.tsx:196
 msgid "Disable"
 msgstr ""
 
@@ -8665,7 +8708,7 @@ msgstr ""
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/WorkforceReorganize.tsx:508
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
-#: src/components/_other/upgrade/Upgrade.tsx:173
+#: src/components/_other/upgrade/Upgrade.tsx:167
 msgid "Disabled"
 msgstr "Disabled"
 
@@ -8792,7 +8835,7 @@ msgstr "Donations"
 msgid "Done"
 msgstr ""
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:190
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:305
 msgid "Dormitories"
 msgstr "Dormitories"
 
@@ -8811,7 +8854,7 @@ msgstr ""
 #~ msgid "Doubled"
 #~ msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:206
+#: src/components/_other/upgrade/UpgradeModal.tsx:214
 msgid "Downgrade"
 msgstr ""
 
@@ -9231,6 +9274,7 @@ msgstr ""
 #: src/components/_economy/employee/WorkforceSummary.tsx:318
 #: src/components/_economy/work/WorkChart.tsx:288
 #: src/components/_layout/map.frontConfig.tsx:69
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:354
 #: src/components/_political/map/MapMenu.tsx:382
 #: src/components/_political/region/RegionHeader.tsx:131
 #: src/components/_political/region/RegionHeader.tsx:134
@@ -10502,7 +10546,7 @@ msgid "Generate Missions"
 msgstr "Generate Missions"
 
 #. placeholder {0}: levelConfig.stats.dailyProd
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:150
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:237
 msgid "Generates <0>{0}</0>/day"
 msgstr "Generates <0>{0}</0>/day"
 
@@ -10674,7 +10718,7 @@ msgid "Given to the other side by this sink"
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.attackBonus
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:176
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:283
 msgid "Gives <0>{0}</0>"
 msgstr "Gives <0>{0}</0>"
 
@@ -11151,7 +11195,7 @@ msgstr ""
 msgid "Header row"
 msgstr ""
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:173
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:280
 msgid "Headquarters"
 msgstr "Headquarters"
 
@@ -11362,10 +11406,8 @@ msgid "Hoof Gloves"
 msgstr ""
 
 #: src/components/_other/upgrade/Upgrade.tsx:157
-#: src/components/_other/upgrade/UpgradeModal.tsx:302
-#: src/components/_other/upgrade/UpgradeModal.tsx:343
-msgid "Hourly maintenance"
-msgstr ""
+#~ msgid "Hourly maintenance"
+#~ msgstr ""
 
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:550
 msgid "Hourly pay"
@@ -12651,7 +12693,7 @@ msgstr ""
 msgid "Let them volunteer"
 msgstr ""
 
-#: src/components/_other/upgrade/Upgrade.tsx:153
+#: src/components/_other/upgrade/Upgrade.tsx:151
 #: src/components/_user/welcomeGift/WelcomeNewcomerList.tsx:207
 msgid "Level"
 msgstr ""
@@ -12661,11 +12703,9 @@ msgstr ""
 msgid "level {0}"
 msgstr ""
 
-#. placeholder {0}: currentLevel + 1
 #. placeholder {0}: leveling.level
 #. placeholder {0}: port.level
 #: src/components/_military/fleet/CountryFleet.tsx:147
-#: src/components/_other/upgrade/UpgradeModal.tsx:351
 #: src/components/_user/user/Level.tsx:76
 msgid "Level {0}"
 msgstr ""
@@ -12675,7 +12715,7 @@ msgstr ""
 msgid "Level {0} reward"
 msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:333
+#: src/components/_other/upgrade/UpgradeModal.tsx:261
 msgid "Level {currentLevel}"
 msgstr ""
 
@@ -12683,7 +12723,7 @@ msgstr ""
 #: src/components/_layout/LoadingWelcomeCard.tsx:127
 #: src/components/_military/mu/MuLevel.tsx:64
 #: src/components/_military/mu/MuLevelsInfoModal.tsx:89
-#: src/components/_other/upgrade/UpgradeModal.tsx:311
+#: src/components/_other/upgrade/UpgradeModal.tsx:289
 #: src/components/_user/league/LeagueBoard.tsx:79
 #: src/components/_user/level/LevelTrack.tsx:197
 #: src/components/_user/user/SkillUpgrade.tsx:508
@@ -12787,6 +12827,15 @@ msgstr "Line"
 
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:87
 msgid "Link"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:211
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:221
+msgid "Link range"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:200
+msgid "Link slots"
 msgstr ""
 
 #: src/components/_political/election/CongressPartyListModal.tsx:56
@@ -13247,6 +13296,10 @@ msgstr ""
 msgid "Match the offer"
 msgstr ""
 
+#: src/components/_other/upgrade/UpgradeModal.tsx:274
+msgid "Max"
+msgstr ""
+
 #: src/components/_political/region/ResistanceBar.tsx:107
 msgid "Max bonus"
 msgstr ""
@@ -13287,12 +13340,12 @@ msgid "Maxed!"
 msgstr "Maxed!"
 
 #. placeholder {0}: levelConfig.stats.maxWorkers
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:211
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:338
 msgid "Maximum of <0>{0}</0> employees."
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.members
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:193
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:308
 msgid "Maximum of <0>{0}</0> members."
 msgstr "Maximum of <0>{0}</0> members."
 
@@ -13410,6 +13463,7 @@ msgstr ""
 #: src/components/_military/mu/MuHeader.tsx:100
 #: src/components/_military/mu/MuTooltip.tsx:97
 #: src/components/_military/tournament/TournamentTeamTooltip.tsx:99
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:324
 #: src/components/_political/alliance/AllianceHeader.tsx:71
 #: src/components/_political/alliance/AllianceTooltip.tsx:112
 #: src/components/_political/party/PartyHeader.tsx:77
@@ -13604,7 +13658,7 @@ msgstr ""
 msgid "Military & Battles"
 msgstr "Military & Battles"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:76
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:112
 msgid "Military base"
 msgstr "Military base"
 
@@ -13674,7 +13728,6 @@ msgstr ""
 msgid "Mini Snowman"
 msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:293
 #: src/components/_political/alliance/AllianceBattleBonus.tsx:151
 msgid "Minimum"
 msgstr ""
@@ -14578,7 +14631,7 @@ msgstr "Next tier {currentTier}"
 msgid "Next to train"
 msgstr ""
 
-#: src/components/_other/upgrade/Upgrade.tsx:178
+#: src/components/_other/upgrade/Upgrade.tsx:172
 msgid "Next upgrade in"
 msgstr ""
 
@@ -15491,16 +15544,16 @@ msgid "Of budget"
 msgstr ""
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:277
-msgid "Of country development"
-msgstr ""
+#~ msgid "Of country development"
+#~ msgstr ""
 
 #: src/components/_military/mercenaryContract/MercenaryReputationTooltip.tsx:33
 msgid "Of payout"
 msgstr ""
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:279
-msgid "Of region development"
-msgstr ""
+#~ msgid "Of region development"
+#~ msgstr ""
 
 #: src/components/_military/naval/Naval4Header.tsx:460
 #~ msgid "Of the ships in the fight. Each point over the other side lowers the damage share needed to take point ticks by 1%. A ship deals its Fleet Power in hull every hull tick at 50% of the damage."
@@ -16109,7 +16162,7 @@ msgstr "Ownership of <0/> has been transferred from <1/> to <2/>"
 msgid "Ownership transferred successfully"
 msgstr "Ownership transferred successfully"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:95
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:140
 msgid "Pacification Center"
 msgstr "Pacification Center"
 
@@ -16525,6 +16578,7 @@ msgid "per day to <0/>."
 msgstr ""
 
 #: src/components/_economy/company/CompanyProduce.tsx:133
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:161
 #: src/components/_political/region/ResistanceBar.tsx:78
 msgid "Per hour"
 msgstr ""
@@ -16901,7 +16955,7 @@ msgid "Population"
 msgstr ""
 
 #: src/components/_military/fleet/BuildShipModal.tsx:123
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:113
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:167
 msgid "Port"
 msgstr ""
 
@@ -17248,6 +17302,7 @@ msgstr "Produkovaná položka byla změněna!"
 #: src/components/_economy/employee/WorkforceSummary.tsx:209
 #: src/components/_economy/strategicResource/StrategicResourceEffect.tsx:51
 #: src/components/_economy/work/WorkChart.tsx:268
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:247
 #: src/components/_user/user/skills.frontConfig.tsx:125
 #: src/components/_user/user/skills.frontConfig.tsx:126
 #: src/pages/company/[companyId]/index.tsx:50
@@ -17614,7 +17669,6 @@ msgid "Rarity odds"
 msgstr ""
 
 #: src/components/_military/mercenaryContract/MercenaryAuctionItem.tsx:183
-#: src/components/_other/upgrade/UpgradeModal.tsx:274
 msgid "Rate"
 msgstr "Sazba"
 
@@ -18519,6 +18573,10 @@ msgstr ""
 msgid "Resistance for {regionName} {score}"
 msgstr "Odpor pro {regionName} {score}"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:158
+msgid "Resistance growth"
+msgstr ""
+
 #: src/components/_other/ticket/ticket.hooks.ts:147
 #: src/components/_other/ticket/ticket.hooks.ts:165
 msgid "Resolved"
@@ -19180,13 +19238,13 @@ msgstr ""
 
 #. placeholder {0}: (levelConfig.stats.seaRangeNm ?? 0).toLocaleString('en-US')
 #. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:123
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:177
 msgid "Sea links up to {0} nautical miles long.<0/>{1} link slots."
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.seaRange ?? 0
 #. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:117
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:171
 msgid "Sea links up to {0} sea tiles long.<0/>{1} link slots."
 msgstr ""
 
@@ -20318,9 +20376,13 @@ msgid "Stopped"
 msgstr ""
 
 #: src/components/_economy/company/CompanyTags.tsx:174
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:159
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:258
 msgid "Storage"
 msgstr "Úložiště"
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:272
+msgid "Storage capacity"
+msgstr ""
 
 #: src/components/_economy/employee/employeeStats.tsx:664
 msgid "Storage full"
@@ -22881,8 +22943,8 @@ msgid "Update pin"
 msgstr ""
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:384
-msgid "Upgrade"
-msgstr ""
+#~ msgid "Upgrade"
+#~ msgstr ""
 
 #: src/components/_user/mission/mission.frontConfig.tsx:610
 msgid "Upgrade a company"
@@ -22892,7 +22954,7 @@ msgstr "Vylepšit továrnu"
 msgid "Upgrade Company"
 msgstr "Vylepšit Továrnu"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:264
+#: src/components/_other/upgrade/UpgradeModal.tsx:302
 msgid "Upgrade cost"
 msgstr ""
 
@@ -22902,6 +22964,11 @@ msgstr "Vylepšit Dovednosti"
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:450
 msgid "Upgrade the break room"
+msgstr ""
+
+#. placeholder {0}: currentLevel + 1
+#: src/components/_other/upgrade/UpgradeModal.tsx:410
+msgid "Upgrade to {0}"
 msgstr ""
 
 #: src/components/_economy/inventory/DismantleModal.tsx:289
@@ -22922,6 +22989,8 @@ msgstr "Vylepši si dovednosti!"
 msgid "Upgrades"
 msgstr "Vylepšení"
 
+#: src/components/_other/upgrade/UpgradeModal.tsx:349
+#: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:39
 #: src/components/_political/country/CountryUpkeepPanel.tsx:111
 #: src/components/_political/country/CountryUpkeepPanel.tsx:253
 #: src/components/_political/country/CountryUpkeepPanel.tsx:258

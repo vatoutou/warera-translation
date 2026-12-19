@@ -65,6 +65,10 @@ msgstr "年齡減少 {healthKickYears}，每個員工最多 {healthKickMax}。"
 msgid "-{longContractDrop} on their pay multiplier. They cannot be moved or fired for {longContractDays} days."
 msgstr "薪資乘數減少 {longContractDrop}。他們在 {longContractDays} 天內無法被移動或開除。"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:163
+#~ msgid "-{value}% / h"
+#~ msgstr ""
+
 #: src/components/_economy/employee/training.frontConfig.tsx:169
 msgid "-0.05 on their pay multiplier."
 msgstr "薪資乘數 -0.05。"
@@ -179,6 +183,10 @@ msgstr "{0, plural, one {x # 贏家} other {x # 贏家}}"
 msgid "{0} {1} bonus"
 msgstr "{0} {1} 紅利"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:243
+#~ msgid "{0} / day"
+#~ msgstr ""
+
 #. placeholder {0}: myCountry?.name
 #: src/components/_military/battle/EndedBattlesList.tsx:86
 msgid "{0} & allies"
@@ -283,6 +291,8 @@ msgid "{0} joined"
 msgstr "{0} 已加入"
 
 #. placeholder {0}: formatNm(km)
+#. placeholder {0}: formatNumber(value)
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:225
 #: src/components/_political/seaLink/SeaDistance.tsx:16
 msgid "{0} NM"
 msgstr ""
@@ -331,13 +341,13 @@ msgstr "{0} 工具"
 
 #. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
 #. placeholder {1}: formatNumber(levelConfig.stats.seaRangeNm ?? 0)
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:138
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:192
 msgid "{0} x {1} NM"
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.seaLinkSlots ?? 0
 #. placeholder {1}: levelConfig.stats.seaRange ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:133
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:187
 msgid "{0} x {1} tiles"
 msgstr ""
 
@@ -358,10 +368,20 @@ msgstr "{0}/{1} 啟用"
 msgid "{0}/{1} left today"
 msgstr "今天剩餘 {0}/{1}"
 
+#. placeholder {0}: upkeepScale * 100
+#: src/components/_other/upgrade/UpgradeModal.tsx:354
+msgid "{0}% of country development"
+msgstr ""
+
 #. placeholder {0}: gameConfig.company.destructionValuePercent
 #: src/components/_economy/company/CompanyDropdown.tsx:565
 msgid "{0}% of invested"
 msgstr "投資的 {0}%"
+
+#. placeholder {0}: upkeepScale * 100
+#: src/components/_other/upgrade/UpgradeModal.tsx:358
+msgid "{0}% of region development"
+msgstr ""
 
 #. placeholder {0}: days[code] ?? 0
 #. placeholder {1}: specializationBonusPercent(employee, code)
@@ -2268,6 +2288,10 @@ msgstr "{username} 贏得了 {country} 的 {mu} 在傭兵合約的競標"
 msgid "{username} won the primary election in {party} and can now run for president!"
 msgstr "{username} 贏得了 {party} 的初級選舉，並且可以競選總統！"
 
+#: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:12
+msgid "{value} / h"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:482
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:114
 msgid "{value} days of experience"
@@ -2277,6 +2301,10 @@ msgstr "{value} 日的經驗"
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:720
 msgid "{value} received"
 msgstr "{value} 已收到"
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:215
+msgid "{value} tiles"
+msgstr ""
 
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:118
 msgid "{value} training potential left"
@@ -3211,7 +3239,7 @@ msgid "<0/>Priority ends in <1/>"
 msgstr "<0/> 優先權結束於 <1/>"
 
 #. placeholder {0}: levelConfig.stats.resistanceGrowthReduction ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:98
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:143
 msgid "<0>-{0}%</0> Resistance growth per hour"
 msgstr "每小時改變 <0>-{0}%</0> 反抗度"
 
@@ -3272,12 +3300,12 @@ msgid "<0>{0}</0> and <1>{1}</1> while producing their good"
 msgstr "<0>{0}</0> 和 <1>{1}</1> 當生產他的產品"
 
 #. placeholder {0}: levelConfig.stats.attackBonus || 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:79
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:115
 msgid "<0>{0}</0> Attack bonus when attacking from this region.<1/>Citizens get the full bonus, allied countries get half."
 msgstr "<0>{0}</0> 從此區域攻擊可獲得攻擊紅利。<1/>公民得到完整紅利，同盟國家得到一半。"
 
 #. placeholder {0}: levelConfig.stats.defenseBonus || 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:59
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:86
 msgid "<0>{0}</0> Defense bonus when defending this region.<1/>Citizens get the full bonus, allied countries get half. Defensive pact partners don't benefit."
 msgstr "<0>{0}</0> 防禦此區域時可獲得防禦紅利。<1/> 公民得到完整紅利，同盟國家得到一半。共同防禦條約夥伴沒有紅利。"
 
@@ -3362,7 +3390,7 @@ msgid "<0>{0}</0> returned to <1/>."
 msgstr "<0>{0}</0> 已歸還給 <1/>。"
 
 #. placeholder {0}: levelConfig.stats.maxProduction
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:162
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:261
 msgid "<0>{0}</0> Storage capacity"
 msgstr "<0>{0}</0> 儲存空間"
 
@@ -4619,7 +4647,7 @@ msgstr "僅為使玩家、群組、軍團或國家獲利而建立的帳號是不
 msgid "Actions"
 msgstr "行動"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:176
+#: src/components/_other/upgrade/UpgradeModal.tsx:182
 msgid "Activate"
 msgstr "啟用"
 
@@ -4628,6 +4656,7 @@ msgstr "啟用"
 #: src/components/_military/mercenaryContract/MercenaryContractList.tsx:85
 #: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:47
+#: src/components/_other/upgrade/UpgradeModal.tsx:268
 #: src/pages/banned.tsx:96
 #: src/utils/translations.tsx:346
 msgid "Active"
@@ -4663,7 +4692,7 @@ msgstr "啟用的公司，若不加入將不啟用。"
 msgid "Active construction"
 msgstr "啟用建築"
 
-#: src/components/_other/upgrade/Upgrade.tsx:168
+#: src/components/_other/upgrade/Upgrade.tsx:162
 msgid "Active in"
 msgstr "活躍於"
 
@@ -5047,6 +5076,14 @@ msgstr "聯盟"
 #: src/components/_military/battle/ActiveBattlesList.tsx:152
 msgid "Allies"
 msgstr "盟友"
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:135
+msgid "Allies get half"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:107
+msgid "Allies get half, defensive pacts none"
+msgstr ""
 
 #: src/components/_political/region/ResistanceBar.tsx:70
 msgid "Allies get up to +{allyBonus}%"
@@ -5569,6 +5606,8 @@ msgstr "在你的管理等級"
 msgid "Attack"
 msgstr "攻擊"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:132
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:298
 #: src/components/_user/user/MilitaryRank.tsx:113
 #: src/components/_user/user/MilitaryRankIcon.tsx:59
 msgid "Attack bonus"
@@ -5648,7 +5687,7 @@ msgstr "專制"
 #: src/components/_economy/company/CompanyProduce.tsx:118
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:309
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:147
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:234
 msgid "Automated engine"
 msgstr "自動化機械"
 
@@ -6184,7 +6223,7 @@ msgid "Break defensive pact"
 msgstr "打破共同防禦條約"
 
 #: src/components/_economy/company/CompanyTags.tsx:180
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:208
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:335
 msgid "Break room"
 msgstr "休息室"
 
@@ -6305,7 +6344,7 @@ msgstr "大批次拆解"
 msgid "Bully"
 msgstr "霸凌"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:56
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:83
 msgid "Bunker"
 msgstr "地堡"
 
@@ -7816,7 +7855,7 @@ msgstr "補習班"
 msgid "Crayons in the corner"
 msgstr "角落的蠟筆"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:384
+#: src/components/_other/upgrade/UpgradeModal.tsx:412
 #: src/components/_political/chat/ChatConversationsMenu.tsx:183
 #: src/components/_user/apiToken/ApiTokenList.tsx:269
 msgid "Create"
@@ -8375,6 +8414,10 @@ msgstr "防守方"
 msgid "Defenders"
 msgstr "防守方"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:104
+msgid "Defense bonus"
+msgstr ""
+
 #: src/pages/region/[regionId]/index.tsx:174
 msgid "Defense damage"
 msgstr "防禦傷害"
@@ -8649,7 +8692,7 @@ msgstr "外交"
 
 #: src/components/_military/battle/SetOrderFormModal.tsx:525
 #: src/components/_military/order/BattleOrderActions.tsx:71
-#: src/components/_other/upgrade/UpgradeModal.tsx:189
+#: src/components/_other/upgrade/UpgradeModal.tsx:196
 msgid "Disable"
 msgstr "停用"
 
@@ -8664,7 +8707,7 @@ msgstr "停用命令"
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/WorkforceReorganize.tsx:508
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
-#: src/components/_other/upgrade/Upgrade.tsx:173
+#: src/components/_other/upgrade/Upgrade.tsx:167
 msgid "Disabled"
 msgstr "已停用"
 
@@ -8791,7 +8834,7 @@ msgstr "捐款"
 msgid "Done"
 msgstr "完成"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:190
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:305
 msgid "Dormitories"
 msgstr "宿舍"
 
@@ -8810,7 +8853,7 @@ msgstr "兩倍或失去：和他們一起拋硬幣"
 #~ msgid "Doubled"
 #~ msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:206
+#: src/components/_other/upgrade/UpgradeModal.tsx:214
 msgid "Downgrade"
 msgstr "降級"
 
@@ -9230,6 +9273,7 @@ msgstr "員工稅收"
 #: src/components/_economy/employee/WorkforceSummary.tsx:318
 #: src/components/_economy/work/WorkChart.tsx:288
 #: src/components/_layout/map.frontConfig.tsx:69
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:354
 #: src/components/_political/map/MapMenu.tsx:382
 #: src/components/_political/region/RegionHeader.tsx:131
 #: src/components/_political/region/RegionHeader.tsx:134
@@ -10501,7 +10545,7 @@ msgid "Generate Missions"
 msgstr "產生任務"
 
 #. placeholder {0}: levelConfig.stats.dailyProd
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:150
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:237
 msgid "Generates <0>{0}</0>/day"
 msgstr "產生 <0>{0}</0>/日"
 
@@ -10673,7 +10717,7 @@ msgid "Given to the other side by this sink"
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.attackBonus
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:176
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:283
 msgid "Gives <0>{0}</0>"
 msgstr "給予 <0>{0}</0>"
 
@@ -11150,7 +11194,7 @@ msgstr "標題列"
 msgid "Header row"
 msgstr "標題行"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:173
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:280
 msgid "Headquarters"
 msgstr "總部"
 
@@ -11361,10 +11405,8 @@ msgid "Hoof Gloves"
 msgstr "護手套"
 
 #: src/components/_other/upgrade/Upgrade.tsx:157
-#: src/components/_other/upgrade/UpgradeModal.tsx:302
-#: src/components/_other/upgrade/UpgradeModal.tsx:343
-msgid "Hourly maintenance"
-msgstr "每小時維持費"
+#~ msgid "Hourly maintenance"
+#~ msgstr "每小時維持費"
 
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:550
 msgid "Hourly pay"
@@ -12650,7 +12692,7 @@ msgstr "讓他們整理"
 msgid "Let them volunteer"
 msgstr "讓他們當志工"
 
-#: src/components/_other/upgrade/Upgrade.tsx:153
+#: src/components/_other/upgrade/Upgrade.tsx:151
 #: src/components/_user/welcomeGift/WelcomeNewcomerList.tsx:207
 msgid "Level"
 msgstr "等級"
@@ -12660,11 +12702,9 @@ msgstr "等級"
 msgid "level {0}"
 msgstr ""
 
-#. placeholder {0}: currentLevel + 1
 #. placeholder {0}: leveling.level
 #. placeholder {0}: port.level
 #: src/components/_military/fleet/CountryFleet.tsx:147
-#: src/components/_other/upgrade/UpgradeModal.tsx:351
 #: src/components/_user/user/Level.tsx:76
 msgid "Level {0}"
 msgstr "等級 {0}"
@@ -12674,7 +12714,7 @@ msgstr "等級 {0}"
 msgid "Level {0} reward"
 msgstr "等級 {0} 獎勵"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:333
+#: src/components/_other/upgrade/UpgradeModal.tsx:261
 msgid "Level {currentLevel}"
 msgstr "等級 {currentLevel}"
 
@@ -12682,7 +12722,7 @@ msgstr "等級 {currentLevel}"
 #: src/components/_layout/LoadingWelcomeCard.tsx:127
 #: src/components/_military/mu/MuLevel.tsx:64
 #: src/components/_military/mu/MuLevelsInfoModal.tsx:89
-#: src/components/_other/upgrade/UpgradeModal.tsx:311
+#: src/components/_other/upgrade/UpgradeModal.tsx:289
 #: src/components/_user/league/LeagueBoard.tsx:79
 #: src/components/_user/level/LevelTrack.tsx:197
 #: src/components/_user/user/SkillUpgrade.tsx:508
@@ -12786,6 +12826,15 @@ msgstr "線條"
 
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:87
 msgid "Link"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:211
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:221
+msgid "Link range"
+msgstr ""
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:200
+msgid "Link slots"
 msgstr ""
 
 #: src/components/_political/election/CongressPartyListModal.tsx:56
@@ -13246,6 +13295,10 @@ msgstr "精熟點"
 msgid "Match the offer"
 msgstr "匹配訂單"
 
+#: src/components/_other/upgrade/UpgradeModal.tsx:274
+msgid "Max"
+msgstr ""
+
 #: src/components/_political/region/ResistanceBar.tsx:107
 msgid "Max bonus"
 msgstr "最高紅利"
@@ -13286,12 +13339,12 @@ msgid "Maxed!"
 msgstr "已到最高！"
 
 #. placeholder {0}: levelConfig.stats.maxWorkers
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:211
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:338
 msgid "Maximum of <0>{0}</0> employees."
 msgstr "最多 <0>{0}</0> 員工。"
 
 #. placeholder {0}: levelConfig.stats.members
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:193
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:308
 msgid "Maximum of <0>{0}</0> members."
 msgstr "最大可容納 <0>{0}</0> 位成員。"
 
@@ -13409,6 +13462,7 @@ msgstr "成員分享"
 #: src/components/_military/mu/MuHeader.tsx:100
 #: src/components/_military/mu/MuTooltip.tsx:97
 #: src/components/_military/tournament/TournamentTeamTooltip.tsx:99
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:324
 #: src/components/_political/alliance/AllianceHeader.tsx:71
 #: src/components/_political/alliance/AllianceTooltip.tsx:112
 #: src/components/_political/party/PartyHeader.tsx:77
@@ -13603,7 +13657,7 @@ msgstr "軍事"
 msgid "Military & Battles"
 msgstr "軍事＆戰鬥"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:76
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:112
 msgid "Military base"
 msgstr "軍事基地"
 
@@ -13673,7 +13727,6 @@ msgstr "礦物"
 msgid "Mini Snowman"
 msgstr "迷你雪人"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:293
 #: src/components/_political/alliance/AllianceBattleBonus.tsx:151
 msgid "Minimum"
 msgstr "最低"
@@ -14577,7 +14630,7 @@ msgstr "下個級別 {currentTier}"
 msgid "Next to train"
 msgstr "下個訓練"
 
-#: src/components/_other/upgrade/Upgrade.tsx:178
+#: src/components/_other/upgrade/Upgrade.tsx:172
 msgid "Next upgrade in"
 msgstr "下次升級於"
 
@@ -15490,16 +15543,16 @@ msgid "Of budget"
 msgstr "有關預算"
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:277
-msgid "Of country development"
-msgstr "有關國家發展度"
+#~ msgid "Of country development"
+#~ msgstr "有關國家發展度"
 
 #: src/components/_military/mercenaryContract/MercenaryReputationTooltip.tsx:33
 msgid "Of payout"
 msgstr "有關支出"
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:279
-msgid "Of region development"
-msgstr "有關區域發展度"
+#~ msgid "Of region development"
+#~ msgstr "有關區域發展度"
 
 #: src/components/_military/naval/Naval4Header.tsx:460
 #~ msgid "Of the ships in the fight. Each point over the other side lowers the damage share needed to take point ticks by 1%. A ship deals its Fleet Power in hull every hull tick at 50% of the damage."
@@ -16108,7 +16161,7 @@ msgstr "<0/> 的擁有權已從 <1/> 轉移至 <2/>"
 msgid "Ownership transferred successfully"
 msgstr "擁有全已成功轉移"
 
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:95
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:140
 msgid "Pacification Center"
 msgstr "和解中心"
 
@@ -16524,6 +16577,7 @@ msgid "per day to <0/>."
 msgstr "每天以 <0/>。"
 
 #: src/components/_economy/company/CompanyProduce.tsx:133
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:161
 #: src/components/_political/region/ResistanceBar.tsx:78
 msgid "Per hour"
 msgstr "每小時"
@@ -16900,7 +16954,7 @@ msgid "Population"
 msgstr "人口"
 
 #: src/components/_military/fleet/BuildShipModal.tsx:123
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:113
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:167
 msgid "Port"
 msgstr ""
 
@@ -17247,6 +17301,7 @@ msgstr "生產物品已更改！"
 #: src/components/_economy/employee/WorkforceSummary.tsx:209
 #: src/components/_economy/strategicResource/StrategicResourceEffect.tsx:51
 #: src/components/_economy/work/WorkChart.tsx:268
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:247
 #: src/components/_user/user/skills.frontConfig.tsx:125
 #: src/components/_user/user/skills.frontConfig.tsx:126
 #: src/pages/company/[companyId]/index.tsx:50
@@ -17613,7 +17668,6 @@ msgid "Rarity odds"
 msgstr "稀有度機率"
 
 #: src/components/_military/mercenaryContract/MercenaryAuctionItem.tsx:183
-#: src/components/_other/upgrade/UpgradeModal.tsx:274
 msgid "Rate"
 msgstr "率"
 
@@ -18518,6 +18572,10 @@ msgstr "<0/> 集中了反抗"
 msgid "Resistance for {regionName} {score}"
 msgstr "{regionName} {score} 的反抗"
 
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:158
+msgid "Resistance growth"
+msgstr ""
+
 #: src/components/_other/ticket/ticket.hooks.ts:147
 #: src/components/_other/ticket/ticket.hooks.ts:165
 msgid "Resolved"
@@ -19179,13 +19237,13 @@ msgstr ""
 
 #. placeholder {0}: (levelConfig.stats.seaRangeNm ?? 0).toLocaleString('en-US')
 #. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:123
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:177
 msgid "Sea links up to {0} nautical miles long.<0/>{1} link slots."
 msgstr ""
 
 #. placeholder {0}: levelConfig.stats.seaRange ?? 0
 #. placeholder {1}: levelConfig.stats.seaLinkSlots ?? 0
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:117
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:171
 msgid "Sea links up to {0} sea tiles long.<0/>{1} link slots."
 msgstr ""
 
@@ -20317,9 +20375,13 @@ msgid "Stopped"
 msgstr "已停止"
 
 #: src/components/_economy/company/CompanyTags.tsx:174
-#: src/components/_other/upgrade/upgrade.frontConfig.tsx:159
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:258
 msgid "Storage"
 msgstr "儲藏區"
+
+#: src/components/_other/upgrade/upgrade.frontConfig.tsx:272
+msgid "Storage capacity"
+msgstr ""
 
 #: src/components/_economy/employee/employeeStats.tsx:664
 msgid "Storage full"
@@ -22880,8 +22942,8 @@ msgid "Update pin"
 msgstr "更新釘選"
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:384
-msgid "Upgrade"
-msgstr "升級"
+#~ msgid "Upgrade"
+#~ msgstr "升級"
 
 #: src/components/_user/mission/mission.frontConfig.tsx:610
 msgid "Upgrade a company"
@@ -22891,7 +22953,7 @@ msgstr "升級一間公司"
 msgid "Upgrade Company"
 msgstr "升級公司"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:264
+#: src/components/_other/upgrade/UpgradeModal.tsx:302
 msgid "Upgrade cost"
 msgstr "升級花費"
 
@@ -22902,6 +22964,11 @@ msgstr "升級技能"
 #: src/components/_other/tour/tuto.frontConfig.tsx:450
 msgid "Upgrade the break room"
 msgstr "升級休息室"
+
+#. placeholder {0}: currentLevel + 1
+#: src/components/_other/upgrade/UpgradeModal.tsx:410
+msgid "Upgrade to {0}"
+msgstr ""
 
 #: src/components/_economy/inventory/DismantleModal.tsx:289
 msgid "Upgrade to supporter"
@@ -22921,6 +22988,8 @@ msgstr "升級你的技能！"
 msgid "Upgrades"
 msgstr "升級"
 
+#: src/components/_other/upgrade/UpgradeModal.tsx:349
+#: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:39
 #: src/components/_political/country/CountryUpkeepPanel.tsx:111
 #: src/components/_political/country/CountryUpkeepPanel.tsx:253
 #: src/components/_political/country/CountryUpkeepPanel.tsx:258
