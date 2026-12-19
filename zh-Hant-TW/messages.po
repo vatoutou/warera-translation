@@ -90,8 +90,10 @@ msgstr "（同事）"
 msgid "{0, plural, one {# coworker} other {# coworkers}}"
 msgstr "{0, plural, one {# 同事} other {# 同事}}"
 
+#. placeholder {0}: Math.floor(data.paper.stock / data.paper.perDay)
 #. placeholder {0}: hours / 24
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:60
+#: src/components/_political/country/CountryUpkeepPanel.tsx:138
 msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# 天} other {# 天}}"
 
@@ -104,6 +106,11 @@ msgstr "{0, plural, one {# 員工改變公司。} other {# 員工改變公司。
 #: src/components/_economy/employee/WorkforceSummary.tsx:460
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr "{0, plural, one {# 員工} other {# 員工}}"
+
+#. placeholder {0}: Math.floor(data.oil.stock / data.oil.perHour)
+#: src/components/_political/country/CountryUpkeepPanel.tsx:126
+msgid "{0, plural, one {# hour} other {# hours}}"
+msgstr ""
 
 #. placeholder {0}: data.managerCount
 #: src/components/_economy/employee/WorkforceSummary.tsx:479
@@ -428,6 +435,22 @@ msgstr "{company} 的生產條已經滿了"
 #: src/components/_user/badgeCollection/Badge.tsx:110
 msgid "{cooldownDays} days"
 msgstr "{cooldownDays} 天"
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:66
+msgid "{count, plural, one {# pact} other {# pacts}}"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:31
+msgid "{count, plural, one {# region} other {# regions}}"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:57
+msgid "{count, plural, one {# ship} other {# ships}}"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:53
+msgid "{count, plural, one {# unit} other {# units}}"
+msgstr ""
 
 #: src/components/_user/mission/mission.frontConfig.tsx:841
 msgid "{count, plural, one {<0>Answer <1/> employee event</0>} other {<2>Answer <3/> employee events</2>}}"
@@ -1964,16 +1987,16 @@ msgid "{name} wears the hat proudly, and {partnerName} buys the matching one. Fr
 msgstr "{name} 自豪地戴著帽子，而 {partnerName} 買了一樣的。他們是一生的摯友。"
 
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:419
-msgid "{name}, {hull}/{maxHull} hull"
-msgstr ""
+#~ msgid "{name}, {hull}/{maxHull} hull"
+#~ msgstr ""
 
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:445
 #~ msgid "{name}, {hull}/{maxHull} hull, -{loss} next hull tick"
 #~ msgstr ""
 
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:418
-msgid "{name}, {hull}/{maxHull} hull, -{loss} next naval tick"
-msgstr ""
+#~ msgid "{name}, {hull}/{maxHull} hull, -{loss} next naval tick"
+#~ msgstr ""
 
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:606
 msgid "{named} and {counted}"
@@ -2397,6 +2420,7 @@ msgstr "/{max, plural, one {# 時段} other {# 時段}}"
 #: src/components/_economy/employee/WorkforceSummary.tsx:533
 #: src/components/_economy/employee/WorkforceSummary.tsx:559
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
+#: src/components/_political/country/CountryUpkeepPanel.tsx:252
 #: src/components/_political/stateArmy/StateArmyList.tsx:88
 #: src/components/_political/stateArmy/StateArmyList.tsx:161
 msgid "/day"
@@ -2409,7 +2433,8 @@ msgstr "/天"
 #: src/components/_economy/manager/ManagerOfferRow.tsx:190
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:45
 #: src/components/_economy/manager/MoveManagerModal.tsx:62
-#: src/components/_military/fleet/ShipModal.tsx:191
+#: src/components/_military/fleet/ShipRow.tsx:148
+#: src/components/_political/country/CountryUpkeepPanel.tsx:244
 msgid "/h"
 msgstr "/小時"
 
@@ -2732,8 +2757,13 @@ msgstr "<0/> 在 <1/> 資助了一場叛亂"
 msgid "<0/> financed a revolt in <1/> for <2/> against <3/>"
 msgstr "<0/> 在 <1/> 為 <2/> 資助了一場對抗 <3/> 的動亂"
 
-#: src/components/_military/fleet/ShipModal.tsx:202
+#: src/components/_military/fleet/ShipModal.tsx:269
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:448
 msgid "<0/> Fleet Power"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:443
+msgid "<0/> Fleet Power, deals <1/> hull next tick"
 msgstr ""
 
 #: src/components/_political/message/systemMessage.frontConfig.tsx:106
@@ -2852,9 +2882,9 @@ msgstr "<0/> 已轉 <1>{0}</1> 給 <2/>"
 msgid "<0/> holds regions of <1/>"
 msgstr "<0/> 持有 <1/> 的地區"
 
-#: src/components/_military/fleet/BuildShipModal.tsx:150
-#~ msgid "<0/> hull"
-#~ msgstr ""
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:436
+msgid "<0/> hull"
+msgstr ""
 
 #: src/components/_military/fleet/ShipClassRule.tsx:80
 #~ msgid "<0/> hull damage dealt by its side"
@@ -2862,6 +2892,10 @@ msgstr "<0/> 持有 <1/> 的地區"
 
 #: src/components/_military/fleet/BuildShipModal.tsx:157
 msgid "<0/> hull, <1/> Fleet Power"
+msgstr ""
+
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:431
+msgid "<0/> hull, <1/> next naval tick"
 msgstr ""
 
 #: src/components/_user/notification/notification.frontConfig.tsx:1130
@@ -4387,7 +4421,7 @@ msgstr "混戰"
 msgid "A shiny new machine. Order is restored."
 msgstr "閃爍的新機器。訂單恢復了。"
 
-#: src/components/_military/naval/Naval4Header.tsx:532
+#: src/components/_military/naval/Naval4Header.tsx:530
 msgid "A side has no ship in the fight"
 msgstr ""
 
@@ -4512,7 +4546,7 @@ msgstr "濫用或洗版舉報系統可能導致制裁。"
 msgid "Abusing or spamming the ticket system may lead to sanctions."
 msgstr ""
 
-#: src/pages/country/[countryId]/index.tsx:131
+#: src/pages/country/[countryId]/index.tsx:132
 msgid "Abusing this power to advantage another country will lead to a <0>ban.</0>"
 msgstr "濫用此權力向其他國家提供優勢將會導致停權"
 
@@ -4563,7 +4597,7 @@ msgstr "訪問戰爭"
 #: src/components/_political/country/CountryHeader.tsx:104
 #: src/components/_political/party/PartyHeader.tsx:115
 #: src/components/_user/user/UserHeader.tsx:180
-#: src/pages/country/[countryId]/index.tsx:241
+#: src/pages/country/[countryId]/index.tsx:242
 #: src/pages/user/[userId]/index.tsx:185
 msgid "Account"
 msgstr "帳號"
@@ -4603,7 +4637,7 @@ msgid "Active battle"
 msgstr "進行中戰鬥"
 
 #: src/pages/alliance/[allianceId]/index.tsx:105
-#: src/pages/country/[countryId]/index.tsx:220
+#: src/pages/country/[countryId]/index.tsx:221
 msgid "Active battles"
 msgstr "進行中戰鬥"
 
@@ -4725,8 +4759,8 @@ msgstr "管理員通知"
 msgid "Admin of this conversation."
 msgstr "這個對話的管理員。"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:295
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:349
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:296
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:350
 #: src/components/_user/user/militaryRankings.frontConfig.tsx:136
 msgid "Admiral"
 msgstr "中將"
@@ -4771,11 +4805,11 @@ msgstr "顧問"
 msgid "Affected employees"
 msgstr "受影響的員工"
 
-#: src/components/_military/naval/Naval4Header.tsx:649
+#: src/components/_military/naval/Naval4Header.tsx:634
 msgid "After {time}: {sunk} enemy warships sunk, {lost} lost, {saved} withdrawn."
 msgstr ""
 
-#: src/components/_military/naval/Naval4Header.tsx:650
+#: src/components/_military/naval/Naval4Header.tsx:635
 msgid "After {time}: {sunk} enemy warships sunk, {lost} lost."
 msgstr ""
 
@@ -4800,11 +4834,11 @@ msgstr "稅後"
 #~ msgstr ""
 
 #. placeholder {0}: getWithdrawTicks(ship)
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:302
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:303
 msgid "After this naval tick, {0} ticks out of reach"
 msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:303
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:304
 msgid "After this naval tick, 1 tick out of reach"
 msgstr ""
 
@@ -4902,7 +4936,7 @@ msgstr "全部語言"
 msgid "All Mobile"
 msgstr "所有行動裝置"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:356
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:357
 msgid "All our hull goes to it"
 msgstr ""
 
@@ -4949,6 +4983,7 @@ msgstr ""
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:213
 #: src/components/_political/country/CountryHeader.tsx:234
 #: src/components/_political/country/CountryTooltip.tsx:140
+#: src/components/_political/country/CountryUpkeepPanel.tsx:62
 #: src/components/_political/map/MapMenu.tsx:288
 #: src/components/_political/message/entityLink.frontConfig.tsx:42
 msgid "Alliance"
@@ -5048,8 +5083,8 @@ msgstr ""
 msgid "Already under attack"
 msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:291
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:307
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:292
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:308
 msgid "Already withdrawing"
 msgstr ""
 
@@ -5688,7 +5723,7 @@ msgstr "獲取的徽章"
 msgid "Badge Won"
 msgstr "獲取了徽章"
 
-#: src/pages/country/[countryId]/index.tsx:248
+#: src/pages/country/[countryId]/index.tsx:250
 #: src/pages/user/[userId]/index.tsx:154
 msgid "Badges"
 msgstr "徽章"
@@ -6257,7 +6292,7 @@ msgid "Build the military unit"
 msgstr "建造一個軍團"
 
 #: src/components/_military/fleet/fleet.frontConfig.ts:80
-#: src/components/_military/fleet/fleet.frontConfig.ts:127
+#: src/components/_military/fleet/fleet.frontConfig.ts:126
 msgid "Building"
 msgstr ""
 
@@ -6479,7 +6514,7 @@ msgstr ""
 msgid "Cancel rematch"
 msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:298
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:299
 msgid "Cancel withdrawal"
 msgstr ""
 
@@ -6754,11 +6789,15 @@ msgstr "更改國籍有 {citizenshipDaysCooldown}天的冷卻：聰明地選擇�
 msgid "Charge a fee"
 msgstr "收取費用"
 
+#: src/components/_political/country/CountryUpkeepPanels.tsx:133
+#~ msgid "Charged once a day"
+#~ msgstr ""
+
 #: src/components/_other/ticket/ticket.hooks.ts:118
 msgid "Charged, no Supporter Plan"
 msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:366
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:367
 msgid "Chase with the {name}"
 msgstr ""
 
@@ -6766,7 +6805,7 @@ msgstr ""
 #~ msgid "Chased by the {chaser}: it can be hit until it gets away at the next hull tick."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:221
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:222
 msgid "Chased by the {chaser}: it can be hit until it sinks or gets away."
 msgstr ""
 
@@ -6778,7 +6817,7 @@ msgstr ""
 #~ msgid "Chasing: a submarine keeps its buff."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:235
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:236
 msgid "Chasing: keeps its Fleet Power, until its target sinks or gets away."
 msgstr ""
 
@@ -6790,7 +6829,7 @@ msgstr ""
 #~ msgid "Chasing: no class rule until the next hull tick."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:236
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:237
 msgid "Chasing: no Fleet Power until its target sinks or gets away."
 msgstr ""
 
@@ -6899,7 +6938,7 @@ msgstr "公民"
 msgid "Citizens"
 msgstr "公民"
 
-#: src/pages/country/[countryId]/index.tsx:193
+#: src/pages/country/[countryId]/index.tsx:194
 msgid "Citizens get a bonus when fighting for allies, or against the sworn enemy"
 msgstr "公民為盟友或宿敵戰鬥會獲得加成。"
 
@@ -7583,7 +7622,7 @@ msgstr "核心"
 msgid "Core development"
 msgstr "核心發展度"
 
-#: src/pages/country/[countryId]/index.tsx:385
+#: src/pages/country/[countryId]/index.tsx:387
 msgid "Core development of <0/>"
 msgstr "<0/> 的核心發展度"
 
@@ -8310,11 +8349,11 @@ msgstr "預設"
 msgid "Default skins equipped!"
 msgstr "已裝備預設材質！"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:353
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:354
 msgid "Default target"
 msgstr ""
 
-#: src/components/_military/naval/Naval4Header.tsx:645
+#: src/components/_military/naval/Naval4Header.tsx:630
 msgid "Defeat {ours} to {theirs}"
 msgstr ""
 
@@ -8362,6 +8401,7 @@ msgid "Defensive pact signed"
 msgstr "共同防禦條約已簽約"
 
 #: src/components/_political/country/CountryTooltip.tsx:156
+#: src/components/_political/country/CountryUpkeepPanel.tsx:65
 msgid "Defensive pacts"
 msgstr "共同防禦條約"
 
@@ -8602,7 +8642,7 @@ msgstr "在戰鬥中因 <1>護甲值</1> 減少受到 <0/> 傷害"
 msgid "Diminish Received Damages"
 msgstr "減少受到的傷害"
 
-#: src/pages/country/[countryId]/index.tsx:199
+#: src/pages/country/[countryId]/index.tsx:200
 msgid "Diplomacy"
 msgstr "外交"
 
@@ -8923,7 +8963,7 @@ msgstr "每一點代表每個小時有 {LUCK_PERCENT_PER_POINT}% 的機率找到
 msgid "Each region you cross costs <0>{MOVE_STAMINA_PER_REGION}</0>. When the bar runs dry, the trip costs <1>{MOVE_OIL_PER_REGION}</1> per region instead."
 msgstr "每跨過一個區域需要花費 <0>{MOVE_STAMINA_PER_REGION}</0>。當能力條用完時，旅行將改為每區域花費 <1>{MOVE_OIL_PER_REGION}</1>。"
 
-#: src/pages/country/[countryId]/index.tsx:428
+#: src/pages/country/[countryId]/index.tsx:430
 msgid "Each strategic resource pays the country holding it, every day, the core <0>Development</0> of the country it originally belonged to."
 msgstr "每個戰略物資每天將給予原屬國的核心 <0>發展度</0>。"
 
@@ -9088,7 +9128,7 @@ msgstr "投票開始"
 #: src/components/_other/events/EventElections.tsx:19
 #: src/components/_political/country/CountryHeader.tsx:145
 #: src/pages/country/[countryId]/elections.tsx:28
-#: src/pages/country/[countryId]/index.tsx:269
+#: src/pages/country/[countryId]/index.tsx:271
 #: src/pages/party/[partyId]/index.tsx:91
 msgid "Elections"
 msgstr "選舉"
@@ -9278,7 +9318,6 @@ msgstr "結束這個投票？"
 #: src/components/_military/battle/BattleSystem.tsx:808
 #: src/components/_military/naval/Naval4BattleItem.tsx:334
 #: src/components/_military/naval/Naval4Header.tsx:242
-#: src/components/_military/naval/Naval4Header.tsx:556
 #: src/components/_military/tournament/TournamentHeader.tsx:84
 #: src/components/_military/war/WarHeader.tsx:69
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -9299,7 +9338,7 @@ msgstr "在 <0/> 結束"
 msgid "Enemies"
 msgstr "宿敵"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:220
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:221
 msgid "enemy"
 msgstr ""
 
@@ -9417,6 +9456,15 @@ msgstr "估計日收入"
 msgid "Estimated daily income"
 msgstr "估計日收入"
 
+#: src/components/_political/country/CountryUpkeepPanels.tsx:93
+#~ msgid "Estimated from the upgrades, units and ships running now"
+#~ msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:91
+#: src/components/_political/country/CountryUpkeepPanel.tsx:234
+msgid "Estimated from the upgrades, units, ships and pacts running now"
+msgstr ""
+
 #: src/components/_economy/employee/WorkforceSummary.tsx:549
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "從員工的運氣估計，每小時銀行生產。"
@@ -9461,7 +9509,7 @@ msgstr "事件運氣選項"
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:195
 #: src/components/_layout/LayoutRightIcons.tsx:339
 #: src/components/_layout/MoreButtonNav.tsx:92
-#: src/pages/country/[countryId]/index.tsx:254
+#: src/pages/country/[countryId]/index.tsx:256
 msgid "Events"
 msgstr "活動"
 
@@ -10109,8 +10157,8 @@ msgid "Fleet Power"
 msgstr ""
 
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:423
-msgid "Fleet Power {power}, deals {dealt} hull next tick"
-msgstr ""
+#~ msgid "Fleet Power {power}, deals {dealt} hull next tick"
+#~ msgstr ""
 
 #: src/components/_military/fleet/NavalSendShipsModal.tsx:68
 msgid "Fleet right needed"
@@ -10619,7 +10667,7 @@ msgstr "抽獎和投票"
 msgid "Given at 00:00 UTC to whoever works beside them then, and kept until the next reset, even if someone changes company."
 msgstr "在 00:00 UTC 時給予任何在他旁邊工作的人，然後保留到下次重制，就算有人更改了公司。"
 
-#: src/components/_military/fleet/ShipRow.tsx:371
+#: src/components/_military/fleet/ShipRow.tsx:404
 msgid "Given to the other side by this sink"
 msgstr ""
 
@@ -10700,7 +10748,7 @@ msgstr "很好的廢料，然後在最下面，一個完整的工具箱"
 #: src/components/_political/country/CountryTooltip.tsx:116
 #: src/components/_political/government/Government.tsx:81
 #: src/components/_political/unrest/UnrestBar.tsx:82
-#: src/pages/country/[countryId]/index.tsx:179
+#: src/pages/country/[countryId]/index.tsx:180
 msgid "Government"
 msgstr "政府"
 
@@ -11284,7 +11332,7 @@ msgstr "持有工具。對於 {gambler} 有兩倍機率。"
 msgid "Home"
 msgstr "主頁"
 
-#: src/components/_military/fleet/ShipModal.tsx:177
+#: src/components/_military/fleet/ShipModal.tsx:255
 msgid "Home port"
 msgstr ""
 
@@ -11649,7 +11697,7 @@ msgstr ""
 #: src/components/_user/user/MyAvatar.tsx:35
 #: src/components/_user/user/UserHeader.tsx:172
 #: src/pages/companies.tsx:137
-#: src/pages/country/[countryId]/account.tsx:23
+#: src/pages/country/[countryId]/account.tsx:24
 #: src/pages/market/index.tsx:55
 #: src/pages/user/[userId]/account.tsx:18
 #: src/pages/user/[userId]/companies.tsx:34
@@ -11764,7 +11812,7 @@ msgstr ""
 msgid "It is disabled: they will not work, age or train there."
 msgstr "停用：他們不會工作、成長、或訓練。"
 
-#: src/components/_military/fleet/ShipModal.tsx:219
+#: src/components/_military/fleet/ShipModal.tsx:158
 msgid "It is gone for good."
 msgstr ""
 
@@ -11788,7 +11836,7 @@ msgstr "它只會越來越好...應該吧"
 msgid "It smells like the dump. So does the workshop now."
 msgstr "聞起來像垃圾場。工作坊現在也是。"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:300
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:301
 msgid "It stays in line"
 msgstr ""
 
@@ -12127,7 +12175,7 @@ msgstr ""
 #~ msgid "Keeps its buff"
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:369
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:370
 msgid "Keeps its Fleet Power while it chases"
 msgstr ""
 
@@ -12384,7 +12432,7 @@ msgstr "法案已提出"
 #: src/components/_political/alliance/AllianceHeader.tsx:112
 #: src/components/_political/country/CountryHeader.tsx:97
 #: src/pages/alliance/[allianceId]/index.tsx:118
-#: src/pages/country/[countryId]/index.tsx:185
+#: src/pages/country/[countryId]/index.tsx:186
 #: src/pages/country/[countryId]/laws.tsx:27
 msgid "Laws"
 msgstr "法案"
@@ -13143,7 +13191,7 @@ msgstr ""
 #: src/components/_economy/market/MarketHeader.tsx:37
 #: src/components/_layout/LayoutMenu.tsx:204
 #: src/components/_user/level/levelTrack.frontConfig.tsx:70
-#: src/pages/country/[countryId]/account.tsx:29
+#: src/pages/country/[countryId]/account.tsx:30
 #: src/pages/party/[partyId]/account.tsx:23
 #: src/pages/user/[userId]/account.tsx:24
 msgid "Market"
@@ -13404,7 +13452,7 @@ msgid "Mentor"
 msgstr "導師"
 
 #: src/pages/country/[countryId]/auctions.tsx:25
-#: src/pages/country/[countryId]/index.tsx:292
+#: src/pages/country/[countryId]/index.tsx:294
 msgid "Mercenary Auctions"
 msgstr "傭兵競標"
 
@@ -13417,7 +13465,7 @@ msgid "Mercenary contracts"
 msgstr "傭兵合約"
 
 #: src/pages/country/[countryId]/contracts.tsx:25
-#: src/pages/country/[countryId]/index.tsx:280
+#: src/pages/country/[countryId]/index.tsx:282
 #: src/pages/mu/[muId]/contracts.tsx:25
 msgid "Mercenary Contracts"
 msgstr "傭兵合約"
@@ -13851,7 +13899,7 @@ msgstr "提案"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:425
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:278
-#: src/components/_military/fleet/ShipModal.tsx:257
+#: src/components/_military/fleet/ShipModal.tsx:309
 #: src/components/_political/map/MapShipMenu.tsx:129
 msgid "Move"
 msgstr "移動"
@@ -14150,7 +14198,7 @@ msgid "Naval Shell"
 msgstr ""
 
 #: src/components/_military/naval/Naval4Header.tsx:202
-#: src/components/_military/naval/Naval4Header.tsx:552
+#: src/components/_military/naval/Naval4Header.tsx:549
 msgid "Naval tick"
 msgstr ""
 
@@ -14295,7 +14343,7 @@ msgstr ""
 msgid "Never stop gambling"
 msgstr "不要停止賭博"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:329
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:330
 msgid "Never withdraw"
 msgstr ""
 
@@ -14707,7 +14755,7 @@ msgstr "現在沒有活動"
 #~ msgid "No Fleet Power this tick, out of reach unless chased."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:370
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:371
 msgid "No Fleet Power until the chase ends"
 msgstr ""
 
@@ -14755,7 +14803,7 @@ msgstr "沒有頭盔"
 msgid "No history yet"
 msgstr "尚未有歷史"
 
-#: src/components/_military/naval/Naval4Header.tsx:531
+#: src/components/_military/naval/Naval4Header.tsx:529
 #: src/components/_military/navalBattle/navalLive.tsx:169
 msgid "No hull damage"
 msgstr ""
@@ -14866,6 +14914,10 @@ msgstr "沒有負面特質"
 msgid "No newcomers to welcome right now"
 msgstr "現在沒有需要歡迎的新手"
 
+#: src/components/_political/country/CountryUpkeepPanels.tsx:110
+#~ msgid "No oil upkeep"
+#~ msgstr ""
+
 #: src/components/_political/government/Government.tsx:184
 msgid "No one nominated yet"
 msgstr "還沒有提名"
@@ -14874,8 +14926,8 @@ msgstr "還沒有提名"
 msgid "No orders"
 msgstr "沒有命令"
 
-#: src/components/_military/fleet/ShipRow.tsx:83
-#: src/components/_military/fleet/ShipRow.tsx:85
+#: src/components/_military/fleet/ShipRow.tsx:87
+#: src/components/_military/fleet/ShipRow.tsx:89
 msgid "No orders until it docks"
 msgstr ""
 
@@ -14917,7 +14969,7 @@ msgstr "沒有剩餘點數"
 msgid "No port"
 msgstr ""
 
-#: src/components/_military/fleet/ShipRow.tsx:349
+#: src/components/_military/fleet/ShipRow.tsx:382
 msgid "No port left"
 msgstr ""
 
@@ -14982,7 +15034,7 @@ msgstr "沒有剩餘：<0/>"
 msgid "No ship ready"
 msgstr ""
 
-#: src/components/_military/naval/Naval4Header.tsx:552
+#: src/components/_military/naval/Naval4Header.tsx:549
 msgid "No ship, no hull"
 msgstr ""
 
@@ -15044,6 +15096,10 @@ msgstr "找不到交易紀錄"
 #: src/components/_political/govType/govType.frontConfig.tsx:428
 msgid "No treaties (alliance, pacts, sworn enemy)"
 msgstr "沒有條約（聯盟、合約、宿敵）"
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:98
+msgid "No upkeep"
+msgstr ""
 
 #: src/components/_social/poll/PollVotersModal.tsx:43
 msgid "No votes yet"
@@ -15259,7 +15315,7 @@ msgstr "不印象深刻，但也不可恥"
 msgid "Not in any alliance"
 msgstr "沒有在任何聯盟內"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:290
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:291
 msgid "Not in line"
 msgstr ""
 
@@ -15357,7 +15413,7 @@ msgstr "偏好通知"
 msgid "Notifications"
 msgstr "通知"
 
-#: src/components/_military/fleet/fleet.frontConfig.ts:163
+#: src/components/_military/fleet/fleet.frontConfig.ts:162
 msgid "now"
 msgstr ""
 
@@ -15489,11 +15545,19 @@ msgstr "提供 <0/>，等待擁有者"
 msgid "Oil"
 msgstr "油"
 
+#: src/components/_political/country/CountryUpkeepPanel.tsx:123
+msgid "Oil lasts"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:104
+msgid "Oil per hour"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:1568
 msgid "Oil the hinge"
 msgstr "為絞鍊上油"
 
-#: src/components/_military/fleet/ShipModal.tsx:194
+#: src/components/_military/fleet/ShipRow.tsx:151
 msgid "Oil upkeep"
 msgstr ""
 
@@ -15928,7 +15992,7 @@ msgstr "其它"
 msgid "Other bugs go to #bugs on our Discord"
 msgstr ""
 
-#: src/components/_military/naval/Naval4Header.tsx:520
+#: src/components/_military/naval/Naval4Header.tsx:518
 msgid "Our damage share"
 msgstr ""
 
@@ -15936,7 +16000,7 @@ msgstr ""
 #~ msgid "Our Fleet Power drops."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:355
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:356
 msgid "Our hull goes to their ship with the most Fleet Power"
 msgstr ""
 
@@ -15969,7 +16033,7 @@ msgstr "沒有血量值了？"
 msgid "Out of reach unless we chase it."
 msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:340
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:341
 msgid "Out of reach while it withdraws"
 msgstr ""
 
@@ -16077,7 +16141,11 @@ msgstr "以 {interest}% 利息償還"
 msgid "Paid back with interest: {value}"
 msgstr "帶利息償還：{value}"
 
-#: src/components/_military/fleet/ShipModal.tsx:195
+#: src/components/_military/fleet/ShipRow.tsx:154
+msgid "Paid every hour from the country stock while it waits at sea. None in port or sailing."
+msgstr ""
+
+#: src/components/_military/fleet/ShipRow.tsx:153
 msgid "Paid every hour from the country stock, more as the world develops. Out of oil, the ship sails home."
 msgstr ""
 
@@ -16098,6 +16166,18 @@ msgstr "褲子"
 #: src/utils/translations.tsx:124
 msgid "Paper"
 msgstr "紙"
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:135
+msgid "Paper lasts"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:113
+msgid "Paper per day"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanels.tsx:143
+#~ msgid "Paper upkeep"
+#~ msgstr ""
 
 #: src/components/_military/mu/muType.frontConfig.tsx:27
 msgid "Paramilitary"
@@ -16273,7 +16353,7 @@ msgstr "愛國的"
 msgid "Patriotic bonus {0} → {1}"
 msgstr "愛國紅利 {0} → {1}"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:507
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:536
 msgid "Patrol"
 msgstr ""
 
@@ -16430,11 +16510,11 @@ msgstr "每複製"
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:338
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:404
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:90
-#: src/pages/country/[countryId]/index.tsx:405
+#: src/pages/country/[countryId]/index.tsx:407
 msgid "Per day"
 msgstr "每天"
 
-#: src/pages/country/[countryId]/index.tsx:440
+#: src/pages/country/[countryId]/index.tsx:442
 msgid "per day to <0/>."
 msgstr "每天以 <0/>。"
 
@@ -16657,7 +16737,7 @@ msgstr "在資料中心種一棵樹"
 msgid "Platinum MU League Champion"
 msgstr "白金級軍團聯盟冠軍"
 
-#: src/components/_military/naval/Naval4Header.tsx:654
+#: src/components/_military/naval/Naval4Header.tsx:639
 msgid "Play again"
 msgstr ""
 
@@ -17474,7 +17554,7 @@ msgstr "排名獎勵"
 
 #: src/components/_layout/MoreButtonNav.tsx:118
 #: src/pages/alliance/[allianceId]/index.tsx:44
-#: src/pages/country/[countryId]/index.tsx:170
+#: src/pages/country/[countryId]/index.tsx:171
 #: src/pages/user/[userId]/index.tsx:77
 msgid "Rankings"
 msgstr "排名"
@@ -18194,7 +18274,7 @@ msgstr "重新排序"
 msgid "Reorder companies"
 msgstr "重新排序公司"
 
-#: src/components/_military/fleet/ShipModal.tsx:246
+#: src/components/_military/fleet/ShipModal.tsx:296
 msgid "Repair {missingHull} hull"
 msgstr ""
 
@@ -18202,7 +18282,7 @@ msgstr ""
 msgid "Repair started"
 msgstr ""
 
-#: src/components/_military/fleet/ShipRow.tsx:85
+#: src/components/_military/fleet/ShipRow.tsx:89
 msgid "Repairing"
 msgstr ""
 
@@ -18384,7 +18464,7 @@ msgstr "重置你的技能"
 msgid "Reset your skills to reassign"
 msgstr "重置你的技能以重新分配"
 
-#: src/components/_military/naval/Naval4Header.tsx:516
+#: src/components/_military/naval/Naval4Header.tsx:514
 msgid "Resets every naval tick. Each ship deals its Fleet Power x its side's share of this tick's damage, all of it on the ship its admiral targets (the most Fleet Power by default). Each frigate takes 25% of what is aimed at its allies."
 msgstr ""
 
@@ -18449,7 +18529,7 @@ msgstr "資源紅利"
 
 #: src/components/_political/alliance/AllianceTooltip.tsx:143
 #: src/components/_political/country/CountryTooltip.tsx:187
-#: src/pages/country/[countryId]/index.tsx:211
+#: src/pages/country/[countryId]/index.tsx:212
 msgid "Resources"
 msgstr "資源"
 
@@ -18502,7 +18582,7 @@ msgid "Retrain"
 msgstr "重新訓練"
 
 #: src/components/_military/fleet/fleet.frontConfig.ts:124
-#: src/components/_military/fleet/ShipRow.tsx:83
+#: src/components/_military/fleet/ShipRow.tsx:87
 msgid "Retreating"
 msgstr ""
 
@@ -18831,15 +18911,15 @@ msgstr ""
 msgid "Sailing"
 msgstr ""
 
-#: src/components/_military/fleet/fleet.frontConfig.ts:153
+#: src/components/_military/fleet/fleet.frontConfig.ts:152
 msgid "Sailing to {sea}"
 msgstr ""
 
-#: src/components/_military/fleet/fleet.frontConfig.ts:152
+#: src/components/_military/fleet/fleet.frontConfig.ts:151
 msgid "Sailing to a battle"
 msgstr ""
 
-#: src/components/_military/fleet/fleet.frontConfig.ts:153
+#: src/components/_military/fleet/fleet.frontConfig.ts:152
 msgid "Sailing to port"
 msgstr ""
 
@@ -19024,11 +19104,12 @@ msgstr "科學證實了：火腿有效。整個輪班變得更快了。"
 msgid "Scouts <0>{recruiterScouts}</0> recruit hand a day for any of your companies: rarer candidates, as if you had <1>+{recruiterBoost}</1> Management"
 msgstr "一天在你的任意一間公司查看 <0>{recruiterScouts}</0> 招募手牌：更稀有的候選人，如果你有 <1>+{recruiterBoost}</1> 管理"
 
-#: src/components/_military/fleet/ShipModal.tsx:223
+#: src/components/_military/fleet/ShipModal.tsx:318
+#: src/components/_military/fleet/ShipModal.tsx:344
 msgid "Scrap"
 msgstr ""
 
-#: src/components/_military/fleet/ShipModal.tsx:218
+#: src/components/_military/fleet/ShipModal.tsx:157
 msgid "Scrap this ship?"
 msgstr ""
 
@@ -19103,7 +19184,7 @@ msgstr ""
 msgid "Sea links up to {0} sea tiles long.<0/>{1} link slots."
 msgstr ""
 
-#: src/components/_military/fleet/ShipRow.tsx:370
+#: src/components/_military/fleet/ShipRow.tsx:403
 msgid "Sea points"
 msgstr ""
 
@@ -19522,7 +19603,7 @@ msgstr ""
 #~ msgid "Ship repaired"
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4Header.tsx:523
+#: src/components/_military/naval/Naval4Header.tsx:521
 msgid "Ship rules counted"
 msgstr ""
 
@@ -19544,6 +19625,7 @@ msgstr ""
 #~ msgstr ""
 
 #: src/components/_layout/LayoutOptions.tsx:416
+#: src/components/_political/country/CountryUpkeepPanel.tsx:56
 msgid "Ships at sea"
 msgstr ""
 
@@ -19616,6 +19698,10 @@ msgstr "顯示更多"
 #: src/components/_economy/inventory/MultiItems.tsx:92
 msgid "Show more ({0} remaining)"
 msgstr "顯示更多（剩餘 {0}）"
+
+#: src/components/_military/fleet/ShipModal.tsx:104
+msgid "Show on map"
+msgstr ""
 
 #: src/components/_social/ArticleList.tsx:179
 msgid "Show only articles with positive score (score >= -5)"
@@ -20000,7 +20086,7 @@ msgstr ""
 msgid "Stamina"
 msgstr "耐力"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:322
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:323
 msgid "Standing order"
 msgstr ""
 
@@ -20120,6 +20206,10 @@ msgstr "國軍"
 msgid "State Army"
 msgstr "國軍"
 
+#: src/components/_political/country/CountryUpkeepPanel.tsx:52
+msgid "State Army HQ"
+msgstr ""
+
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 #: src/components/_military/mu/MuTypeSettings.tsx:232
 #: src/components/_user/notification/notification.frontConfig.tsx:2618
@@ -20201,6 +20291,10 @@ msgstr ""
 msgid "Still finds toolboxes when storage is full"
 msgstr "就算儲藏區滿了也能找到工具箱"
 
+#: src/components/_political/country/CountryUpkeepPanels.tsx:199
+#~ msgid "Stock lasts"
+#~ msgstr ""
+
 #: src/components/_other/shop/skin.frontConfig.tsx:650
 msgid "Stocking Boots"
 msgstr "襪靴"
@@ -20240,7 +20334,7 @@ msgstr "戰略資源"
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:58
 #: src/components/_user/user/SkillUpgradeBonusRows.tsx:55
 #: src/pages/alliance/[allianceId]/index.tsx:59
-#: src/pages/country/[countryId]/index.tsx:325
+#: src/pages/country/[countryId]/index.tsx:327
 msgid "Strategic resources"
 msgstr "戰略資源"
 
@@ -20248,7 +20342,7 @@ msgstr "戰略資源"
 msgid "Strategic resources have been reshuffled across the whole map."
 msgstr "戰略資源已在世界地圖中被刷新。"
 
-#: src/pages/country/[countryId]/index.tsx:426
+#: src/pages/country/[countryId]/index.tsx:428
 msgid "Strategic resources income"
 msgstr "戰略資源收入"
 
@@ -20315,7 +20409,7 @@ msgstr "乾爹"
 msgid "Sunk"
 msgstr ""
 
-#: src/components/_military/fleet/ShipRow.tsx:348
+#: src/components/_military/fleet/ShipRow.tsx:381
 msgid "Sunk in battle"
 msgstr ""
 
@@ -20474,6 +20568,7 @@ msgstr ""
 #: src/components/_military/battle/BattleDamageBonuses.tsx:118
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:313
 #: src/components/_political/country/CountryTooltip.tsx:148
+#: src/components/_political/country/CountryUpkeepPanel.tsx:63
 msgid "Sworn enemy"
 msgstr "宿敵"
 
@@ -20514,9 +20609,9 @@ msgstr "照顧 {0}？"
 msgid "Take care of an employee"
 msgstr "照顧一個員工"
 
-#: src/pages/country/[countryId]/index.tsx:120
-#: src/pages/country/[countryId]/index.tsx:144
-#: src/pages/country/[countryId]/index.tsx:149
+#: src/pages/country/[countryId]/index.tsx:121
+#: src/pages/country/[countryId]/index.tsx:145
+#: src/pages/country/[countryId]/index.tsx:150
 msgid "Take control"
 msgstr "控制"
 
@@ -20585,7 +20680,7 @@ msgstr "點擊一個戰鬥以加入。"
 msgid "Tap a card to look at it."
 msgstr "點擊一個卡片以查看。"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:138
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:139
 msgid "Tap a ship for orders"
 msgstr ""
 
@@ -20650,7 +20745,7 @@ msgstr "目標國家"
 msgid "Target region"
 msgstr "目標地區"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:353
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:354
 msgid "Target this ship"
 msgstr ""
 
@@ -20679,7 +20774,7 @@ msgstr "稅種"
 msgid "Tax-shy"
 msgstr "避稅者"
 
-#: src/pages/country/[countryId]/account.tsx:35
+#: src/pages/country/[countryId]/account.tsx:36
 msgid "Taxes"
 msgstr "稅金"
 
@@ -21114,7 +21209,7 @@ msgstr "小孩溝通的比你還好。"
 msgid "The ladders"
 msgstr "梯子"
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:292
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:293
 msgid "The last ship stays"
 msgstr ""
 
@@ -21635,8 +21730,8 @@ msgstr "它每小時恢復 {regenPercent}%。下次在 <0/>。"
 msgid "They shake hands, grudgingly."
 msgstr "他們揮手，勉強地。"
 
-#: src/components/_military/naval/Naval4Header.tsx:510
-#: src/components/_military/naval/Naval4Header.tsx:526
+#: src/components/_military/naval/Naval4Header.tsx:508
+#: src/components/_military/naval/Naval4Header.tsx:524
 msgid "They take"
 msgstr ""
 
@@ -21681,7 +21776,7 @@ msgstr "這個公司沒有員工"
 msgid "This company is disabled and earns nothing. Once re-enabled, it would earn this much a day."
 msgstr "這個公司被停用並沒有賺東西。當重新被啟用時，每天會賺這麼多。"
 
-#: src/pages/country/[countryId]/index.tsx:124
+#: src/pages/country/[countryId]/index.tsx:125
 msgid "This country has no president or active congress member, you can take control of it."
 msgstr "該國家沒有在任總統或活躍中的國會議員，你可以接管它。"
 
@@ -21894,7 +21989,7 @@ msgstr "不論如何辦場派對"
 msgid "Throw it out"
 msgstr "丟出去"
 
-#: src/components/_military/naval/Naval4Header.tsx:515
+#: src/components/_military/naval/Naval4Header.tsx:513
 msgid "Tick bar"
 msgstr ""
 
@@ -22037,15 +22132,15 @@ msgstr "標題"
 msgid "to"
 msgstr "往"
 
-#: src/components/_military/fleet/ShipRow.tsx:123
+#: src/components/_military/fleet/ShipRow.tsx:127
 msgid "to {sea}"
 msgstr ""
 
-#: src/components/_military/fleet/ShipRow.tsx:117
+#: src/components/_military/fleet/ShipRow.tsx:121
 msgid "to <0/>"
 msgstr ""
 
-#: src/components/_military/fleet/ShipRow.tsx:123
+#: src/components/_military/fleet/ShipRow.tsx:127
 msgid "to battle"
 msgstr ""
 
@@ -22093,7 +22188,6 @@ msgstr "暴風巨著"
 msgid "Tome of Tides"
 msgstr "海潮巨著"
 
-#: src/components/_military/fleet/fleet.frontConfig.ts:126
 #: src/components/_political/seaLink/NewSeaLinkModal.tsx:33
 msgid "Too far"
 msgstr ""
@@ -22730,7 +22824,7 @@ msgid "Unreal. This doesn't happen"
 msgstr "不可能，絕對不可能"
 
 #: src/components/_political/unrest/UnrestBar.tsx:26
-#: src/pages/country/[countryId]/index.tsx:234
+#: src/pages/country/[countryId]/index.tsx:235
 msgid "Unrest"
 msgstr "動盪值"
 
@@ -22821,6 +22915,12 @@ msgstr "升級你的技能！"
 #: src/pages/region/[regionId]/index.tsx:61
 msgid "Upgrades"
 msgstr "升級"
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:93
+#: src/components/_political/country/CountryUpkeepPanel.tsx:233
+#: src/components/_political/country/CountryUpkeepPanel.tsx:238
+msgid "Upkeep"
+msgstr ""
 
 #: src/components/_user/auth/WelcomeModal.tsx:163
 msgid "Upload an avatar"
@@ -23189,7 +23289,7 @@ msgstr "副總統"
 msgid "Vice president of <0/>"
 msgstr "<0/> 的副總統"
 
-#: src/components/_military/naval/Naval4Header.tsx:644
+#: src/components/_military/naval/Naval4Header.tsx:629
 msgid "Victory {ours} to {theirs}"
 msgstr ""
 
@@ -23389,7 +23489,7 @@ msgstr ""
 msgid "Waiting for level {0}"
 msgstr "等待達到等級 {0}"
 
-#: src/components/_military/fleet/fleet.frontConfig.ts:151
+#: src/components/_military/fleet/fleet.frontConfig.ts:150
 msgid "Waiting on {sea}"
 msgstr ""
 
@@ -23455,8 +23555,8 @@ msgstr "戰爭"
 msgid "We picked Steel: it's made from your Iron. Tap to build."
 msgstr "我們選擇鋼：這是從鐵做成的。點擊以建造。"
 
-#: src/components/_military/naval/Naval4Header.tsx:510
-#: src/components/_military/naval/Naval4Header.tsx:523
+#: src/components/_military/naval/Naval4Header.tsx:508
+#: src/components/_military/naval/Naval4Header.tsx:521
 msgid "We take"
 msgstr ""
 
@@ -23732,7 +23832,7 @@ msgstr "有你跟著一起流汗拚命，整個輪班團隊都更賣力了，但
 
 #: src/components/_economy/itemOffer/ItemOfferCard.tsx:111
 #: src/components/_economy/itemOffer/ItemOfferModal.tsx:242
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:298
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:299
 #: src/components/_military/tournament/TournamentRegisterButton.tsx:103
 #: src/components/_political/election/CongressListElection.tsx:175
 msgid "Withdraw"
@@ -23750,7 +23850,7 @@ msgstr "放棄所有訂單"
 #~ msgid "Withdraw ordered: it finishes this hull tick, then withdraws for one more."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:231
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:232
 msgid "Withdraw ordered: it finishes this naval tick, then withdraws for {ticks} more."
 msgstr ""
 
@@ -23764,7 +23864,7 @@ msgid "Withdraw this offer?"
 msgstr "放棄這個訂單？"
 
 #. placeholder {0}: Math.round(line * 100)
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:328
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:329
 msgid "Withdraw under {0}% hull"
 msgstr ""
 
@@ -23788,11 +23888,11 @@ msgstr ""
 #~ msgid "Withdrawing: no Fleet Power, can't be hit unless chased. Gone at the next hull tick."
 #~ msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:227
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:228
 msgid "Withdrawing: no Fleet Power, can't be hit unless chased. Gone at the next naval tick."
 msgstr ""
 
-#: src/components/_military/naval/Naval4ShipOverlay.tsx:226
+#: src/components/_military/naval/Naval4ShipOverlay.tsx:227
 msgid "Withdrawing: no Fleet Power, can't be hit unless chased. Gone in {left} naval ticks."
 msgstr ""
 
@@ -24044,15 +24144,15 @@ msgstr "你真是美麗動人"
 msgid "You are a lucky bastard"
 msgstr "你個可惡的籤王"
 
-#: src/pages/country/[countryId]/index.tsx:114
+#: src/pages/country/[countryId]/index.tsx:115
 msgid "You are already congress member of another country. Resign first."
 msgstr "你已是其他國家的國會議員了，請先卸任。"
 
-#: src/pages/country/[countryId]/index.tsx:110
+#: src/pages/country/[countryId]/index.tsx:111
 msgid "You are already president of another country. Resign first."
 msgstr "你已是其他國家的總統了，請先卸任。"
 
-#: src/pages/country/[countryId]/index.tsx:112
+#: src/pages/country/[countryId]/index.tsx:113
 msgid "You are already vice president of another country. Resign first."
 msgstr "你已是其他國家的副總統了，請先卸任。"
 
@@ -24322,12 +24422,12 @@ msgid "You have resigned from the government"
 msgstr "你已從政府中辭職"
 
 #. placeholder {0}: gameConfig?.user.canTakeControlAtLevel
-#: src/pages/country/[countryId]/index.tsx:103
+#: src/pages/country/[countryId]/index.tsx:104
 msgid "You have to be level {0} to take control of a country."
 msgstr "你至少需要 {0} 等才能接管一個國家。"
 
 #. placeholder {0}: gameConfig?.user.takeControlCooldownInDays ?? 0
-#: src/pages/country/[countryId]/index.tsx:105
+#: src/pages/country/[countryId]/index.tsx:106
 msgid "You have to wait {0, plural, one {# day} other {# days}} before taking control of a country again."
 msgstr "你需要等待 {0, plural, one {# 天} other {# 天}} 在重新掌控一個國家。"
 
@@ -24701,7 +24801,7 @@ msgstr "你的增益會在一個小時內過期。減益即將開始。"
 msgid "Your citizens will see <0/> at the top of their map, with this message. It gives no bonus: it tells people where to spend their contributions."
 msgstr "你的國民壞看到 <0/> 在地圖的上面，帶著這條訊息。這不會給予紅利：這告訴人們哪裡花費貢獻。"
 
-#: src/pages/country/[countryId]/index.tsx:145
+#: src/pages/country/[countryId]/index.tsx:146
 msgid "Your citizenship is going to change"
 msgstr "你將改變國籍"
 
