@@ -100,8 +100,8 @@ msgstr ""
 #. placeholder {0}: Math.floor(data.paper.stock / data.paper.perDay)
 #. placeholder {0}: hours / 24
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:60
-#: src/components/_political/country/CountryUpkeepPanel.tsx:132
-#: src/components/_political/country/CountryUpkeepPanel.tsx:153
+#: src/components/_political/country/CountryUpkeepPanel.tsx:136
+#: src/components/_political/country/CountryUpkeepPanel.tsx:157
 msgid "{0, plural, one {# day} other {# days}}"
 msgstr ""
 
@@ -459,7 +459,11 @@ msgstr ""
 msgid "{cooldownDays} days"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:67
+#: src/components/_political/country/CountryUpkeepPanel.tsx:54
+msgid "{count, plural, one {# link} other {# links}}"
+msgstr ""
+
+#: src/components/_political/country/CountryUpkeepPanel.tsx:71
 msgid "{count, plural, one {# pact} other {# pacts}}"
 msgstr ""
 
@@ -467,11 +471,11 @@ msgstr ""
 msgid "{count, plural, one {# region} other {# regions}}"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:58
+#: src/components/_political/country/CountryUpkeepPanel.tsx:62
 msgid "{count, plural, one {# ship} other {# ships}}"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:54
+#: src/components/_political/country/CountryUpkeepPanel.tsx:58
 msgid "{count, plural, one {# unit} other {# units}}"
 msgstr ""
 
@@ -2463,8 +2467,8 @@ msgstr ""
 #: src/components/_economy/employee/WorkforceSummary.tsx:533
 #: src/components/_economy/employee/WorkforceSummary.tsx:559
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
-#: src/components/_political/country/CountryUpkeepPanel.tsx:264
-#: src/components/_political/country/CountryUpkeepPanel.tsx:272
+#: src/components/_political/country/CountryUpkeepPanel.tsx:268
+#: src/components/_political/country/CountryUpkeepPanel.tsx:276
 #: src/components/_political/stateArmy/StateArmyList.tsx:88
 #: src/components/_political/stateArmy/StateArmyList.tsx:161
 msgid "/day"
@@ -2478,6 +2482,7 @@ msgstr "/יום"
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:45
 #: src/components/_economy/manager/MoveManagerModal.tsx:62
 #: src/components/_military/fleet/ShipRow.tsx:148
+#: src/components/_political/seaLink/SeaLinkOil.tsx:11
 msgid "/h"
 msgstr ""
 
@@ -2746,7 +2751,7 @@ msgstr ""
 #~ msgid "<0/> damage for its side"
 #~ msgstr ""
 
-#: src/components/_military/fleet/ShipClassRule.tsx:73
+#: src/components/_military/fleet/ShipClassRule.tsx:74
 msgid "<0/> damage to every hit of its side"
 msgstr ""
 
@@ -3067,7 +3072,7 @@ msgstr ""
 msgid "<0/> posted a poll: {0}"
 msgstr ""
 
-#: src/components/_military/fleet/ShipModal.tsx:269
+#: src/components/_military/fleet/ShipModal.tsx:271
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:446
 msgid "<0/> Power"
 msgstr ""
@@ -3127,6 +3132,10 @@ msgstr "<0/> הגיב להודעה שלך {0}"
 msgid "<0/> responded to your message in <1/>{0}"
 msgstr "<0/> הגיב להודעה שלך ב-<1/>{0}"
 
+#: src/components/_military/fleet/ShipClassRule.tsx:123
+msgid "<0/> sailing speed, withdraws in <1/> naval tick"
+msgstr ""
+
 #: src/components/_military/fleet/NavalInvasionAlert.tsx:67
 msgid "<0/> sails on <1/>. Win at sea and they never land; lose and they land with round 1 won."
 msgstr ""
@@ -3173,8 +3182,8 @@ msgid "<0/> tipped your article <1/>"
 msgstr "<0/> העניק טיפ למאמר שלך <1/>"
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:101
-msgid "<0/> to <1/>"
-msgstr ""
+#~ msgid "<0/> to <1/>"
+#~ msgstr ""
 
 #: src/components/_political/event/event.frontConfig.tsx:202
 msgid "<0/> took control of <1/>"
@@ -4400,6 +4409,10 @@ msgstr ""
 msgid "A lasting boost to their happiness."
 msgstr ""
 
+#: src/components/_political/region/RegionAttackModal.tsx:336
+msgid "A launch costs oil, more the farther the port"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:693
 msgid "A letter from home"
 msgstr ""
@@ -4497,7 +4510,7 @@ msgstr ""
 msgid "A revolution has started in <0/>"
 msgstr "החלה מהפכה ב-<0/>"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:117
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:76
 msgid "A running link counts as a land border for the link to the capital."
 msgstr ""
 
@@ -4842,7 +4855,7 @@ msgstr "הוסף משתמש"
 msgid "Additional cost"
 msgstr "עלות נוספת"
 
-#: src/components/_military/fleet/ShipClassRule.tsx:41
+#: src/components/_military/fleet/ShipClassRule.tsx:42
 msgid "Adds up with its line into its side's Fleet Power: each point over the other side lowers the damage share needed to take naval ticks by 1%. Every naval tick, a ship deals its Power x its side's share of the tick's damage in hull. Sunk, it gives the other side its Power in points. A port docks 10 Fleet Power per level."
 msgstr ""
 
@@ -5083,7 +5096,7 @@ msgstr ""
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:213
 #: src/components/_political/country/CountryHeader.tsx:234
 #: src/components/_political/country/CountryTooltip.tsx:140
-#: src/components/_political/country/CountryUpkeepPanel.tsx:63
+#: src/components/_political/country/CountryUpkeepPanel.tsx:67
 #: src/components/_political/map/MapMenu.tsx:288
 #: src/components/_political/message/entityLink.frontConfig.tsx:42
 msgid "Alliance"
@@ -5179,7 +5192,7 @@ msgstr "בוחן אלפא"
 msgid "Already employed"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:34
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:36
 msgid "Already linked"
 msgstr ""
 
@@ -5188,8 +5201,8 @@ msgid "Already requested for this mute"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:37
-msgid "Already under attack"
-msgstr ""
+#~ msgid "Already under attack"
+#~ msgstr ""
 
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:290
 #: src/components/_military/naval/Naval4ShipOverlay.tsx:306
@@ -5250,8 +5263,8 @@ msgid "An event about {lead} was decided while you were away."
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:38
-msgid "An invasion, not a link"
-msgstr ""
+#~ msgid "An invasion, not a link"
+#~ msgstr ""
 
 #: src/components/_political/govType/govType.frontConfig.tsx:344
 msgid "An occupied capital revolts on its own at full resistance"
@@ -5511,7 +5524,7 @@ msgstr "האם אתה בטוח שברצונך להעביר בעלות לחבר �
 msgid "Armor"
 msgstr "שריון"
 
-#: src/components/_political/map/MapShipMenu.tsx:171
+#: src/components/_political/map/MapShipMenu.tsx:173
 msgid "Arrives in <0/>"
 msgstr ""
 
@@ -5597,8 +5610,7 @@ msgstr "נדרשים לפחות {MIN_REGISTRATIONS} אחרת הטורניר יב
 msgid "At least 1 hour"
 msgstr ""
 
-#: src/components/_military/fleet/AttackSeaLinkModal.tsx:155
-#: src/components/_military/fleet/InvasionFleet.tsx:80
+#: src/components/_military/fleet/InvasionFleet.tsx:132
 msgid "At least one warship"
 msgstr ""
 
@@ -5667,10 +5679,8 @@ msgstr "במלחמה עם"
 msgid "At your Management level"
 msgstr ""
 
-#: src/components/_military/fleet/AttackSeaLinkModal.tsx:177
 #: src/components/_military/hit/HitButton.tsx:670
 #: src/components/_political/map/MapMenu.tsx:296
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:250
 #: src/components/_user/user/skills.frontConfig.tsx:57
 #: src/components/_user/user/skills.frontConfig.tsx:58
 msgid "Attack"
@@ -5689,8 +5699,8 @@ msgid "Attack orders outside its core regions cost {0}"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:91
-msgid "Attack this sea link?"
-msgstr ""
+#~ msgid "Attack this sea link?"
+#~ msgstr ""
 
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:228
 #: src/components/_military/war/WarComparison.tsx:41
@@ -5962,7 +5972,7 @@ msgstr ""
 #: src/components/_military/damageRanking/DamageRankingSides.tsx:114
 #: src/components/_military/fleet/NavalInvasionAlert.tsx:74
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:220
-#: src/components/_political/map/MapShipMenu.tsx:119
+#: src/components/_political/map/MapShipMenu.tsx:121
 #: src/components/_political/message/entityLink.frontConfig.tsx:39
 #: src/components/_political/unrest/UnrestBar.tsx:74
 msgid "Battle"
@@ -6506,7 +6516,7 @@ msgstr "על ידי המשך, אתה מסכים ל-<0>תנאי השימוש</0> 
 msgid "By morning the tool is as good as new."
 msgstr ""
 
-#: src/components/_political/region/AttackFromRegionList.tsx:125
+#: src/components/_political/region/AttackFromRegionList.tsx:138
 msgid "By sea"
 msgstr ""
 
@@ -6590,7 +6600,6 @@ msgid "Can't sign defensive pacts"
 msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:235
-#: src/components/_military/fleet/AttackSeaLinkModal.tsx:167
 #: src/components/_military/order/BattleOrderList.tsx:210
 #: src/components/_political/election/CandidateFormModal.tsx:79
 #: src/components/_political/election/CongressPartyRegisterModal.tsx:73
@@ -7205,7 +7214,7 @@ msgstr ""
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:380
 #: src/components/_political/map/MapMenu.tsx:192
-#: src/components/_political/map/MapShipMenu.tsx:82
+#: src/components/_political/map/MapShipMenu.tsx:83
 msgid "Close"
 msgstr "לסגור"
 
@@ -7849,7 +7858,7 @@ msgstr ""
 msgid "Country left alliance"
 msgstr "מדינה עזבה את הברית"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:37
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:39
 msgid "Country link cap reached"
 msgstr ""
 
@@ -8132,8 +8141,8 @@ msgid "Cut corners"
 msgstr ""
 
 #: src/components/_political/seaLink/RegionSeaLinks.tsx:233
-msgid "Cut if the attacker wins at sea."
-msgstr ""
+#~ msgid "Cut if the attacker wins at sea."
+#~ msgstr ""
 
 #: src/components/_economy/manager/ManagerRateFormModal.tsx:135
 msgid "Cut pay"
@@ -8544,7 +8553,7 @@ msgid "Defensive pact signed"
 msgstr "ברית הגנה נחתמה"
 
 #: src/components/_political/country/CountryTooltip.tsx:156
-#: src/components/_political/country/CountryUpkeepPanel.tsx:66
+#: src/components/_political/country/CountryUpkeepPanel.tsx:70
 msgid "Defensive pacts"
 msgstr "בריתות הגנה"
 
@@ -9024,7 +9033,7 @@ msgstr ""
 msgid "Durability"
 msgstr ""
 
-#: src/components/_political/region/RegionAttackModal.tsx:275
+#: src/components/_political/region/RegionAttackModal.tsx:294
 #: src/components/_social/poll/PollEditorModal.tsx:253
 msgid "Duration"
 msgstr ""
@@ -9608,8 +9617,8 @@ msgstr ""
 #~ msgid "Estimated from the upgrades, units and ships running now"
 #~ msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:109
-#: src/components/_political/country/CountryUpkeepPanel.tsx:254
+#: src/components/_political/country/CountryUpkeepPanel.tsx:113
+#: src/components/_political/country/CountryUpkeepPanel.tsx:258
 msgid "Estimated from the upgrades, units, ships and pacts running now"
 msgstr ""
 
@@ -10299,7 +10308,7 @@ msgid "Flail"
 msgstr "אלת שרשרת"
 
 #: src/components/_political/country/CountryHeader.tsx:136
-#: src/components/_political/map/MapShipMenu.tsx:111
+#: src/components/_political/map/MapShipMenu.tsx:113
 msgid "Fleet"
 msgstr ""
 
@@ -10495,6 +10504,10 @@ msgstr ""
 
 #: src/components/_political/alliance/AllianceBattleBonus.tsx:189
 msgid "From the alliance's share of world development."
+msgstr ""
+
+#: src/components/_military/fleet/InvasionFleet.tsx:81
+msgid "From the country stock, no refund"
 msgstr ""
 
 #: src/components/_political/country/CountryHeader.tsx:330
@@ -11493,7 +11506,7 @@ msgstr ""
 msgid "Home"
 msgstr "בית"
 
-#: src/components/_military/fleet/ShipModal.tsx:255
+#: src/components/_military/fleet/ShipModal.tsx:257
 msgid "Home port"
 msgstr ""
 
@@ -11851,8 +11864,8 @@ msgstr ""
 msgid "Invalid invite"
 msgstr ""
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:216
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:220
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:160
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:164
 msgid "Invasion"
 msgstr ""
 
@@ -11976,7 +11989,7 @@ msgstr ""
 msgid "It holds random items. Tap it."
 msgstr ""
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:264
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:187
 msgid "It is cut at once."
 msgstr ""
 
@@ -11984,7 +11997,7 @@ msgstr ""
 msgid "It is disabled: they will not work, age or train there."
 msgstr ""
 
-#: src/components/_military/fleet/ShipModal.tsx:158
+#: src/components/_military/fleet/ShipModal.tsx:159
 msgid "It is gone for good."
 msgstr ""
 
@@ -12348,7 +12361,7 @@ msgstr ""
 #~ msgid "Keeps its <0>Fleet Power</0> while chasing"
 #~ msgstr ""
 
-#: src/components/_military/fleet/ShipClassRule.tsx:112
+#: src/components/_military/fleet/ShipClassRule.tsx:113
 msgid "Keeps its <0>Power</0> while chasing"
 msgstr ""
 
@@ -12502,7 +12515,7 @@ msgstr ""
 #~ msgid "Land battle"
 #~ msgstr ""
 
-#: src/components/_military/fleet/InvasionFleet.tsx:65
+#: src/components/_military/fleet/InvasionFleet.tsx:103
 msgid "Land battle in <0/>"
 msgstr ""
 
@@ -12583,11 +12596,23 @@ msgstr ""
 msgid "Laugh along"
 msgstr ""
 
+#: src/components/_military/fleet/InvasionFleet.tsx:76
+msgid "Launch"
+msgstr ""
+
+#: src/components/_political/region/AttackFromRegionList.tsx:152
+msgid "Launch cost"
+msgstr ""
+
 #: src/components/_political/partyMotion/partyMotion.frontConfig.tsx:51
 msgid "Launch council election"
 msgstr "פתח את הבחירות למועצה"
 
-#: src/components/_political/region/RegionAttackModal.tsx:376
+#: src/components/_military/fleet/InvasionFleet.tsx:66
+msgid "Launch for <0/>"
+msgstr ""
+
+#: src/components/_political/region/RegionAttackModal.tsx:404
 msgid "Launch invasion"
 msgstr ""
 
@@ -12974,7 +12999,7 @@ msgstr ""
 msgid "Line"
 msgstr "קו"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:87
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:94
 msgid "Link"
 msgstr ""
 
@@ -14105,8 +14130,8 @@ msgstr "הצעות"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:426
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:278
-#: src/components/_military/fleet/ShipModal.tsx:309
-#: src/components/_political/map/MapShipMenu.tsx:129
+#: src/components/_military/fleet/ShipModal.tsx:311
+#: src/components/_political/map/MapShipMenu.tsx:131
 msgid "Move"
 msgstr ""
 
@@ -14414,8 +14439,8 @@ msgid "Naval tick: we dealt {dealt} hull, took {took}"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:132
-msgid "Nearest port: <0/>"
-msgstr ""
+#~ msgid "Nearest port: <0/>"
+#~ msgstr ""
 
 #: src/components/_economy/inventory/ItemTooltip.tsx:156
 msgid "Needed to produce"
@@ -14601,7 +14626,7 @@ msgstr ""
 msgid "New leader"
 msgstr "מנהיג חדש"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:152
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:109
 msgid "New link"
 msgstr ""
 
@@ -14696,7 +14721,7 @@ msgstr ""
 msgid "New reply on your ticket #{number}"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:45
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:47
 msgid "New sea link"
 msgstr ""
 
@@ -14978,11 +15003,11 @@ msgstr ""
 #~ msgid "No Fleet Power while it withdraws, out of reach unless chased."
 #~ msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:35
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:37
 msgid "No free slot here"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:36
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:38
 msgid "No free slot there"
 msgstr ""
 
@@ -15142,7 +15167,7 @@ msgstr "אין פקודות"
 msgid "No orders until it docks"
 msgstr ""
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:49
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:51
 msgid "No other port"
 msgstr ""
 
@@ -15229,7 +15254,7 @@ msgid "No romance on the clock"
 msgstr ""
 
 #: src/components/_military/fleet/fleet.frontConfig.ts:113
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:38
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:40
 msgid "No running port"
 msgstr ""
 
@@ -15237,7 +15262,7 @@ msgstr ""
 msgid "No scout left: <0/>"
 msgstr ""
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:142
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:99
 msgid "No sea links"
 msgstr ""
 
@@ -15316,7 +15341,7 @@ msgstr "לא נמצאו עסקאות"
 msgid "No treaties (alliance, pacts, sworn enemy)"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:116
+#: src/components/_political/country/CountryUpkeepPanel.tsx:120
 msgid "No upkeep"
 msgstr ""
 
@@ -15333,7 +15358,7 @@ msgstr "לא נמצאו מלחמות"
 #~ msgstr ""
 
 #: src/components/_military/fleet/fleet.frontConfig.ts:125
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:32
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:34
 msgid "No way by sea"
 msgstr ""
 
@@ -15453,10 +15478,10 @@ msgid "None"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:36
-msgid "None of your ports reaches it"
-msgstr ""
+#~ msgid "None of your ports reaches it"
+#~ msgstr ""
 
-#: src/components/_political/region/RegionAttackModal.tsx:301
+#: src/components/_political/region/RegionAttackModal.tsx:320
 msgid "None of your ports reaches it by sea"
 msgstr ""
 
@@ -15483,8 +15508,8 @@ msgid "Not applied while they are away"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:35
-msgid "Not at war with this country"
-msgstr ""
+#~ msgid "Not at war with this country"
+#~ msgstr ""
 
 #: src/components/_other/ticket/ticket.hooks.ts:213
 msgid "Not available while banned"
@@ -15660,7 +15685,7 @@ msgstr ""
 msgid "Now we're talking!"
 msgstr "עכשיו אנחנו מדברים!"
 
-#: src/components/_political/map/MapShipMenu.tsx:135
+#: src/components/_political/map/MapShipMenu.tsx:137
 msgid "Nowhere to go: no running port"
 msgstr ""
 
@@ -15768,11 +15793,11 @@ msgstr ""
 msgid "Oil"
 msgstr "שמן"
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:129
+#: src/components/_political/country/CountryUpkeepPanel.tsx:133
 msgid "Oil lasts"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:122
+#: src/components/_political/country/CountryUpkeepPanel.tsx:126
 msgid "Oil per day"
 msgstr ""
 
@@ -15785,6 +15810,7 @@ msgid "Oil the hinge"
 msgstr ""
 
 #: src/components/_military/fleet/ShipRow.tsx:151
+#: src/components/_political/seaLink/SeaLinkOil.tsx:14
 msgid "Oil upkeep"
 msgstr ""
 
@@ -16029,8 +16055,8 @@ msgid "Open article"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:39
-msgid "Open battle right needed"
-msgstr ""
+#~ msgid "Open battle right needed"
+#~ msgstr ""
 
 #: src/components/_economy/transaction/TransactionList.tsx:85
 msgid "Open Case"
@@ -16137,7 +16163,7 @@ msgstr ""
 msgid "Opens itself in <0/>"
 msgstr ""
 
-#: src/components/_military/fleet/InvasionFleet.tsx:71
+#: src/components/_military/fleet/InvasionFleet.tsx:109
 msgid "Opens when you win at sea. Lose and the invasion ends."
 msgstr ""
 
@@ -16381,6 +16407,10 @@ msgstr ""
 msgid "Paid back with interest: {value}"
 msgstr ""
 
+#: src/components/_political/seaLink/SeaLinkOil.tsx:15
+msgid "Paid every hour from the country stock while both ports run. The farther, the more it costs."
+msgstr ""
+
 #: src/components/_military/fleet/ShipRow.tsx:154
 msgid "Paid every hour from the country stock while it waits at sea. None in port or sailing."
 msgstr ""
@@ -16407,11 +16437,11 @@ msgstr "מכנסיים"
 msgid "Paper"
 msgstr "נייר"
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:150
+#: src/components/_political/country/CountryUpkeepPanel.tsx:154
 msgid "Paper lasts"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:143
+#: src/components/_political/country/CountryUpkeepPanel.tsx:147
 msgid "Paper per day"
 msgstr ""
 
@@ -16880,8 +16910,12 @@ msgstr "בחר קרב!"
 #~ msgid "Pick a port"
 #~ msgstr ""
 
-#: src/components/_political/map/MapShipMenu.tsx:136
+#: src/components/_political/map/MapShipMenu.tsx:138
 msgid "Pick a port or a sea tile on the map"
+msgstr ""
+
+#: src/components/_military/fleet/InvasionFleet.tsx:83
+msgid "Pick a port to see the cost"
 msgstr ""
 
 #: src/components/_user/kits/KitEditor.tsx:153
@@ -17187,7 +17221,7 @@ msgstr ""
 msgid "Potential"
 msgstr ""
 
-#: src/components/_military/fleet/ShipClassRule.tsx:40
+#: src/components/_military/fleet/ShipClassRule.tsx:41
 msgid "Power"
 msgstr ""
 
@@ -18454,7 +18488,7 @@ msgstr ""
 msgid "Remove the current party leader from their position"
 msgstr "הסר את מנהיג המפלגה הנוכחי מתפקידו"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:263
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:186
 msgid "Remove this link?"
 msgstr ""
 
@@ -18531,7 +18565,7 @@ msgstr ""
 msgid "Reorder companies"
 msgstr ""
 
-#: src/components/_military/fleet/ShipModal.tsx:296
+#: src/components/_military/fleet/ShipModal.tsx:298
 msgid "Repair {missingHull} hull"
 msgstr ""
 
@@ -19377,12 +19411,12 @@ msgstr ""
 msgid "Scouts <0>{recruiterScouts}</0> recruit hand a day for any of your companies: rarer candidates, as if you had <1>+{recruiterBoost}</1> Management"
 msgstr ""
 
-#: src/components/_military/fleet/ShipModal.tsx:318
-#: src/components/_military/fleet/ShipModal.tsx:344
+#: src/components/_military/fleet/ShipModal.tsx:320
+#: src/components/_military/fleet/ShipModal.tsx:346
 msgid "Scrap"
 msgstr ""
 
-#: src/components/_military/fleet/ShipModal.tsx:157
+#: src/components/_military/fleet/ShipModal.tsx:158
 msgid "Scrap this ship?"
 msgstr ""
 
@@ -19404,10 +19438,10 @@ msgstr ""
 
 #: src/components/_political/seaLink/RegionSeaLinks.tsx:232
 #: src/components/_political/seaLink/RegionSeaLinks.tsx:236
-msgid "Sea battle"
-msgstr ""
+#~ msgid "Sea battle"
+#~ msgstr ""
 
-#: src/components/_military/fleet/InvasionFleet.tsx:54
+#: src/components/_military/fleet/InvasionFleet.tsx:92
 msgid "Sea battle at <0/>"
 msgstr ""
 
@@ -19419,17 +19453,20 @@ msgstr ""
 msgid "Sea battle in {seaName} {score}"
 msgstr ""
 
-#. placeholder {0}: seaTileName(option.seaTile)
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:128
-msgid "Sea battle in the {0}"
-msgstr ""
+#~ msgid "Sea battle in the {0}"
+#~ msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:65
-msgid "Sea battle started"
-msgstr ""
+#~ msgid "Sea battle started"
+#~ msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:40
-msgid "Sea battles are off"
+#~ msgid "Sea battles are off"
+#~ msgstr ""
+
+#: src/components/_military/fleet/InvasionFleet.tsx:119
+msgid "Sea link"
 msgstr ""
 
 #: src/components/_political/seaLink/seaLink.hooks.ts:202
@@ -19441,7 +19478,8 @@ msgid "Sea link started"
 msgstr ""
 
 #: src/components/_layout/LayoutOptions.tsx:403
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:124
+#: src/components/_political/country/CountryUpkeepPanel.tsx:53
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:83
 msgid "Sea links"
 msgstr ""
 
@@ -19819,7 +19857,7 @@ msgstr "הגדר את תמונת הפרופיל שלך"
 msgid "Set your username"
 msgstr "הגדר את שם המשתמש שלך"
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:204
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:148
 msgid "Setting up"
 msgstr ""
 
@@ -19894,11 +19932,11 @@ msgstr ""
 #~ msgstr ""
 
 #: src/components/_layout/LayoutOptions.tsx:416
-#: src/components/_political/country/CountryUpkeepPanel.tsx:57
+#: src/components/_political/country/CountryUpkeepPanel.tsx:61
 msgid "Ships at sea"
 msgstr ""
 
-#: src/components/_military/fleet/ShipClassRule.tsx:86
+#: src/components/_military/fleet/ShipClassRule.tsx:87
 msgid "Ships its side sinks, and itself sunk, give <0/> points"
 msgstr ""
 
@@ -19919,8 +19957,7 @@ msgstr ""
 msgid "Ships sunk in the last {0} days"
 msgstr ""
 
-#: src/components/_military/fleet/AttackSeaLinkModal.tsx:154
-#: src/components/_military/fleet/InvasionFleet.tsx:79
+#: src/components/_military/fleet/InvasionFleet.tsx:131
 msgid "Ships to send"
 msgstr ""
 
@@ -19968,7 +20005,7 @@ msgstr "הצג עוד"
 msgid "Show more ({0} remaining)"
 msgstr "הצג עוד ({0} נותרו)"
 
-#: src/components/_military/fleet/ShipModal.tsx:104
+#: src/components/_military/fleet/ShipModal.tsx:105
 msgid "Show on map"
 msgstr ""
 
@@ -20479,7 +20516,7 @@ msgstr ""
 msgid "State Army"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:53
+#: src/components/_political/country/CountryUpkeepPanel.tsx:57
 msgid "State Army HQ"
 msgstr ""
 
@@ -20540,8 +20577,12 @@ msgstr ""
 msgid "Staying or leaving"
 msgstr ""
 
-#: src/components/_political/seaLink/RegionSeaLinks.tsx:217
+#: src/components/_political/seaLink/RegionSeaLinks.tsx:161
 msgid "Stays as a link if the battle is won and a port is built there."
+msgstr ""
+
+#: src/components/_military/fleet/InvasionFleet.tsx:121
+msgid "Stays if you win with a port there, for <0/>"
 msgstr ""
 
 #: src/utils/translations.tsx:60
@@ -20845,7 +20886,7 @@ msgstr ""
 #: src/components/_military/battle/BattleDamageBonuses.tsx:118
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:313
 #: src/components/_political/country/CountryTooltip.tsx:148
-#: src/components/_political/country/CountryUpkeepPanel.tsx:64
+#: src/components/_political/country/CountryUpkeepPanel.tsx:68
 msgid "Sworn enemy"
 msgstr "אויב מושבע"
 
@@ -20925,7 +20966,7 @@ msgstr ""
 msgid "Taken: a swap is the only way in"
 msgstr ""
 
-#: src/components/_military/fleet/ShipClassRule.tsx:99
+#: src/components/_military/fleet/ShipClassRule.tsx:100
 msgid "Takes <0/> of the hull aimed at another ship of its line"
 msgstr ""
 
@@ -22481,7 +22522,7 @@ msgstr "כרך הסערות"
 msgid "Tome of Tides"
 msgstr "כרך הגאות"
 
-#: src/components/_political/seaLink/NewSeaLinkModal.tsx:33
+#: src/components/_political/seaLink/NewSeaLinkModal.tsx:35
 msgid "Too far"
 msgstr ""
 
@@ -23220,9 +23261,9 @@ msgstr "שדרוגים"
 
 #: src/components/_other/upgrade/UpgradeModal.tsx:349
 #: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:39
-#: src/components/_political/country/CountryUpkeepPanel.tsx:111
-#: src/components/_political/country/CountryUpkeepPanel.tsx:253
-#: src/components/_political/country/CountryUpkeepPanel.tsx:258
+#: src/components/_political/country/CountryUpkeepPanel.tsx:115
+#: src/components/_political/country/CountryUpkeepPanel.tsx:257
+#: src/components/_political/country/CountryUpkeepPanel.tsx:262
 msgid "Upkeep"
 msgstr ""
 
@@ -23465,7 +23506,7 @@ msgstr "תרומות בעלות ערך יוכרו עם התג ״מאתר באג�
 msgid "Value"
 msgstr ""
 
-#: src/components/_political/country/CountryUpkeepPanel.tsx:285
+#: src/components/_political/country/CountryUpkeepPanel.tsx:289
 msgid "Value per day"
 msgstr ""
 
@@ -23833,7 +23874,7 @@ msgstr "המלחמה הסתיימה"
 msgid "War Era is 100% free to play and has no <0>ads</0> or <1>pay-to-win</1>, If you enjoy the game, you can support its development by subscribing to the Supporter Plan <3"
 msgstr "War Era הוא 100% חינמי למשחק ואין בו <0>פרסומות</0> או <1>תשלום-כדי-לזכות</1>. אם אתם נהנים מהמשחק, תוכלו לתמוך בפיתוחו על ידי הרשמה לתוכנית התמיכה <3"
 
-#: src/components/_political/region/RegionAttackModal.tsx:264
+#: src/components/_political/region/RegionAttackModal.tsx:283
 msgid "War priority"
 msgstr ""
 
@@ -24053,7 +24094,7 @@ msgstr ""
 msgid "While data collection and display tools that use the official public API are allowed, for any other development or data access, please open a ticket."
 msgstr ""
 
-#: src/components/_political/region/RegionAttackModal.tsx:267
+#: src/components/_political/region/RegionAttackModal.tsx:286
 msgid "While it is active, only one of the two countries can attack."
 msgstr ""
 
@@ -24091,8 +24132,8 @@ msgid "Wild card"
 msgstr ""
 
 #: src/components/_military/fleet/AttackSeaLinkModal.tsx:143
-msgid "Win it and the link is cut"
-msgstr ""
+#~ msgid "Win it and the link is cut"
+#~ msgstr ""
 
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:39
 msgid "Winner"
@@ -24213,8 +24254,8 @@ msgid "Withdrawing: no Power, can't be hit unless chased. Gone in {left} naval t
 msgstr ""
 
 #: src/components/_military/fleet/ShipClassRule.tsx:122
-msgid "Withdraws in <0/> naval tick"
-msgstr ""
+#~ msgid "Withdraws in <0/> naval tick"
+#~ msgstr ""
 
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:469
 msgid "Withheld from this pay at collection, for the company's country."
@@ -25271,7 +25312,7 @@ msgstr ""
 msgid "Your evenings together pay off: a real improvement."
 msgstr ""
 
-#: src/components/_military/fleet/InvasionFleet.tsx:58
+#: src/components/_military/fleet/InvasionFleet.tsx:96
 msgid "Your fleet against theirs"
 msgstr ""
 
