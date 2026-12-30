@@ -81,7 +81,7 @@ msgstr "薪資乘數 -0.2。"
 msgid "“Senior Worker” it is. It will do, for now."
 msgstr "「資深員工」嘛。暫且這樣吧。"
 
-#: src/components/_economy/employee/employeeStats.tsx:683
+#: src/components/_economy/employee/employeeStats.tsx:702
 msgid "(coworker)"
 msgstr "（同事）"
 
@@ -100,19 +100,24 @@ msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# 天} other {# 天}}"
 
 #. placeholder {0}: moves.length
-#: src/components/_economy/company/CompanyRooms.tsx:676
+#: src/components/_economy/company/CompanyRooms.tsx:601
 #: src/components/_economy/employee/TeamBuilder.tsx:692
-#: src/components/_economy/employee/WorkforceReorganize.tsx:359
+#: src/components/_economy/employee/WorkforceReorganize.tsx:365
 msgid "{0, plural, one {# employee changes company.} other {# employees change company.}} Their time in the company starts over."
 msgstr "{0, plural, one {# 員工更換公司。} other {# 員工更換公司。}} 他們在公司的時間會重新計算。"
 
 #. placeholder {0}: data.employeeCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:460
+#: src/components/_economy/employee/WorkforceSummary.tsx:362
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr "{0, plural, one {# 員工} other {# 員工}}"
 
+#. placeholder {0}: queue.length
+#: src/components/_economy/company/CompaniesActions.tsx:93
+msgid "{0, plural, one {# event} other {# events}}"
+msgstr ""
+
 #. placeholder {0}: data.managerCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:479
+#: src/components/_economy/employee/WorkforceSummary.tsx:381
 msgid "{0, plural, one {# manager} other {# managers}}"
 msgstr "{0, plural, one {# 經理} other {# 經理}}"
 
@@ -154,7 +159,7 @@ msgstr "{0, plural, one {放在販賣} other {放 # 物品在販賣}}"
 #. placeholder {0}: draft.maxed.days
 #. placeholder {0}: maxed.days
 #: src/components/_economy/employee/TeamBuilder.tsx:531
-#: src/components/_economy/employee/WorkforceReorganize.tsx:787
+#: src/components/_economy/employee/WorkforceReorganize.tsx:790
 msgid "{0, plural, one {Specialization maxed in # day} other {Specialization maxed in # days}}"
 msgstr "{0, plural, one {專業化在 # 天達到最大值} other {專業化在 # 天達到最大值}}"
 
@@ -185,7 +190,7 @@ msgid "{0} active citizens required"
 msgstr "需要 {0} 位活躍公民"
 
 #. placeholder {0}: getTimeAgo(entry.pickedAt, 'fromNow', undefined, true, true)
-#: src/components/_economy/employee/TrainingHistory.tsx:373
+#: src/components/_economy/employee/TrainingHistory.tsx:372
 msgid "{0} ago"
 msgstr "{0} 前"
 
@@ -266,7 +271,7 @@ msgid "{0} is disabled: {who} will not work, age or train there."
 msgstr "{0} 被停用了：在那裡 {who} 不能工作、成長或訓練。"
 
 #. placeholder {0}: employee.name
-#: src/components/_economy/employee/EmployeeNameTags.tsx:79
+#: src/components/_economy/employee/EmployeeNameTags.tsx:85
 msgid "{0} is waiting for your decision."
 msgstr "{0} 正在等待你的決定。"
 
@@ -368,13 +373,16 @@ msgid "{0}% of region development"
 msgstr ""
 
 #. placeholder {0}: days[code] ?? 0
-#. placeholder {1}: specializationBonusPercent(employee, code)
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:81
+msgid "{0}d"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeSpecializations.tsx:68
-msgid "{0}d worked: <0>{1}</0>"
-msgstr "工作 {0} 日：<0>{1}</0>"
+#~ msgid "{0}d worked: <0>{1}</0>"
+#~ msgstr "工作 {0} 日：<0>{1}</0>"
 
 #. placeholder {0}: contract.unpaidHours
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:253
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:257
 msgid "{0}h unpaid"
 msgstr "{0}小時未付款"
 
@@ -450,6 +458,10 @@ msgstr ""
 
 #: src/components/_political/country/CountryUpkeepPanel.tsx:58
 msgid "{count, plural, one {# unit} other {# units}}"
+msgstr ""
+
+#: src/components/_economy/employee/WorkforceTeam.tsx:201
+msgid "{count, plural, one {# working} other {# working}}"
 msgstr ""
 
 #: src/components/_user/mission/mission.frontConfig.tsx:841
@@ -608,7 +620,7 @@ msgstr "{coworker} 也是"
 msgid "{days, plural, one {# day of their wage} other {# days of their wage}}"
 msgstr "{days, plural, one {# 日的薪水} other {# 日的薪水}}"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:350
+#: src/components/_economy/employee/WorkforceSummary.tsx:252
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, one {# 天} other {# 天}}"
 
@@ -640,7 +652,7 @@ msgstr "{entrantsCount} 已加入"
 msgid "{equippedCount, plural, one {# of them is equipped} other {# of them are equipped}}"
 msgstr "{equippedCount, plural, one {# 之一已裝備} other {# 之中已裝備}}"
 
-#: src/components/_military/battle/BattleSystem.tsx:490
+#: src/components/_military/battle/BattleSystem.tsx:491
 msgid "{eta} to win"
 msgstr ""
 
@@ -1837,7 +1849,7 @@ msgstr "{grainPerBread} <0>{0}</0> 製作一個 <1>{1}</1>, {ironPerSteel} <2>{2
 msgid "{handRarityName} hand."
 msgstr "{handRarityName} 手牌。"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:348
+#: src/components/_economy/employee/WorkforceSummary.tsx:250
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:62
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr "{hours, plural, one {# 小時} other {# 小時}}"
@@ -1850,7 +1862,7 @@ msgstr "{hours} 小時"
 msgid "{input} days in the company"
 msgstr "{input} 天在公司"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:370
+#: src/components/_economy/employee/WorkforceReorganize.tsx:376
 msgid "{intoDisabled, plural, one {# of them goes to a disabled company: they will not work, age or train there.} other {# of them go to a disabled company: they will not work, age or train there.}}"
 msgstr "{intoDisabled, plural, one {他們中有 # 個到了被停用的公司：他們在那裡不會工作、成長、或訓練。} other {他們中有 # 個到了被停用的公司：他們在那裡不會工作、成長、或訓練。}}"
 
@@ -1878,7 +1890,7 @@ msgstr "今天剩下 {left}/{perDay} 堂課"
 msgid "{liveStreak} day streak"
 msgstr ""
 
-#: src/components/_economy/employee/TrainingHistory.tsx:341
+#: src/components/_economy/employee/TrainingHistory.tsx:340
 msgid "{lockDays} days"
 msgstr "{lockDays} 天"
 
@@ -2080,7 +2092,7 @@ msgstr "{rebels} 在 {region} 開始了叛亂"
 msgid "{region} is revolting!"
 msgstr "{region} 正在叛亂！"
 
-#: src/components/_political/map/MapMenu.tsx:463
+#: src/components/_political/map/MapMenu.tsx:464
 msgid "{regionLootCount, plural, =1 {Collect the wooden case lying on this region} one {Collect the # wooden case lying on this region} other {Collect the # wooden cases lying on this region}}"
 msgstr "{regionLootCount, plural, =1 {收集在這個區域的木箱} one {收集在這個區域的 # 木箱} other {收集在這個區域的 # 木箱}}"
 
@@ -2147,7 +2159,7 @@ msgstr "{total} 座位"
 
 #. placeholder {0}: employee.potential
 #. placeholder {1}: employee.potentialMax
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:82
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:83
 msgid "{trainingsLeft} training sessions left ({0}/{1} used)."
 msgstr "剩餘 {trainingsLeft} 訓練次數（{0}/{1}已使用）。"
 
@@ -2412,13 +2424,13 @@ msgid "/{max, plural, one {# slot} other {# slots}}"
 msgstr "/{max, plural, one {# 時段} other {# 時段}}"
 
 #: src/components/_economy/employee/EmployeeImpact.tsx:74
-#: src/components/_economy/employee/EmployeeList.tsx:298
-#: src/components/_economy/employee/EmployeeList.tsx:304
-#: src/components/_economy/employee/EstimatedProfit.tsx:204
-#: src/components/_economy/employee/EstimatedProfit.tsx:397
-#: src/components/_economy/employee/EstimatedProfit.tsx:427
-#: src/components/_economy/employee/WorkforceSummary.tsx:533
-#: src/components/_economy/employee/WorkforceSummary.tsx:559
+#: src/components/_economy/employee/EmployeeList.tsx:306
+#: src/components/_economy/employee/EmployeeList.tsx:312
+#: src/components/_economy/employee/EstimatedProfit.tsx:208
+#: src/components/_economy/employee/EstimatedProfit.tsx:405
+#: src/components/_economy/employee/EstimatedProfit.tsx:435
+#: src/components/_economy/employee/WorkforceSummary.tsx:435
+#: src/components/_economy/employee/WorkforceSummary.tsx:461
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
 #: src/components/_political/country/CountryUpkeepPanel.tsx:264
 #: src/components/_political/country/CountryUpkeepPanel.tsx:272
@@ -2427,13 +2439,13 @@ msgstr "/{max, plural, one {# 時段} other {# 時段}}"
 msgid "/day"
 msgstr "/天"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:468
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:490
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:506
-#: src/components/_economy/manager/ManagerBestOfferLine.tsx:41
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:479
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:501
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:517
 #: src/components/_economy/manager/ManagerOfferRow.tsx:190
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:46
 #: src/components/_economy/manager/MoveManagerModal.tsx:62
+#: src/components/_economy/manager/MyJobSection.tsx:89
 #: src/components/_political/seaLink/SeaLinkOil.tsx:11
 msgid "/h"
 msgstr "/小時"
@@ -2442,7 +2454,7 @@ msgstr "/小時"
 msgid "/h at {points} Management points"
 msgstr "/小時在 {points} 管理能力點數"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:422
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:433
 msgid "/h max"
 msgstr "/小時最多"
 
@@ -2831,8 +2843,8 @@ msgid "<0/> kicked <1/> from the conversation"
 msgstr "<0/> 將 <1/> 踢出對話"
 
 #: src/components/_economy/employee/employeeStats.tsx:562
-#: src/components/_economy/employee/employeeStats.tsx:737
-#: src/components/_economy/employee/employeeStats.tsx:823
+#: src/components/_economy/employee/employeeStats.tsx:756
+#: src/components/_economy/employee/employeeStats.tsx:842
 msgid "<0/> left"
 msgstr "<0/> 離開了"
 
@@ -3072,35 +3084,35 @@ msgstr "<0/> 的抽獎結束了： <1>{0}</1> 每個由 <2/> 贏得"
 msgid "<0/>Priority ends in <1/>"
 msgstr "<0/> 優先權結束於 <1/>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:778
+#: src/components/_economy/employee/employee.frontConfig.tsx:797
 msgid "<0>-1%</0> per 1% of employee tax, up to <1>-30%</1>"
 msgstr "每 1% 的員工薪資 <0>-1%</0>，最高到 <1>-30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:672
+#: src/components/_economy/employee/employee.frontConfig.tsx:691
 msgid "<0>-1</0> to all stats every 15 days at the same company, up to <1>-3</1>"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:458
+#: src/components/_economy/employee/employee.frontConfig.tsx:477
 msgid "<0>-15%</0> alongside their nemesis"
 msgstr "與宿敵待在一起時 <0>-15%</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:525
+#: src/components/_economy/employee/employee.frontConfig.tsx:544
 msgid "<0>-15%</0> per female coworker, up to <1>-30%</1>"
 msgstr "每個女性同事 <0>-15%</0>，最高到 <1>-30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:511
+#: src/components/_economy/employee/employee.frontConfig.tsx:530
 msgid "<0>-15%</0> per male coworker, up to <1>-30%</1>"
 msgstr "每個男性同事 <0>-15%</0>，最高到 <1>-30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:622
+#: src/components/_economy/employee/employee.frontConfig.tsx:641
 msgid "<0>-20%</0> until storage reaches level <1>3</1>"
 msgstr "<0>-20%</0> 直到儲存空間達到等級 <1>3</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:648
+#: src/components/_economy/employee/employee.frontConfig.tsx:667
 msgid "<0>-30%</0> for 3 days after a transfer"
 msgstr "在轉移後的 3 天 <0>-30%</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:869
+#: src/components/_economy/employee/employee.frontConfig.tsx:888
 msgid "<0>-50%</0> below {quitThreshold} happiness"
 msgstr "若低於 {quitThreshold} 快樂值，則 <0>-50%</0>"
 
@@ -3112,25 +3124,25 @@ msgstr ""
 
 #. placeholder {0}: 2
 #. placeholder {1}: 10
-#: src/components/_economy/employee/employee.frontConfig.tsx:732
+#: src/components/_economy/employee/employee.frontConfig.tsx:751
 msgid "<0>{0}</0> and <1>{1}</1> in a homeland core region"
 msgstr "在故鄉核心區域時，獲得 <0>{0}</0> 和 <1>{1}</1>"
 
 #. placeholder {0}: -2
 #. placeholder {1}: -5
-#: src/components/_economy/employee/employee.frontConfig.tsx:271
+#: src/components/_economy/employee/employee.frontConfig.tsx:290
 msgid "<0>{0}</0> and <1>{1}</1> when any coworker is foreign"
 msgstr "當任何同事是外國人時，獲得 <0>{0}</0> 和 <1>{1}</1>"
 
 #. placeholder {0}: -2
 #. placeholder {1}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:750
+#: src/components/_economy/employee/employee.frontConfig.tsx:769
 msgid "<0>{0}</0> and <1>{1}</1> when working abroad"
 msgstr "當 <1>{1}</1> 在國外工作時，獲得 <0>{0}</0>"
 
 #. placeholder {0}: 3
 #. placeholder {1}: 5
-#: src/components/_economy/employee/employee.frontConfig.tsx:541
+#: src/components/_economy/employee/employee.frontConfig.tsx:560
 msgid "<0>{0}</0> and <1>{1}</1> while producing their good"
 msgstr "當生產他的產品時，獲得 <0>{0}</0> 和 <1>{1}</1>"
 
@@ -3141,9 +3153,9 @@ msgstr "<0>{0}</0> 費用已歸還軍團。"
 
 #. placeholder {0}: -1
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:338
-#: src/components/_economy/employee/employee.frontConfig.tsx:356
-#: src/components/_economy/employee/employee.frontConfig.tsx:416
+#: src/components/_economy/employee/employee.frontConfig.tsx:357
+#: src/components/_economy/employee/employee.frontConfig.tsx:375
+#: src/components/_economy/employee/employee.frontConfig.tsx:435
 msgid "<0>{0}</0> for themselves"
 msgstr "自己 <0>{0}</0>"
 
@@ -3153,43 +3165,43 @@ msgid "<0>{0}</0> ground are required to win a round, points are gained every ti
 msgstr "還需要 <0>{0}</0> 優勢點來取得回合勝利，點數隨每刻增加"
 
 #. placeholder {0}: -1
-#: src/components/_economy/employee/employee.frontConfig.tsx:583
+#: src/components/_economy/employee/employee.frontConfig.tsx:602
 msgid "<0>{0}</0> on anything manufactured"
 msgstr "任何加工品 <0>{0}</0>"
 
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:559
+#: src/components/_economy/employee/employee.frontConfig.tsx:578
 msgid "<0>{0}</0> on manufactured goods"
 msgstr "若為加工產品則 <0>{0}</0>"
 
 #. placeholder {0}: -1
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:565
-#: src/components/_economy/employee/employee.frontConfig.tsx:577
+#: src/components/_economy/employee/employee.frontConfig.tsx:584
+#: src/components/_economy/employee/employee.frontConfig.tsx:596
 msgid "<0>{0}</0> on raw resources"
 msgstr "若為原物料則 <0>{0}</0>"
 
 #. placeholder {0}: 2
 #. placeholder {1}: 6
-#: src/components/_economy/employee/employee.frontConfig.tsx:700
+#: src/components/_economy/employee/employee.frontConfig.tsx:719
 msgid "<0>{0}</0> per 10 years past 25, up to <1>{1}</1>"
 msgstr ""
 
 #. placeholder {0}: -2
 #. placeholder {1}: -6
-#: src/components/_economy/employee/employee.frontConfig.tsx:717
+#: src/components/_economy/employee/employee.frontConfig.tsx:736
 msgid "<0>{0}</0> per 10 years past 40, up to <1>{1}</1>"
 msgstr "超過 40 後，每 10 年 <0>{0}</0>，最高到 <1>{1}</1>"
 
 #. placeholder {0}: -5
 #. placeholder {1}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:434
+#: src/components/_economy/employee/employee.frontConfig.tsx:453
 msgid "<0>{0}</0> per better-paid coworker, up to <1>{1}</1>"
 msgstr "每個薪資更高的同事 <0>{0}</0>，最高到 <1>{1}</1>"
 
 #. placeholder {0}: 2
 #. placeholder {1}: 4
-#: src/components/_economy/employee/employee.frontConfig.tsx:284
+#: src/components/_economy/employee/employee.frontConfig.tsx:303
 msgid "<0>{0}</0> per foreign nationality among coworkers, up to <1>{1}</1>"
 msgstr "每個外國同事 <0>{0}</0>，最高到 <1>{1}</1>"
 
@@ -3217,15 +3229,15 @@ msgstr "<0>{0}</0> 已歸還給 <1/>。"
 #. placeholder {0}: -10
 #. placeholder {0}: -2
 #. placeholder {0}: 10
-#: src/components/_economy/employee/employee.frontConfig.tsx:332
-#: src/components/_economy/employee/employee.frontConfig.tsx:422
-#: src/components/_economy/employee/employee.frontConfig.tsx:923
-#: src/components/_economy/employee/employee.frontConfig.tsx:943
+#: src/components/_economy/employee/employee.frontConfig.tsx:351
+#: src/components/_economy/employee/employee.frontConfig.tsx:441
+#: src/components/_economy/employee/employee.frontConfig.tsx:942
+#: src/components/_economy/employee/employee.frontConfig.tsx:962
 msgid "<0>{0}</0> to every coworker"
 msgstr "每個同事 <0>{0}</0>"
 
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:350
+#: src/components/_economy/employee/employee.frontConfig.tsx:369
 msgid "<0>{0}</0> to every weaker coworker"
 msgstr "每個較弱的同事 <0>{0}</0>"
 
@@ -3237,32 +3249,32 @@ msgstr "<0>{0}</0> 到等級 {1}"
 
 #. placeholder {0}: 6
 #. placeholder {1}: -2
-#: src/components/_economy/employee/employee.frontConfig.tsx:684
+#: src/components/_economy/employee/employee.frontConfig.tsx:703
 msgid "<0>{0}</0> until 40, then <1>{1}</1> per 10 years, down to none at 60"
 msgstr "<0>{0}</0> 直到40，接著每10年 <1>{1}</1> ，在60時降到沒有"
 
 #. placeholder {0}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:404
+#: src/components/_economy/employee/employee.frontConfig.tsx:423
 msgid "<0>{0}</0> when they are not"
 msgstr "當不是時 <0>{0}</0>"
 
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:762
+#: src/components/_economy/employee/employee.frontConfig.tsx:781
 msgid "<0>{0}</0> when working abroad"
 msgstr "在國外工作時 <0>{0}</0>"
 
 #. placeholder {0}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:321
+#: src/components/_economy/employee/employee.frontConfig.tsx:340
 msgid "<0>{0}</0> when working alone"
 msgstr "獨自工作時 <0>{0}</0>"
 
 #. placeholder {0}: -1
-#: src/components/_economy/employee/employee.frontConfig.tsx:388
+#: src/components/_economy/employee/employee.frontConfig.tsx:407
 msgid "<0>{0}</0> while nobody out-produces them"
 msgstr "當沒有人生產更多時 <0>{0}</0>"
 
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:382
+#: src/components/_economy/employee/employee.frontConfig.tsx:401
 msgid "<0>{0}</0> while somebody out-produces them"
 msgstr "當有人生產更多時 <0>{0}</0>"
 
@@ -3283,64 +3295,64 @@ msgstr ""
 msgid "<0>{bonus}</0> employee production, +{eventOdds}% event odds<1/>Card odds: <2/>"
 msgstr "員工生產獲得 <0>{bonus}</0>，事件機率 +{eventOdds}%，<1/>卡片機率：<2/>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:368
+#: src/components/_economy/employee/employee.frontConfig.tsx:387
 msgid "<0>{foremanHappiness}</0> to every coworker"
 msgstr "所有同事 <0>{foremanHappiness}</0> "
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:257
+#: src/components/_economy/employee/employee.frontConfig.tsx:276
 msgid "<0>{nationalistHappiness}</0> when half or more coworkers are compatriots"
 msgstr "當超過一半的員工是同國人時 <0>{nationalistHappiness}</0>"
 
-#: src/components/_economy/employee/EmployeeSpecializations.tsx:41
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:60
 msgid "<0>{percentPerDay}</0> per day worked in a good, up to <1>{maxPercent}</1>. Each good keeps its own days, so a moved employee starts over in the new good and keeps the old bonus for later."
 msgstr "每在一個物品工作一天時 <0>{percentPerDay}</0>，最高到 <1>{maxPercent}</1>。每個物品保留自己的天數，所以移動一個員工會重新開始累積新的物品的，並保留舊的紀錄。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:791
+#: src/components/_economy/employee/employee.frontConfig.tsx:810
 msgid "<0>{statistHappiness}</0> with employee tax at 20% or more"
 msgstr "當員工薪資在 20% 或更多時 <0>{statistHappiness}</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:660
+#: src/components/_economy/employee/employee.frontConfig.tsx:679
 msgid "<0>+1</0> to one stat every 5 days at the same company, up to <1>+4</1>"
 msgstr ""
 
 #. placeholder {0}: 5
-#: src/components/_economy/employee/employee.frontConfig.tsx:301
+#: src/components/_economy/employee/employee.frontConfig.tsx:320
 msgid "<0>+125%</0> and <1>{0}</1> when working alone"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:446
+#: src/components/_economy/employee/employee.frontConfig.tsx:465
 msgid "<0>+15%</0> alongside their friend"
 msgstr "與朋友在一起時 <0>+15%</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:483
+#: src/components/_economy/employee/employee.frontConfig.tsx:502
 msgid "<0>+15%</0> per female coworker, up to <1>+30%</1>"
 msgstr "每個女性同事 <0>+15%</0>，最高到 <1>+30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:497
+#: src/components/_economy/employee/employee.frontConfig.tsx:516
 msgid "<0>+15%</0> per male coworker, up to <1>+30%</1>"
 msgstr "每個男性同事 <0>+15%</0>，最高到 <1>+30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:636
+#: src/components/_economy/employee/employee.frontConfig.tsx:655
 msgid "<0>+20%</0> after 7 days at the same company"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:470
+#: src/components/_economy/employee/employee.frontConfig.tsx:489
 msgid "<0>+20%</0> alongside their sweetheart"
 msgstr "跟甜心在一起時 <0>+20%</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:400
+#: src/components/_economy/employee/employee.frontConfig.tsx:419
 msgid "<0>+20%</0> when paid more than every coworker"
 msgstr "薪資比所有同事高時 <0>+20%</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:316
+#: src/components/_economy/employee/employee.frontConfig.tsx:335
 msgid "<0>+25%</0> per coworker, up to <1>+50%</1>"
 msgstr "每擁有一個同事 <0>+25%</0>，最高到 <1>+50%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:243
+#: src/components/_economy/employee/employee.frontConfig.tsx:262
 msgid "<0>+25%</0> while holding no tool"
 msgstr "沒有拿著工具時 <0>+25%</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:231
+#: src/components/_economy/employee/employee.frontConfig.tsx:250
 msgid "<0>+40%</0> while holding a tool"
 msgstr "拿著工具時 <0>+40%</0>"
 
@@ -3368,7 +3380,7 @@ msgstr "在聊天中使用 <0>表情符號</0>"
 msgid "<0>Energy</0> to work."
 msgstr "<0>能量</0> 用來工作。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:843
+#: src/components/_economy/employee/employee.frontConfig.tsx:862
 msgid "<0>Half</0> Happiness losses"
 msgstr "<0>一半的</0> 快樂值損失"
 
@@ -3380,7 +3392,7 @@ msgstr "<0>血量值</0> 用來攻擊，<1>飢餓值</1> 用來吃東西。"
 msgid "<0>Luck</0>: finds toolboxes."
 msgstr "<0>運氣值</0>：找到工具箱。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:866
+#: src/components/_economy/employee/employee.frontConfig.tsx:885
 msgid "<0>Never</0> quits"
 msgstr "<0>永不</0> 離開"
 
@@ -3396,11 +3408,11 @@ msgstr "<0>生產值</0> 留在你的公司直到生產：將轉變為物品，�
 msgid "<0>Production</0>: what they make."
 msgstr "<0>生產值</0>：製作的東西。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:595
+#: src/components/_economy/employee/employee.frontConfig.tsx:614
 msgid "<0>x2</0> specialization speed"
 msgstr "<0>x2</0> 專業化速度"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:900
+#: src/components/_economy/employee/employee.frontConfig.tsx:919
 msgid "<0>x2</0> toolbox chance"
 msgstr "<0>x2</0> 工具箱機率"
 
@@ -4005,7 +4017,7 @@ msgstr "卡片的稀有度是他的外框以及顏色：圓形是「普通」，
 msgid "A civil war has started by <0/> in <1/>"
 msgstr "<0/> 已在 <1/> 開始內戰"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:825
+#: src/components/_economy/employee/WorkforceReorganize.tsx:828
 msgid "A company is over its employee limit."
 msgstr "公司已超過員工數量限制。"
 
@@ -4065,20 +4077,20 @@ msgstr "一個經理一日對你的員工增加的生產的市值，減去現在
 msgid "A day of the production this manager adds at market value, minus a day of their pay."
 msgstr "這個經理一日增加的生產的市值，減去一日的薪水。"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:261
+#: src/components/_economy/employee/EstimatedProfit.tsx:269
 msgid "A day of their production at market value, minus a day of their wage."
 msgstr "一日生產的市值，減去一日的薪水。"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:293
-#: src/components/_economy/employee/WorkforceReorganize.tsx:524
+#: src/components/_economy/employee/WorkforceReorganize.tsx:532
 msgid "A day of this company's production at market value, minus a day of its wages and manager."
 msgstr "這間公司一日生產的市值，減去一日的薪水和經理。"
 
-#: src/components/_economy/employee/EmployeeList.tsx:206
+#: src/components/_economy/employee/EmployeeList.tsx:214
 msgid "A day of this company's production at market value, minus the day's payroll."
 msgstr "這個公司一日生產的市值，減去這日的總薪資。"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:99
+#: src/components/_economy/employee/EstimatedProfit.tsx:102
 msgid "A day of your employees' production at market value, minus the day's payroll."
 msgstr "你的員工一日生產的市值，減去這日的總薪資。"
 
@@ -4318,19 +4330,19 @@ msgstr "家的味道。"
 msgid "A tempting offer"
 msgstr "誘人的提議"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:57
+#: src/components/_economy/employee/EmployeeNameTags.tsx:62
 msgid "A training draw is ready."
 msgstr "訓練抽卡已準備好了。"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:52
+#: src/components/_economy/employee/EmployeeNameTags.tsx:57
 msgid "A training draw is ready. Click to train."
 msgstr "訓練抽卡已準備好了。點擊以訓練。"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:55
+#: src/components/_economy/employee/EmployeeNameTags.tsx:60
 msgid "A training hand is waiting for your pick."
 msgstr "訓練牌正在等待你挑選。"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:50
+#: src/components/_economy/employee/EmployeeNameTags.tsx:55
 msgid "A training hand is waiting. Click to pick a card."
 msgstr "訓練牌正在等待。點擊以挑選一張卡片。"
 
@@ -4425,7 +4437,7 @@ msgstr "接受以與其他國家達成和平"
 msgid "Accepted"
 msgstr "已通過"
 
-#: src/components/_military/battle/BattleHeader.tsx:183
+#: src/components/_military/battle/BattleHeader.tsx:185
 msgid "Access war"
 msgstr "訪問戰爭"
 
@@ -4648,7 +4660,7 @@ msgid "Affected employees"
 msgstr "受影響的員工"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:517
-#: src/components/_economy/employee/WorkforceReorganize.tsx:737
+#: src/components/_economy/employee/WorkforceReorganize.tsx:740
 msgid "After /day"
 msgstr "後 /天"
 
@@ -4660,7 +4672,7 @@ msgstr "反抗後"
 msgid "After a revolution"
 msgstr "反抗後"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:501
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:512
 msgid "After tax"
 msgstr "稅後"
 
@@ -4669,10 +4681,11 @@ msgid "Against the 7-day market average when it sold"
 msgstr "違背市場7天的平均當銷售時"
 
 #: src/components/_economy/company/RoomTraining.tsx:208
+#: src/components/_economy/employee/EmployeeProfile.tsx:76
 #: src/components/_economy/employee/EmployeeTooltip.tsx:109
 #: src/components/_economy/employee/TrainingCard.tsx:524
 #: src/components/_economy/employee/TrainingDraftModal.tsx:427
-#: src/components/_economy/employee/TrainingHistory.tsx:333
+#: src/components/_economy/employee/TrainingHistory.tsx:332
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:163
 msgid "Age"
 msgstr "年紀"
@@ -4697,7 +4710,7 @@ msgstr "年齡低於 40，還有剩餘的訓練潛力。"
 msgid "Aged 45 to 55."
 msgstr "年齡介於 45 到 55。"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:499
+#: src/components/_economy/employee/WorkforceReorganize.tsx:507
 msgid "Aging"
 msgstr "成長"
 
@@ -4778,7 +4791,7 @@ msgstr ""
 msgid "All time"
 msgstr "所有時間"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:743
+#: src/components/_economy/employee/EmployeeMenu.tsx:113
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:167
 msgid "All traits"
 msgstr "所有特質"
@@ -4928,7 +4941,7 @@ msgstr "委內瑞拉甜麵包"
 #~ msgstr ""
 
 #: src/components/_user/user/SkillValue.tsx:167
-#: src/components/_user/UserEquipments.tsx:283
+#: src/components/_user/UserEquipments.tsx:289
 #: src/utils/translations.tsx:56
 msgid "Ammo"
 msgstr "子彈"
@@ -5045,7 +5058,7 @@ msgstr "任何政黨，透過行動投票"
 msgid "Any trait"
 msgstr "任何特質"
 
-#: src/components/_economy/employee/employeeTags.tsx:202
+#: src/components/_economy/employee/employeeTags.tsx:216
 msgid "Anywhere between x{spreadLow} and x{spreadHigh}."
 msgstr "任意介於 x{spreadLow} 和 x{spreadHigh}。"
 
@@ -5106,7 +5119,7 @@ msgstr "申請"
 msgid "Applied on save, cleared by a skill reset"
 msgstr "儲存時應用，由技能重置清除"
 
-#: src/components/_economy/employee/employeeTags.tsx:238
+#: src/components/_economy/employee/employeeTags.tsx:252
 msgid "Applied on top of the above."
 msgstr "除上述之外也適用。"
 
@@ -5404,6 +5417,7 @@ msgstr "攻擊紅利"
 msgid "Attack orders outside its core regions cost {0}"
 msgstr "在核心地區外的攻擊命令花費 {0}"
 
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:217
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:228
 #: src/components/_military/war/WarComparison.tsx:41
 msgid "Attacker"
@@ -5426,7 +5440,7 @@ msgstr "出價更高"
 msgid "Auction Won"
 msgstr "贏得競標"
 
-#: src/components/_military/battle/BattleHeader.tsx:368
+#: src/components/_military/battle/BattleHeader.tsx:386
 #: src/components/_military/battle/BattlesHeader.tsx:36
 #: src/components/_military/battle/BattleSideContractsModal.tsx:37
 msgid "Auctions"
@@ -5462,14 +5476,14 @@ msgstr "自動購買當空缺時"
 msgid "Autocracy"
 msgstr "專制"
 
-#: src/components/_economy/company/CompanyProduce.tsx:119
+#: src/components/_economy/company/CompanyProduce.tsx:122
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:307
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:185
 msgid "Automated engine"
 msgstr "自動化機械"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:613
+#: src/components/_economy/employee/employee.frontConfig.tsx:632
 msgid "Automated engine output x2 when working alone"
 msgstr "獨自工作時，自動化引擎生產 x2"
 
@@ -5508,7 +5522,7 @@ msgstr "團體的平均等級。"
 msgid "Away"
 msgstr "離開"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:355
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:368
 msgid "Away for <0/>: no work, no wage."
 msgstr "離開 <0/>：沒有工作，沒有薪水。"
 
@@ -5550,7 +5564,7 @@ msgstr "獲取了徽章"
 msgid "Badges"
 msgstr "徽章"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:340
+#: src/components/_economy/employee/WorkforceSummary.tsx:242
 msgid "Balance"
 msgstr "平衡"
 
@@ -5625,7 +5639,7 @@ msgid "Bar loses {wonBarLoss}%, then fades"
 msgstr "條損失 {wonBarLoss}%，並褪去"
 
 #: src/components/_economy/employee/employeeStats.tsx:164
-#: src/components/_economy/employee/employeeStats.tsx:725
+#: src/components/_economy/employee/employeeStats.tsx:744
 msgid "Base"
 msgstr "基礎"
 
@@ -5779,7 +5793,7 @@ msgid "Become the manager of another player's company"
 msgstr "成為其他玩家公司的經理"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:513
-#: src/components/_economy/employee/WorkforceReorganize.tsx:725
+#: src/components/_economy/employee/WorkforceReorganize.tsx:728
 msgid "Before /day"
 msgstr "前 /天"
 
@@ -5823,8 +5837,8 @@ msgid "Best of 5"
 msgstr ""
 
 #: src/components/_economy/manager/ManagerBestOfferLine.tsx:37
-msgid "Best position for you"
-msgstr "最好的位置對你"
+#~ msgid "Best position for you"
+#~ msgstr "最好的位置對你"
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:89
 #: src/components/_economy/caseBattle/CreateCaseBattleModal.tsx:159
@@ -5930,6 +5944,8 @@ msgstr "泡泡頭盔"
 msgid "Bone Club"
 msgstr "骨棒"
 
+#: src/components/_economy/employee/EmployeeProfile.tsx:105
+#: src/components/_economy/employee/WorkforceTeam.tsx:61
 #: src/components/_user/user/SkillUpgrade.tsx:433
 msgid "Bonus"
 msgstr "紅利"
@@ -5947,8 +5963,12 @@ msgstr "傷害加成"
 msgid "Boost your Energy!"
 msgstr "提高你的能量！"
 
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:243
+msgid "Boosts <0>Production</0>. Found in <1>Toolboxes</1>"
+msgstr ""
+
 #: src/components/_economy/inventory/Inventory.tsx:590
-#: src/components/_user/UserEquipments.tsx:373
+#: src/components/_user/UserEquipments.tsx:379
 #: src/utils/translations.tsx:239
 msgid "Boots"
 msgstr "靴子"
@@ -6040,14 +6060,15 @@ msgid "broken"
 msgstr "已損壞"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:251
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:534
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:394
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:281
 #: src/components/_economy/inventory/Inventory.tsx:883
 msgid "Broken"
 msgstr "已損壞"
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:259
-msgid "Broken: no longer boosts Production"
-msgstr "已損壞：不再增進生產值"
+#~ msgid "Broken: no longer boosts Production"
+#~ msgstr "已損壞：不再增進生產值"
 
 #: src/components/_user/badgeCollection/badgeCollection.frontConfig.tsx:265
 msgid "Bronze MU League Champion"
@@ -6202,8 +6223,8 @@ msgid "Buyers from your country see <0>{buyerTotal}</0>"
 msgstr "你的國家的買家看到 <0>{buyerTotal}</0>"
 
 #: src/components/_economy/employee/WorkforceSummary.tsx:202
-msgid "By Company"
-msgstr "透過公司"
+#~ msgid "By Company"
+#~ msgstr "透過公司"
 
 #: src/components/_user/auth/ConnectFromModal.tsx:485
 msgid "By continuing, you agree to our <0>Terms of Service</0>."
@@ -6406,11 +6427,11 @@ msgstr "將軍"
 msgid "Cards"
 msgstr "卡片"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:67
+#: src/components/_economy/manager/ManagerCareButton.tsx:70
 msgid "Care"
 msgstr "照顧"
 
-#: src/components/_economy/employee/employeeStats.tsx:669
+#: src/components/_economy/employee/employeeStats.tsx:688
 msgid "Cared for by manager"
 msgstr "由經理照料"
 
@@ -6489,7 +6510,7 @@ msgid "Challenge"
 msgstr ""
 
 #: src/components/_economy/company/RoomEvent.tsx:102
-#: src/components/_economy/employee/TrainingHistory.tsx:261
+#: src/components/_economy/employee/TrainingHistory.tsx:260
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:121
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:302
 msgid "Chance"
@@ -6513,7 +6534,7 @@ msgid "Chance to hit the target.<0/>Misses cannot crit, and deal half damage."
 msgstr "命中目標的機率。<0/>未命中就無法爆擊，且造成一半傷害。"
 
 #: src/components/_economy/employee/employeeStats.tsx:460
-#: src/components/_economy/employee/employeeStats.tsx:774
+#: src/components/_economy/employee/employeeStats.tsx:793
 msgid "Chance to quit"
 msgstr "辭職機率"
 
@@ -6559,7 +6580,7 @@ msgstr "改變經理薪水"
 msgid "Change nationality"
 msgstr "更改國籍"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:276
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:280
 msgid "Change pay"
 msgstr "改變費用"
 
@@ -6660,7 +6681,7 @@ msgid "Chef's Skillet"
 msgstr "廚師的預設"
 
 #: src/components/_economy/inventory/Inventory.tsx:587
-#: src/components/_user/UserEquipments.tsx:329
+#: src/components/_user/UserEquipments.tsx:335
 #: src/utils/translations.tsx:230
 msgid "Chest"
 msgstr "胸甲"
@@ -6784,8 +6805,8 @@ msgstr "在你的訊息領取 {amount}"
 msgid "Claim +{0}"
 msgstr "領取 +{0}"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:167
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:235
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:179
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:253
 msgid "Claim <0/>"
 msgstr "領取 <0/>"
 
@@ -6879,7 +6900,7 @@ msgstr "氣候"
 msgid "Climber"
 msgstr "爬升"
 
-#: ../__ui/src/components/Modal/Modal.tsx:347
+#: ../__ui/src/components/Modal/Modal.tsx:351
 #: ../__ui/src/components/Window/WindowHeader.tsx:204
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_economy/employee/TeamBuilder.tsx:412
@@ -6941,7 +6962,7 @@ msgid "Cold af"
 msgstr "冷死了"
 
 #: src/components/_economy/manager/ManagerCollectButton.tsx:95
-#: src/components/_political/map/MapMenu.tsx:481
+#: src/components/_political/map/MapMenu.tsx:482
 msgid "Collect"
 msgstr "蒐集"
 
@@ -7044,7 +7065,7 @@ msgstr "公司上限"
 msgid "Companies limit reached"
 msgstr "達到公司上限"
 
-#: src/components/_economy/company/CompanyModal.tsx:128
+#: src/components/_economy/company/CompanyModal.tsx:52
 #: src/components/_other/tour/tuto.frontConfig.tsx:616
 msgid "Company"
 msgstr ""
@@ -7054,8 +7075,8 @@ msgid "Company destroyed!"
 msgstr "公司已摧毀！"
 
 #: src/components/_economy/company/CompanyTags.tsx:63
-#: src/components/_economy/employee/EmployeeModal.tsx:396
-#: src/components/_economy/employee/WorkforceReorganize.tsx:483
+#: src/components/_economy/employee/EmployeeModal.tsx:251
+#: src/components/_economy/employee/WorkforceReorganize.tsx:491
 #: src/components/_economy/manager/ManagerOfferRow.tsx:175
 msgid "Company disabled"
 msgstr "公司已停用"
@@ -7319,7 +7340,7 @@ msgstr "繼續"
 msgid "Continue with Apple"
 msgstr "以 Apple 繼續"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:340
+#: src/components/_economy/employee/TrainingHistory.tsx:339
 #: src/components/_layout/layoutInfos.frontConfig.tsx:50
 #: src/components/_military/battle/BattleDamageBonuses.tsx:182
 #: src/components/_military/mercenaryContract/MercenaryContractTopInfoCard.tsx:88
@@ -7351,7 +7372,7 @@ msgstr "合約失敗"
 msgid "Contract rolled back"
 msgstr "合約已復原"
 
-#: src/components/_military/battle/BattleHeader.tsx:375
+#: src/components/_military/battle/BattleHeader.tsx:393
 #: src/components/_military/battle/BattlesHeader.tsx:42
 #: src/components/_military/battle/BattleSideContractsModal.tsx:47
 #: src/components/_military/battle/LootSummaryRow.tsx:108
@@ -7471,7 +7492,7 @@ msgstr "花費"
 msgid "Cost per point"
 msgstr "每點花費"
 
-#: src/components/_economy/company/CompanyRooms.tsx:859
+#: src/components/_economy/company/CompanyRooms.tsx:784
 #: src/components/_economy/employee/TeamBuilder.tsx:765
 msgid "Could not price the other seats"
 msgstr ""
@@ -7584,12 +7605,11 @@ msgstr "國家錦標賽優勝者"
 msgid "Counts when anyone in the event has it."
 msgstr "計算當事件中的任何一個人有它。"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:316
+#: src/components/_economy/employee/TrainingHistory.tsx:315
 msgid "Coworker"
 msgstr "同事"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:196
-#: src/components/_economy/employee/EmployeeModal.tsx:865
+#: src/components/_economy/employee/EmployeeCoworkers.tsx:33
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:47
 #: src/components/_economy/employee/TrainingCoworkers.tsx:89
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:142
@@ -7670,7 +7690,7 @@ msgstr "創建聯盟 {0}"
 msgid "Create API Token"
 msgstr "創建 API token"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:167
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:157
 msgid "Create auction"
 msgstr "創建競標"
 
@@ -7698,7 +7718,7 @@ msgstr "創建於："
 msgid "Creature of Habit"
 msgstr "習慣成自然"
 
-#: src/components/_economy/employee/employeeTags.tsx:228
+#: src/components/_economy/employee/employeeTags.tsx:242
 msgid "Creeps up every week since hire."
 msgstr "從被雇用開始每周都爬起來。"
 
@@ -7716,7 +7736,7 @@ msgstr "暴擊機率"
 msgid "Crit. damages"
 msgstr "暴擊傷害"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:889
+#: src/components/_economy/employee/employee.frontConfig.tsx:908
 msgid "Critical event outcomes, good or bad, twice as often"
 msgstr "關鍵事件結果，不論好壞，出現多兩倍。"
 
@@ -7805,7 +7825,7 @@ msgstr "客製化用戶名稱字體"
 msgid "Customize"
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:218
+#: src/components/_economy/employee/employeeTags.tsx:232
 msgid "Cut by Negotiation training cards."
 msgstr "由 談判卡 減少。"
 
@@ -7862,20 +7882,20 @@ msgid "Daily Missions Reset"
 msgstr "每日任務重置"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:818
-msgid "Daily output"
-msgstr "每日產出"
+#~ msgid "Daily output"
+#~ msgstr "每日產出"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:565
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:576
 msgid "Daily pay"
 msgstr "每日薪水"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:309
+#: src/components/_economy/employee/WorkforceSummary.tsx:211
 msgid "Daily payroll"
 msgstr "每日薪資單"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:157
-msgid "Daily production"
-msgstr "每日產量"
+#~ msgid "Daily production"
+#~ msgstr "每日產量"
 
 #: src/components/_layout/map.frontConfig.tsx:51
 msgid "Daily revenue"
@@ -7887,7 +7907,6 @@ msgstr "每日獎勵"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:369
 #: src/components/_economy/employee/CandidateCard.tsx:182
-#: src/components/_economy/employee/EmployeeModal.tsx:827
 msgid "Daily wage"
 msgstr "每日薪資"
 
@@ -8152,6 +8171,7 @@ msgstr "防禦"
 msgid "Defend and liberate"
 msgstr "防禦和解放"
 
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:215
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:227
 #: src/components/_military/war/WarComparison.tsx:49
 msgid "Defender"
@@ -8418,7 +8438,7 @@ msgstr "柴油狙擊槍"
 msgid "Diesel Sports Sedan"
 msgstr "柴油運動轎車"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:759
+#: src/components/_economy/employee/WorkforceReorganize.tsx:762
 msgid "Difference"
 msgstr "差異"
 
@@ -8448,11 +8468,12 @@ msgstr "停用公司"
 msgid "Disable Order"
 msgstr "停用命令"
 
-#: src/components/_economy/company/CompanyModal.tsx:57
-#: src/components/_economy/company/CompanyRooms.tsx:245
+#: src/components/_economy/company/CompanyModal.tsx:79
+#: src/components/_economy/company/CompanyQuietCard.tsx:90
+#: src/components/_economy/company/CompanyRooms.tsx:241
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/TeamBuilder.tsx:277
-#: src/components/_economy/employee/WorkforceReorganize.tsx:509
+#: src/components/_economy/employee/WorkforceReorganize.tsx:517
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
 #: src/components/_other/upgrade/Upgrade.tsx:125
 #: src/components/_other/upgrade/UpgradeStatus.tsx:33
@@ -8589,7 +8610,7 @@ msgstr "完成"
 msgid "Dormitories"
 msgstr "宿舍"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:105
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:106
 #: src/components/_economy/employee/training.frontConfig.tsx:211
 #: src/components/_economy/employee/TrainingDrawOdds.tsx:297
 msgid "Double down"
@@ -8835,7 +8856,7 @@ msgstr "經濟優先"
 msgid "Edit"
 msgstr "編輯"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:149
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:123
 msgid "Edit country order"
 msgstr "編輯國家命令"
 
@@ -8859,7 +8880,7 @@ msgstr "編輯成套工具"
 msgid "Edit minister"
 msgstr "編輯部長"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:158
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:127
 msgid "Edit MU order"
 msgstr "編輯軍團命令"
 
@@ -8970,13 +8991,15 @@ msgstr "接受詛咒"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:323
 #: src/components/_economy/employee/CandidateCard.tsx:144
-#: src/components/_economy/employee/EmployeeHeader.tsx:63
-#: src/components/_economy/employee/EmployeeModal.tsx:686
+#: src/components/_economy/employee/EmployeeHeader.tsx:55
+#: src/components/_economy/employee/EmployeeModal.tsx:437
 #: src/components/_economy/employee/EmployeeName.tsx:78
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:292
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:403
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:305
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:447
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:525
 #: src/components/_economy/employee/MoveEmployeeModal.tsx:71
 #: src/components/_economy/employee/TeamBuilder.tsx:110
+#: src/components/_economy/employee/WorkforceTeam.tsx:144
 msgid "Employee"
 msgstr "員工"
 
@@ -9016,19 +9039,17 @@ msgstr "員工已重新命名！"
 #: src/components/_economy/company/CompanyTags.tsx:90
 #: src/components/_economy/company/CompanyTags.tsx:99
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:198
-#: src/components/_economy/employee/employeeStats.tsx:666
+#: src/components/_economy/employee/employeeStats.tsx:685
 #: src/components/_political/country/CountryTaxes.tsx:21
 #: src/components/_political/law/law.frontConfig.tsx:74
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:70
 msgid "Employee tax"
 msgstr "員工稅收"
 
-#: src/components/_economy/company/CompanyModal.tsx:68
-#: src/components/_economy/company/CompanyProduce.tsx:126
+#: src/components/_economy/company/CompanyProduce.tsx:129
 #: src/components/_economy/company/CompanyTags.tsx:72
-#: src/components/_economy/employee/WorkforceReorganize.tsx:472
-#: src/components/_economy/employee/WorkforceSummary.tsx:193
-#: src/components/_economy/employee/WorkforceSummary.tsx:318
+#: src/components/_economy/employee/WorkforceReorganize.tsx:480
+#: src/components/_economy/employee/WorkforceSummary.tsx:220
 #: src/components/_economy/work/WorkChart.tsx:286
 #: src/components/_layout/map.frontConfig.tsx:69
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:268
@@ -9061,7 +9082,7 @@ msgstr "可持有的員工"
 msgid "Employees of active companies."
 msgstr "啟用工廠中的員工"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:370
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:383
 msgid "Employees only age on days they work or train. Nothing yet today, so they stay the same age."
 msgstr "員工只會在有工作或訓練的日子成長。今天甚麼都還沒做，所以會維持原本的年紀。"
 
@@ -9118,7 +9139,7 @@ msgstr "結束這個投票？"
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:131
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:514
-#: src/components/_military/battle/BattleSystem.tsx:468
+#: src/components/_military/battle/BattleSystem.tsx:469
 #: src/components/_military/tournament/TournamentHeader.tsx:77
 #: src/components/_military/war/WarHeader.tsx:63
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -9161,7 +9182,7 @@ msgstr "能量禮物已領取！"
 msgid "Enlist it"
 msgstr "加入名單"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:345
+#: src/components/_economy/employee/WorkforceSummary.tsx:247
 msgid "Enough for"
 msgstr "足夠給"
 
@@ -9264,17 +9285,17 @@ msgstr "估計日收入"
 msgid "Estimated from the upgrades, units, links and pacts running now"
 msgstr ""
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:549
+#: src/components/_economy/employee/WorkforceSummary.tsx:451
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "從員工的運氣值估計，每小時銀行生產。"
 
-#: src/components/_military/battle/BattleSystem.tsx:481
+#: src/components/_military/battle/BattleSystem.tsx:482
 msgid "Estimated minimum time for this side to win the current round if all ticks are won."
 msgstr "預計此方最短贏得此回合所需時間，若贏得所有刻。"
 
 #: src/components/_economy/employee/EmployeeTooltip.tsx:197
-#: src/components/_economy/employee/EstimatedProfit.tsx:94
-#: src/components/_economy/employee/EstimatedProfit.tsx:341
+#: src/components/_economy/employee/EstimatedProfit.tsx:97
+#: src/components/_economy/employee/EstimatedProfit.tsx:349
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:56
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:60
 #: src/components/_economy/work/WorkChart.tsx:248
@@ -9283,6 +9304,7 @@ msgid "Estimated profit"
 msgstr "估計利潤"
 
 #: src/components/_economy/company/CompanyHeader.tsx:36
+#: src/components/_economy/company/CompanyModal.tsx:113
 msgid "Estimated value"
 msgstr "估計價值"
 
@@ -9292,7 +9314,7 @@ msgstr "尤里卡"
 
 #: src/components/_economy/employee/employeeStats.tsx:70
 #: src/components/_economy/employee/employeeStats.tsx:502
-#: src/components/_economy/employee/employeeStats.tsx:671
+#: src/components/_economy/employee/employeeStats.tsx:690
 msgid "Event"
 msgstr "事件"
 
@@ -9324,7 +9346,7 @@ msgstr "每兩分鐘，擁有較多 <0>傷害</0> 的一邊獲得 <1>優勢點</
 
 #. placeholder {0}: contract.productionBonusPercent
 #. placeholder {1}: employeeConfig.skills.managementBonusPercentPerLevel
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:575
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:586
 msgid "Every employee of this company produces <0>{0}</0> more: <1>{1}</1> per Management point, and they have <2/>."
 msgstr "此公司所有員工生產多 <0>{0}</0>：<1>{1}</1> 每管理點，然後他們有 <2/>。"
 
@@ -9375,7 +9397,7 @@ msgstr "所有你曾經領取的任務。"
 msgid "Every nationality and alliance bonus"
 msgstr "所有國籍和聯盟紅利"
 
-#: src/components/_economy/employee/employeeStats.tsx:613
+#: src/components/_economy/employee/employeeStats.tsx:619
 msgid "Every percent that scales what their Production banks, added together."
 msgstr "所有加成生產值的百分比相加。"
 
@@ -9479,11 +9501,11 @@ msgstr "預期薪資"
 msgid "Expects"
 msgstr "預期"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:807
+#: src/components/_economy/employee/employee.frontConfig.tsx:826
 msgid "Expects <0>x{greedyMultiplier}</0> the market pay"
 msgstr "預期為市場薪資 <0>x{greedyMultiplier}</0>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:818
+#: src/components/_economy/employee/employee.frontConfig.tsx:837
 msgid "Expects <0>x{modestMultiplier}</0> the market pay"
 msgstr "預期為市場薪資 <0>x{modestMultiplier}</0>"
 
@@ -9544,7 +9566,7 @@ msgstr "漏洞帳號會被永久禁止存取，而代打之帳號則會收到暫
 msgid "Exploiting or ignoring bugs for personal gain is forbidden. All players are expected to report any discovered bugs and avoid taking advantage of them."
 msgstr "為個人利益透過鑽漏洞或忽略漏洞是被禁止的。所有玩家被預期會回報任何被發現的漏洞並避免利用它們。"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:187
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:191
 msgid "Extra production for every employee of this company."
 msgstr "額外生產給此公司的所有員工"
 
@@ -9721,7 +9743,7 @@ msgstr "為自己的國家戰鬥給予 +{patrioticBonusPercent}% 傷害。不包
 msgid "File it away"
 msgstr "先記起來"
 
-#: src/components/_economy/company/CompanyProduce.tsx:109
+#: src/components/_economy/company/CompanyProduce.tsx:112
 msgid "Filled by work, employees and the automated engine. Only the owner spends it to produce items."
 msgstr "由工作、員工、還有自動化生產填滿。只有擁有者可以花費來生產物品。"
 
@@ -9765,7 +9787,7 @@ msgstr "資助 <0/> 的反抗"
 msgid "Find a better horoscope"
 msgstr "找一個更好的星座運勢"
 
-#: src/components/_economy/manager/MyJobSection.tsx:63
+#: src/components/_economy/manager/MyJobSection.tsx:83
 msgid "Find a job"
 msgstr "找個工作"
 
@@ -9825,8 +9847,8 @@ msgstr "完成任務會獲得經驗。領取它們。"
 msgid "Finished: your reward is waiting"
 msgstr "完成：獎勵正在等著你。"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:428
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:294
+#: src/components/_economy/employee/EmployeeMenu.tsx:131
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:298
 #: src/components/_political/government/Government.tsx:236
 #: src/components/_political/government/Ministers.tsx:147
 msgid "Fire"
@@ -9854,7 +9876,7 @@ msgstr "開除政府成員"
 msgid "Fire minister"
 msgstr "開除部長"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:299
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:303
 msgid "Fire your manager?"
 msgstr "開除你的經理？"
 
@@ -9936,7 +9958,7 @@ msgstr "字體已更新"
 msgid "for"
 msgstr "為"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:117
+#: src/components/_economy/manager/ManagerCareButton.tsx:120
 msgid "for {durationHours}h. One pick per day, boosts stack."
 msgstr "持續 {durationHours}小時。每日可選一次，加速可疊加。"
 
@@ -10055,7 +10077,7 @@ msgstr "從聯盟分配的世界發展度"
 msgid "From the development of the regions held"
 msgstr "從擁有地區的發展度"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:368
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:381
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:114
 msgid "Frozen"
 msgstr "冰凍的"
@@ -10128,7 +10150,7 @@ msgstr "獲得"
 msgid "Gain XP by finishing missions."
 msgstr "透過完成任務來獲得經驗。"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:301
+#: src/components/_economy/employee/TrainingHistory.tsx:300
 msgid "Gained"
 msgstr "已獲得"
 
@@ -10379,11 +10401,11 @@ msgstr "抽獎"
 msgid "Giveaways and polls"
 msgstr "抽獎和投票"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:931
+#: src/components/_economy/employee/employee.frontConfig.tsx:950
 msgid "Given at 00:00 UTC to whoever works beside them then, and kept until the next reset, even if someone changes company."
 msgstr "在 00:00 UTC 時給予任何在他旁邊工作的人，然後保留到下次重置，就算有人更改了公司。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:970
+#: src/components/_economy/employee/employee.frontConfig.tsx:989
 msgid "Gives coworkers <0>{trainerSessions}</0> extra training sessions a day, shared between them"
 msgstr "每天給予同事 <0>{trainerSessions}</0> 額外訓練額度，共享的。"
 
@@ -10396,7 +10418,7 @@ msgid "Globe view isn't supported on this device"
 msgstr "球體模式在此裝置不支援"
 
 #: src/components/_economy/inventory/Inventory.tsx:588
-#: src/components/_user/UserEquipments.tsx:395
+#: src/components/_user/UserEquipments.tsx:401
 #: src/utils/translations.tsx:248
 msgid "Gloves"
 msgstr "手套"
@@ -10447,7 +10469,7 @@ msgstr ""
 msgid "Gold MU League Champion"
 msgstr "黃金級軍團聯盟冠軍"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:196
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:202
 msgid "Gone"
 msgstr "已離開"
 
@@ -10729,12 +10751,13 @@ msgstr "撐下去"
 #: src/components/_economy/company/CompanyTags.tsx:105
 #: src/components/_economy/employee/CandidateCard.tsx:165
 #: src/components/_economy/employee/employee.frontConfig.tsx:142
+#: src/components/_economy/employee/EmployeeProfile.tsx:138
 #: src/components/_economy/employee/employeeStats.tsx:483
 #: src/components/_economy/employee/employeeStats.tsx:521
-#: src/components/_economy/employee/employeeStats.tsx:880
+#: src/components/_economy/employee/employeeStats.tsx:914
 #: src/components/_economy/employee/EmployeeTooltip.tsx:114
 #: src/components/_economy/employee/TrainingCard.tsx:89
-#: src/components/_economy/employee/WorkforceSummary.tsx:223
+#: src/components/_economy/employee/WorkforceTeam.tsx:73
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:151
 msgid "Happiness"
 msgstr "快樂值"
@@ -10882,7 +10905,7 @@ msgid "Heavy Ammo"
 msgstr "重型子彈"
 
 #: src/components/_economy/inventory/Inventory.tsx:586
-#: src/components/_user/UserEquipments.tsx:309
+#: src/components/_user/UserEquipments.tsx:315
 #: src/utils/translations.tsx:221
 msgid "Helmet"
 msgstr "頭盔"
@@ -10953,7 +10976,7 @@ msgid "Hire {name}"
 msgstr "雇用 {name}"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:345
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:158
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:162
 msgid "Hire a manager"
 msgstr "雇用經理"
 
@@ -10973,7 +10996,11 @@ msgstr "雇用另一個員工！"
 msgid "Hire your first employee!"
 msgstr "雇用你的第一個員工！"
 
-#: src/components/_economy/employee/employeeTags.tsx:288
+#: src/components/_economy/employee/EmployeeProfile.tsx:82
+msgid "Hired"
+msgstr ""
+
+#: src/components/_economy/employee/employeeTags.tsx:302
 msgid "hired {hiredDaysAgo}d ago"
 msgstr "{hiredDaysAgo}天前雇用"
 
@@ -10997,12 +11024,12 @@ msgstr "雇用於7天前或以上，有快樂值 {mood} 或更多。"
 msgid "Hiring an employee costs <0>{hireEnergyCost}</0> and no money. New candidates show up every day."
 msgstr "雇用一個員工花費 <0>{hireEnergyCost}</0> 但不花錢。每天會出現新的候選人。"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:873
+#: src/components/_economy/employee/EmployeeModal.tsx:518
 #: src/components/_military/battle/BattlesHeader.tsx:30
 msgid "History"
 msgstr "歷史"
 
-#: src/components/_military/battle/LastHits.tsx:298
+#: src/components/_military/battle/LastHits.tsx:302
 #: src/components/_user/mission/mission.frontConfig.tsx:168
 msgid "Hit"
 msgstr "攻擊"
@@ -11082,7 +11109,7 @@ msgstr "護蹄靴"
 msgid "Hoof Gloves"
 msgstr "護手套"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:559
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:570
 msgid "Hourly pay"
 msgstr "時薪"
 
@@ -11110,7 +11137,7 @@ msgstr "你看到這個訊息幾次了？"
 msgid "How many training sessions they can take."
 msgstr "他們可以取得多少訓練次數。"
 
-#: src/components/_economy/employee/employeeTags.tsx:193
+#: src/components/_economy/employee/employeeTags.tsx:207
 msgid "How much more or less than the market rate they ask for the same stats. It sets the wage they are paid."
 msgstr "要求比市場中同數值人的薪水高或低多少。這會決定他們的薪水。"
 
@@ -11241,6 +11268,10 @@ msgstr "即興創作者"
 msgid "In a Military Unit, ask your mates for help every {helpCooldownHours}h: each help gives you <0>{healthPerHelp}</0>."
 msgstr "在軍團中，每 {helpCooldownHours} 小時可要求同伴幫助：每個幫主給予你 <0>{healthPerHelp}</0>。"
 
+#: src/components/_economy/employee/WorkforceTeam.tsx:347
+msgid "In disabled companies"
+msgstr ""
+
 #: src/components/_military/battle/MyBattlesRecapCard.tsx:106
 msgid "In line for"
 msgstr "即將得到"
@@ -11249,11 +11280,11 @@ msgstr "即將得到"
 msgid "In progress"
 msgstr "進行中"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:246
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:250
 msgid "inactive"
 msgstr "未啟用"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:238
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:242
 #: src/components/_political/party/PartyCongressListModal.tsx:135
 #: src/components/_political/party/PartyMembers.tsx:227
 #: src/components/_user/apiToken/ApiTokenList.tsx:175
@@ -11598,7 +11629,7 @@ msgstr "它的國家付總部油"
 msgid "Its damage counts for no country"
 msgstr "它的傷害不計算給任何國家"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:485
+#: src/components/_economy/employee/WorkforceReorganize.tsx:493
 msgid "Its employees are paused until it is enabled again."
 msgstr "它的員工被停止執刀重新啟用。"
 
@@ -11623,8 +11654,8 @@ msgid "Jinx"
 msgstr "搗蛋鬼"
 
 #: src/components/_economy/manager/MyJobSection.tsx:47
-msgid "Job"
-msgstr "工作"
+#~ msgid "Job"
+#~ msgstr "工作"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:493
 msgid "Job market"
@@ -11971,7 +12002,7 @@ msgstr "刀具保護套"
 msgid "Knitted Long Johns"
 msgstr "針織保暖長褲"
 
-#: src/components/_user/UserEquipments.tsx:293
+#: src/components/_user/UserEquipments.tsx:299
 msgid "Knives do not accept ammo"
 msgstr "小刀不使用子彈"
 
@@ -12037,8 +12068,8 @@ msgid "Last used:"
 msgstr "最近使用："
 
 #: src/components/_economy/employee/EmployeeModal.tsx:168
-msgid "Last works"
-msgstr "最近工作"
+#~ msgid "Last works"
+#~ msgstr "最近工作"
 
 #: src/components/_economy/employee/employee.traitMeta.ts:126
 msgid "Late Bloomer"
@@ -12219,7 +12250,7 @@ msgstr "已離開"
 msgid "Left the MU"
 msgstr "已離開軍團"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:95
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:93
 msgid "Left to decide: {picked}"
 msgstr "需決定：{picked}"
 
@@ -12691,17 +12722,18 @@ msgstr "中將"
 
 #: src/components/_economy/employee/CandidateCard.tsx:160
 #: src/components/_economy/employee/employee.frontConfig.tsx:148
+#: src/components/_economy/employee/EmployeeProfile.tsx:130
 #: src/components/_economy/employee/employeeStats.tsx:369
 #: src/components/_economy/employee/TrainingCard.tsx:88
 #: src/components/_economy/employee/TrainingCard.tsx:651
 msgid "Luck"
 msgstr "運氣值"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:129
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:138
 msgid "Luck found {count} toolboxes. Click to claim them."
 msgstr "透過運氣值找到了 {count} 工具箱。點擊以領取。"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:131
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:140
 msgid "Luck found a toolbox. Click to claim it."
 msgstr "透過運氣值找到了工具箱。點擊以領取。"
 
@@ -12768,15 +12800,14 @@ msgstr "管理訂閱"
 msgid "Management"
 msgstr "管理"
 
-#: src/components/_economy/company/CompanyModal.tsx:87
 #: src/components/_economy/employee/employeeStats.tsx:514
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:316
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:540
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:320
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:551
 #: src/pages/company/[companyId]/index.tsx:68
 msgid "Manager"
 msgstr "經理"
 
-#: src/components/_economy/employee/employeeStats.tsx:807
+#: src/components/_economy/employee/employeeStats.tsx:826
 msgid "Manager care"
 msgstr "經理照顧"
 
@@ -12803,7 +12834,7 @@ msgid "Manager resigned"
 msgstr "經理已辭職"
 
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:209
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:476
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:487
 #: src/components/_political/country/CountryTaxes.tsx:27
 #: src/components/_political/law/law.frontConfig.tsx:75
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:74
@@ -12814,15 +12845,15 @@ msgstr "經理稅率"
 msgid "Manager Tax"
 msgstr "經理稅率"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:417
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:428
 msgid "Manager wanted"
 msgstr "經理要求"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:323
+#: src/components/_economy/employee/WorkforceSummary.tsx:225
 msgid "Managers"
 msgstr "經理"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:107
+#: src/components/_economy/employee/EstimatedProfit.tsx:110
 msgid "Manufactured goods are valued minus the raws they use. Below zero, selling the raws would earn more."
 msgstr "製造的物資價值比原料還低。低於0的話，出售原料可賺更多。"
 
@@ -12956,7 +12987,7 @@ msgstr "已達到等級上限"
 msgid "Max level reached!"
 msgstr "已達到等級上限！"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:323
+#: src/components/_economy/employee/TrainingHistory.tsx:322
 msgid "Max potential"
 msgstr "最高潛力"
 
@@ -12970,7 +13001,6 @@ msgid "Max rarity"
 msgstr "最高稀有度"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:468
-#: src/components/_economy/employee/EmployeeModal.tsx:402
 msgid "Maxed"
 msgstr "已達最高"
 
@@ -13120,8 +13150,8 @@ msgstr "成員身分已暫停"
 msgid "Memorandum"
 msgstr "備忘錄"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:503
-#: src/components/_economy/employee/employee.frontConfig.tsx:531
+#: src/components/_economy/employee/employee.frontConfig.tsx:522
+#: src/components/_economy/employee/employee.frontConfig.tsx:550
 msgid "Men only."
 msgstr "僅限男性。"
 
@@ -13414,8 +13444,8 @@ msgstr "仇男者"
 msgid "Misogynist"
 msgstr "仇女者"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:126
-#: src/components/_economy/employee/TrainingHistory.tsx:265
+#: src/components/_economy/employee/TrainingHistory.tsx:125
+#: src/components/_economy/employee/TrainingHistory.tsx:264
 msgid "Missed"
 msgstr "錯過了"
 
@@ -13424,7 +13454,7 @@ msgstr "錯過了"
 msgid "Missed, {chance}% chance"
 msgstr "錯過了，{chance}% 機率"
 
-#: src/components/_economy/inventory/ItemRecipe.tsx:68
+#: src/components/_economy/inventory/ItemRecipe.tsx:78
 msgid "Missing <0>{missing}</0> to produce"
 msgstr "缺少 <0>{missing}</0> 以生產"
 
@@ -13524,7 +13554,7 @@ msgstr "士氣增益"
 msgid "Morale from 0 to 100, neutral at {neutral}."
 msgstr "士氣從 0 到 100，中立於 {neutral}。"
 
-#: src/components/_economy/employee/employeeStats.tsx:881
+#: src/components/_economy/employee/employeeStats.tsx:915
 msgid "Morale is set live by traits and conditions."
 msgstr "士氣是動態由特質和狀態決定的。"
 
@@ -13593,8 +13623,8 @@ msgid "Motions"
 msgstr "提案"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:414
-#: src/components/_economy/employee/EmployeeModal.tsx:421
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:285
+#: src/components/_economy/employee/EmployeeMenu.tsx:98
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:289
 msgid "Move"
 msgstr "移動"
 
@@ -13658,7 +13688,7 @@ msgstr "移動你的經理？"
 msgid "Moved"
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:667
+#: src/components/_economy/employee/employeeStats.tsx:686
 msgid "Moved recently"
 msgstr "最近移動"
 
@@ -13805,7 +13835,8 @@ msgstr "我的政黨列表"
 msgid "My tier {0}"
 msgstr "我的級別 {0}"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:177
+#: src/components/_economy/company/CompaniesActions.tsx:119
+#: src/components/_economy/employee/WorkforceSummary.tsx:116
 msgid "My workforce"
 msgstr "我的勞動力"
 
@@ -13915,7 +13946,7 @@ msgstr "負傭兵名聲"
 msgid "Negotiate: mixed grapes"
 msgstr "談判：混釀葡萄酒"
 
-#: src/components/_economy/employee/employeeTags.tsx:217
+#: src/components/_economy/employee/employeeTags.tsx:231
 #: src/components/_economy/employee/training.frontConfig.tsx:166
 msgid "Negotiation"
 msgstr "談判"
@@ -13996,7 +14027,7 @@ msgstr "貓咪坦克"
 msgid "Nemesis"
 msgstr "剋星"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:329
+#: src/components/_economy/employee/TrainingHistory.tsx:328
 msgid "Never Common"
 msgstr "永不普通"
 
@@ -14220,7 +14251,7 @@ msgstr "下一個"
 msgid "Next event ({nextCount} left)"
 msgstr "下個事件（剩餘 {nextCount}）"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:328
+#: src/components/_economy/employee/TrainingHistory.tsx:327
 msgid "Next hand"
 msgstr "下次手牌"
 
@@ -14265,7 +14296,7 @@ msgstr "下刻"
 msgid "Next tier {currentTier}"
 msgstr "下個級別 {currentTier}"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:452
+#: src/components/_economy/employee/EmployeeModal.tsx:272
 msgid "Next to train"
 msgstr "下個訓練"
 
@@ -14355,6 +14386,10 @@ msgstr ""
 msgid "No candidates"
 msgstr "沒有候選人"
 
+#: src/components/_economy/employee/TrainingHistory.tsx:434
+msgid "No cards recorded"
+msgstr ""
+
 #: src/components/_economy/employee/employeeStats.tsx:456
 msgid "No change"
 msgstr "沒有更改"
@@ -14396,8 +14431,8 @@ msgid "No damages ranking yet."
 msgstr "還沒有傷害排名。"
 
 #: src/components/_economy/employee/EmployeeSpecializations.tsx:59
-msgid "No days worked yet"
-msgstr "尚未工作一天"
+#~ msgid "No days worked yet"
+#~ msgstr "尚未工作一天"
 
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:421
 msgid "No defensive pact"
@@ -14411,8 +14446,8 @@ msgstr "尚無捐款"
 msgid "No effect"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:774
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:296
+#: src/components/_economy/employee/EmployeeTraitList.tsx:76
 msgid "No effect now"
 msgstr "現在沒有效果"
 
@@ -14424,8 +14459,8 @@ msgstr "沒有效果"
 msgid "No emotes found"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:459
-#: src/components/_economy/employee/WorkforceReorganize.tsx:556
+#: src/components/_economy/employee/EmployeeList.tsx:471
+#: src/components/_economy/employee/WorkforceReorganize.tsx:564
 msgid "No employees"
 msgstr "沒有員工"
 
@@ -14457,7 +14492,7 @@ msgstr "沒有葡萄"
 msgid "No ground ranking yet."
 msgstr "還沒有優勢點排名。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:605
+#: src/components/_economy/employee/employee.frontConfig.tsx:624
 msgid "No Happiness loss when storage is full"
 msgstr "當倉庫滿了的時候不會有快樂值損失"
 
@@ -14500,7 +14535,7 @@ msgstr "不再 <0/>"
 msgid "No longer on the roster."
 msgstr "不再在名冊上。"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:145
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:149
 msgid "No manager"
 msgstr ""
 
@@ -14698,6 +14733,10 @@ msgstr "尚未有造型"
 msgid "No State Army expense yet"
 msgstr "尚未有國軍支出"
 
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:45
+msgid "No story yet"
+msgstr ""
+
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:355
 msgid "No sworn enemy"
 msgstr "沒有宿敵"
@@ -14711,6 +14750,7 @@ msgid "No tier yet"
 msgstr "還沒有級別"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:246
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:233
 msgid "No tool"
 msgstr ""
 
@@ -14728,7 +14768,7 @@ msgid "No trading orders"
 msgstr "沒有交易訂單"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:395
-#: src/components/_economy/employee/EmployeeModal.tsx:803
+#: src/components/_economy/employee/EmployeeTraitList.tsx:38
 msgid "No traits"
 msgstr "沒有特質"
 
@@ -14893,7 +14933,7 @@ msgstr "未啟用"
 msgid "Not all forms of helping are treated as boosting or exploiting; the intent will be assessed in line with the list provided above."
 msgstr "不是所有形式的幫助會被以代打或鑽漏洞對帶；意圖會被以上面提供之列表評估。"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:215
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:219
 msgid "Not applied while they are away"
 msgstr "未採用當他們不在"
 
@@ -14913,7 +14953,7 @@ msgstr "不錯！"
 msgid "Not built"
 msgstr ""
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:240
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:244
 msgid "Not connected for days: no bonus and no pay until they return."
 msgstr "幾天沒有連線：沒有紅利和薪水直到他們回來。"
 
@@ -14976,13 +15016,17 @@ msgstr "這小時未付款"
 msgid "Not started"
 msgstr "尚未開始"
 
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:286
+msgid "Not usable here"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeTooltip.tsx:250
 msgid "not usable in this company"
 msgstr "在這個公司無法使用"
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:261
-msgid "Not usable in this company"
-msgstr "在這個公司無法使用"
+#~ msgid "Not usable in this company"
+#~ msgstr "在這個公司無法使用"
 
 #: src/components/_economy/company/CompanyTags.tsx:75
 msgid "Not working"
@@ -15021,8 +15065,8 @@ msgstr "現在沒有東西，但下次的手牌不會是普通。"
 msgid "Nothing to answer"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:408
-#: src/components/_economy/employee/employee.frontConfig.tsx:426
+#: src/components/_economy/employee/employee.frontConfig.tsx:427
+#: src/components/_economy/employee/employee.frontConfig.tsx:445
 msgid "Nothing while alone."
 msgstr "單獨時沒有東西。"
 
@@ -15172,12 +15216,12 @@ msgstr "為絞鍊上油"
 msgid "Oil upkeep"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:319
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:332
 #: src/components/_other/tour/TutorialStep.tsx:654
 msgid "OK"
 msgstr "OK"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:501
+#: src/components/_economy/employee/EmployeeModal.tsx:311
 msgid "OK, remove them"
 msgstr "OK，移除它"
 
@@ -15318,7 +15362,7 @@ msgstr ""
 msgid "Only citizens of <0/> can vote."
 msgstr "只有 <0/> 的公民可以投票"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:475
+#: src/components/_economy/employee/employee.frontConfig.tsx:494
 #: src/components/_economy/employee/EmployeeTraitArg.tsx:121
 msgid "Only ever from an office romance."
 msgstr "只有曾經從辦公室戀情來"
@@ -15336,7 +15380,7 @@ msgstr "只有完整狀態的物品可以被交易"
 msgid "Only MU owners and commanders can register the unit"
 msgstr "只有軍團擁有者及指揮官可以參與組織"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:962
+#: src/components/_economy/employee/employee.frontConfig.tsx:981
 msgid "Only on days they work. Refills at 00:00 UTC."
 msgstr "只有在有工作的日子。在 00:00 UTC 重新填滿。"
 
@@ -15563,11 +15607,11 @@ msgid "Order the tool put back together"
 msgstr "要工具組回"
 
 #: src/components/_military/battle/ActiveBattlesList.tsx:87
-#: src/components/_military/battle/BattleCountrySide.tsx:133
+#: src/components/_military/battle/BattleCountrySide.tsx:129
 msgid "Orders"
 msgstr "命令"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:203
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:235
 msgid "Orders & actions"
 msgstr "命令＆競標"
 
@@ -15584,6 +15628,10 @@ msgstr "<0/> 的命令"
 #: src/components/_political/govType/govType.frontConfig.tsx:304
 msgid "Orders on allies' and pact partners' battles cost {0}"
 msgstr "在同盟或合約夥伴戰鬥的命令花費 {0}"
+
+#: src/components/_economy/employee/WorkforceSummary.tsx:55
+msgid "Organize"
+msgstr ""
 
 #: src/components/_political/map/MapMenu.tsx:280
 msgid "Origin"
@@ -15617,6 +15665,14 @@ msgstr "沒有血量值了？"
 #: src/components/_political/partyMotion/PartyMotion.tsx:98
 msgid "Outcome"
 msgstr "結果"
+
+#: src/components/_economy/employee/WorkforceTeam.tsx:67
+msgid "Output"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:116
+msgid "Output /day"
+msgstr ""
 
 #: src/components/_military/damageRanking/DamageRankingSides.tsx:182
 msgid "Overall"
@@ -15727,7 +15783,7 @@ msgid "Paint whole kit"
 msgstr "上色整個成套工具"
 
 #: src/components/_economy/inventory/Inventory.tsx:589
-#: src/components/_user/UserEquipments.tsx:351
+#: src/components/_user/UserEquipments.tsx:357
 #: src/utils/translations.tsx:257
 msgid "Pants"
 msgstr "褲子"
@@ -15919,9 +15975,9 @@ msgstr "愛國的"
 msgid "Patriotic bonus {0} → {1}"
 msgstr "愛國紅利 {0} → {1}"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:493
-#: src/components/_economy/employee/WorkforceReorganize.tsx:496
-#: src/components/_economy/employee/WorkforceReorganize.tsx:502
+#: src/components/_economy/employee/WorkforceReorganize.tsx:501
+#: src/components/_economy/employee/WorkforceReorganize.tsx:504
+#: src/components/_economy/employee/WorkforceReorganize.tsx:510
 #: src/components/_other/tour/TutorialGuidesList.tsx:52
 msgid "Paused"
 msgstr "暫停"
@@ -15940,7 +15996,7 @@ msgstr "已暫停：沒人管理這裡"
 msgid "Paused: nobody works, ages or trains here"
 msgstr "已暫停：沒有人在這裡工作、成長、訓練"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:485
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:496
 #: src/components/_economy/manager/ManagerOfferRow.tsx:147
 msgid "Pay"
 msgstr "薪水"
@@ -15951,7 +16007,7 @@ msgstr "薪水"
 msgid "Pay cut"
 msgstr "薪水減少"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:258
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:262
 msgid "pay cut pending"
 msgstr "待決的薪水減少"
 
@@ -15983,8 +16039,8 @@ msgstr "為課程付款"
 msgid "Pay less to make a profit"
 msgstr "付更少以獲利"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:311
-#: src/components/_economy/employee/TrainingHistory.tsx:337
+#: src/components/_economy/employee/TrainingHistory.tsx:310
+#: src/components/_economy/employee/TrainingHistory.tsx:336
 msgid "Pay multiplier"
 msgstr "薪資乘數"
 
@@ -16014,12 +16070,12 @@ msgstr "付款成功！謝謝支持遊戲 <3"
 msgid "Payout"
 msgstr "總傭金"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:157
-#: src/components/_economy/employee/EstimatedProfit.tsx:359
+#: src/components/_economy/employee/EstimatedProfit.tsx:160
+#: src/components/_economy/employee/EstimatedProfit.tsx:367
 msgid "Payroll"
 msgstr "薪資單"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:510
+#: src/components/_economy/employee/WorkforceSummary.tsx:412
 msgid "Payroll of all your companies, employees and managers, divided by the production it banks."
 msgstr "你所有公司、員工、和經理的薪資單，由存入的生產分開。"
 
@@ -16074,7 +16130,7 @@ msgstr "每天"
 msgid "per day to <0/>."
 msgstr "每天以 <0/>。"
 
-#: src/components/_economy/company/CompanyProduce.tsx:134
+#: src/components/_economy/company/CompanyProduce.tsx:137
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:128
 #: src/components/_political/region/ResistanceBar.tsx:78
 msgid "Per hour"
@@ -16096,7 +16152,7 @@ msgstr "每個任務"
 msgid "Per pact"
 msgstr "每份合約"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:204
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:208
 msgid "Per point"
 msgstr "每點"
 
@@ -16116,7 +16172,7 @@ msgstr "永久"
 msgid "Permanently dissolve the alliance."
 msgstr "永久瓦解聯盟。"
 
-#: src/components/_economy/employee/employeeStats.tsx:674
+#: src/components/_economy/employee/employeeStats.tsx:693
 msgid "Personal morale"
 msgstr "個人士氣"
 
@@ -16156,7 +16212,7 @@ msgstr ""
 msgid "Pick {cardTitle}"
 msgstr "選擇 {cardTitle}"
 
-#: src/components/_economy/employee/EmployeeList.tsx:376
+#: src/components/_economy/employee/EmployeeList.tsx:384
 #: src/components/_economy/employee/RecruitModal.tsx:322
 msgid "Pick a candidate"
 msgstr "選擇一個候選人"
@@ -16170,7 +16226,7 @@ msgstr "選擇一個候選人！"
 #: src/components/_economy/company/CompanyRoom.tsx:267
 #: src/components/_economy/company/CompanyRoomPanels.tsx:464
 #: src/components/_economy/company/RoomTraining.tsx:538
-#: src/components/_economy/employee/EmployeeModal.tsx:398
+#: src/components/_economy/employee/EmployeeModal.tsx:253
 #: src/components/_economy/employee/TrainingDraftModal.tsx:788
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Pick a card"
@@ -16218,7 +16274,7 @@ msgstr "選擇一個，其他的則會失去。"
 msgid "Pick up to {maxItemsPerListing} weapons or equipment in perfect condition to put on sale."
 msgstr "選擇最多 {maxItemsPerListing} 完整狀態的武器或裝備來銷售。"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:372
+#: src/components/_economy/employee/TrainingHistory.tsx:371
 msgid "Picked"
 msgstr "已選擇"
 
@@ -16307,7 +16363,7 @@ msgstr "玩家可以分享IP地址如果已被註冊為一個 \"家庭群組\"�
 msgid "Players currently in this region."
 msgstr "現在在這個區域的玩家。"
 
-#: src/components/_military/battle/BattleHeader.tsx:281
+#: src/components/_military/battle/BattleHeader.tsx:246
 msgid "Players watching this battle right now (refreshes every 30 seconds)."
 msgstr "正在觀看這場戰鬥的玩家（每30秒刷新）"
 
@@ -16688,7 +16744,7 @@ msgstr "隱私權"
 msgid "Private"
 msgstr "列兵"
 
-#: src/components/_military/battle/LastHits.tsx:355
+#: src/components/_military/battle/LastHits.tsx:359
 #: src/components/_military/damageRanking/DamageRankingList.tsx:111
 #: src/components/_military/damageRanking/DamageRankingList.tsx:121
 msgid "Private Mercenaries"
@@ -16723,7 +16779,7 @@ msgstr "僅限專家"
 msgid "Probability of landing a critical hit"
 msgstr "造成暴擊的機率"
 
-#: src/components/_economy/company/ProduceButton.tsx:88
+#: src/components/_economy/company/ProduceButton.tsx:91
 #: src/components/_economy/company/StockButton.tsx:65
 #: src/components/_user/mission/mission.frontConfig.tsx:731
 msgid "Produce"
@@ -16752,13 +16808,13 @@ msgstr "生產物品已更改！"
 #: src/components/_economy/company/CompanyTags.tsx:68
 #: src/components/_economy/employee/CandidateCard.tsx:155
 #: src/components/_economy/employee/employee.frontConfig.tsx:131
-#: src/components/_economy/employee/EmployeeModal.tsx:857
+#: src/components/_economy/employee/EmployeeHistory.tsx:22
+#: src/components/_economy/employee/EmployeeProfile.tsx:98
 #: src/components/_economy/employee/employeeStats.tsx:247
 #: src/components/_economy/employee/employeeStats.tsx:264
 #: src/components/_economy/employee/employeeStats.tsx:455
-#: src/components/_economy/employee/employeeStats.tsx:765
+#: src/components/_economy/employee/employeeStats.tsx:784
 #: src/components/_economy/employee/TrainingCard.tsx:87
-#: src/components/_economy/employee/WorkforceSummary.tsx:209
 #: src/components/_economy/strategicResource/StrategicResourceEffect.tsx:51
 #: src/components/_economy/work/WorkChart.tsx:266
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:193
@@ -16777,10 +16833,10 @@ msgid "Production at 100"
 msgstr "生產值在 100"
 
 #: src/components/_economy/company/CompanyProductionBonusTag.tsx:46
-#: src/components/_economy/employee/employeeStats.tsx:611
+#: src/components/_economy/employee/employeeStats.tsx:617
 #: src/components/_economy/employee/EmployeeTooltip.tsx:129
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:185
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:568
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:189
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:579
 msgid "Production bonus"
 msgstr "生產值加成"
 
@@ -16801,12 +16857,12 @@ msgstr "可持有的生產點數"
 msgid "Production points made per day at the current rate, bonuses included."
 msgstr "現在速率下每小時產生的生產點數，包含紅利。"
 
-#: src/components/_economy/company/CompanyProduce.tsx:107
+#: src/components/_economy/company/CompanyProduce.tsx:110
 msgid "Production storage"
 msgstr "生產儲存室"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:142
-#: src/components/_economy/employee/EstimatedProfit.tsx:354
+#: src/components/_economy/employee/EstimatedProfit.tsx:145
+#: src/components/_economy/employee/EstimatedProfit.tsx:362
 #: src/components/_economy/work/WorkList.tsx:49
 msgid "Production value"
 msgstr "生產價值"
@@ -16835,9 +16891,9 @@ msgstr "僅限專家（名聲 5 以上）"
 msgid "Profile"
 msgstr "個人檔案"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:168
-#: src/components/_economy/employee/EstimatedProfit.tsx:369
-#: src/components/_economy/employee/WorkforceSummary.tsx:216
+#: src/components/_economy/employee/EstimatedProfit.tsx:171
+#: src/components/_economy/employee/EstimatedProfit.tsx:377
+#: src/components/_economy/employee/WorkforceTeam.tsx:86
 #: src/components/_economy/work/WorkList.tsx:75
 msgid "Profit"
 msgstr "利潤"
@@ -17030,7 +17086,7 @@ msgstr "還是精華"
 msgid "Quit"
 msgstr "辭職"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:854
+#: src/components/_economy/employee/employee.frontConfig.tsx:873
 msgid "Quits below <0>{flightRiskQuitThreshold}</0> happiness instead of {quitThreshold}"
 msgstr "在低於 <0>{flightRiskQuitThreshold}</0> 快樂值時離職而不是 {quitThreshold}"
 
@@ -17066,7 +17122,7 @@ msgstr "隨機特質， +2 到隨機能力值"
 msgid "Rank"
 msgstr "排名"
 
-#: src/components/_military/battle/BattleHeader.tsx:362
+#: src/components/_military/battle/BattleHeader.tsx:380
 msgid "Ranking"
 msgstr "排名"
 
@@ -17119,7 +17175,7 @@ msgstr "稀有+ 訓練卡片"
 msgid "Rarities"
 msgstr "稀有度"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:367
+#: src/components/_economy/employee/TrainingHistory.tsx:366
 msgid "Rarity"
 msgstr "稀有度"
 
@@ -17349,7 +17405,7 @@ msgstr "徵召兵"
 
 #: src/components/_economy/company/CompanyRoom.tsx:422
 #: src/components/_economy/company/RoomRecruiting.tsx:134
-#: src/components/_economy/employee/EmployeeList.tsx:379
+#: src/components/_economy/employee/EmployeeList.tsx:387
 #: src/components/_economy/employee/RecruitModal.tsx:351
 #: src/components/_economy/employee/RecruitModal.tsx:500
 msgctxt "verb: hire employees"
@@ -17432,7 +17488,7 @@ msgstr "已設定推薦人"
 msgid "Referrer username"
 msgstr "推薦人用戶名稱"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:975
+#: src/components/_economy/employee/employee.frontConfig.tsx:994
 msgid "Refills at 00:00 UTC."
 msgstr "在 00:00 UTC 重新填滿。"
 
@@ -17498,7 +17554,7 @@ msgstr "地區"
 msgid "Region transfer"
 msgstr "地區轉交"
 
-#: src/components/_economy/employee/employeeStats.tsx:668
+#: src/components/_economy/employee/employeeStats.tsx:687
 msgid "Region under attack"
 msgstr "地區受到攻擊"
 
@@ -17689,7 +17745,7 @@ msgstr "移除一位不活躍的國會議員"
 msgid "Remove announcement"
 msgstr "移除公告"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:177
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:171
 msgid "Remove bounty"
 msgstr "移除賞金"
 
@@ -17739,7 +17795,7 @@ msgstr ""
 msgid "Remove vote"
 msgstr "移除投票"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:306
+#: src/components/_economy/employee/TrainingHistory.tsx:305
 msgid "Removed"
 msgstr "已移除"
 
@@ -17757,7 +17813,7 @@ msgid "Removed from saved"
 msgstr "從儲存中移除"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:358
-#: src/components/_economy/employee/EmployeeModal.tsx:414
+#: src/components/_economy/employee/EmployeeMenu.tsx:90
 #: src/components/_economy/employee/EmployeeRenameModal.tsx:83
 #: src/components/_political/government/Government.tsx:220
 #: src/components/_user/user/SkillPresetsModal.tsx:231
@@ -17880,7 +17936,7 @@ msgstr "舉報抽獎"
 msgid "Report message"
 msgstr "舉報訊息"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:537
+#: src/components/_economy/employee/EmployeeMenu.tsx:106
 msgid "Report name"
 msgstr "舉報名自"
 
@@ -17950,17 +18006,17 @@ msgstr "重骰全部"
 msgid "Reroll Mission"
 msgstr "重骰任務"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:703
+#: src/components/_economy/employee/WorkforceReorganize.tsx:706
 #: src/components/_user/user/UserSkills.tsx:289
 #: src/components/_user/user/UserSkillsLine.tsx:63
 msgid "Reset"
 msgstr "重置"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:544
+#: src/components/_economy/employee/EmployeeMenu.tsx:119
 msgid "Reset name"
 msgstr "重置名稱"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:550
+#: src/components/_economy/employee/EmployeeMenu.tsx:125
 msgid "Reset Name"
 msgstr "重置名稱"
 
@@ -18232,7 +18288,7 @@ msgstr "復原金錢（取回所有軍團/玩家的付款並完整退款給國�
 msgid "Rolled {rolled}"
 msgstr "骰 {rolled}"
 
-#: src/components/_economy/employee/employeeTags.tsx:200
+#: src/components/_economy/employee/employeeTags.tsx:214
 msgid "Rolled at hire"
 msgstr "在僱用時骰出"
 
@@ -18412,7 +18468,7 @@ msgstr "回合即將結束"
 msgid "Round ended"
 msgstr "回合已結束"
 
-#: src/components/_military/battle/BattleSystem.tsx:479
+#: src/components/_military/battle/BattleSystem.tsx:480
 msgid "Round ETA"
 msgstr "回合預計結束時間"
 
@@ -18443,7 +18499,7 @@ msgstr "規則"
 msgid "Run in elections"
 msgstr "參加選舉"
 
-#: src/components/_economy/employee/employeeStats.tsx:827
+#: src/components/_economy/employee/employeeStats.tsx:846
 msgid "Running"
 msgstr "跑步"
 
@@ -18560,7 +18616,7 @@ msgstr "聖誕老人長褲"
 #: src/components/_common/DiscordLinkModal.tsx:85
 #: src/components/_economy/company/CompanyReorderModal.tsx:135
 #: src/components/_economy/employee/TeamBuilder.tsx:573
-#: src/components/_economy/employee/WorkforceReorganize.tsx:712
+#: src/components/_economy/employee/WorkforceReorganize.tsx:715
 #: src/components/_economy/manager/ManagerOfferFormModal.tsx:199
 #: src/components/_economy/manager/ManagerRateFormModal.tsx:135
 #: src/components/_military/order/BattleOrderList.tsx:220
@@ -18586,9 +18642,9 @@ msgstr "儲存現在的"
 msgid "Save poll"
 msgstr "儲存投票"
 
-#: src/components/_economy/company/CompanyRooms.tsx:675
+#: src/components/_economy/company/CompanyRooms.tsx:600
 #: src/components/_economy/employee/TeamBuilder.tsx:691
-#: src/components/_economy/employee/WorkforceReorganize.tsx:357
+#: src/components/_economy/employee/WorkforceReorganize.tsx:363
 msgid "Save this setup?"
 msgstr "儲存這個設定？"
 
@@ -18655,7 +18711,7 @@ msgstr "科學證實了，並加了點醃黃瓜。整個輪班變得更快，也
 msgid "Science confirms it: ham works. The whole shift runs faster."
 msgstr "科學證實了：火腿有效。整個輪班變得更快了。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:956
+#: src/components/_economy/employee/employee.frontConfig.tsx:975
 msgid "Scouts <0>{recruiterScouts}</0> recruit hand a day for any of your companies: rarer candidates, as if you had <1>+{recruiterBoost}</1> Management"
 msgstr "一天在你的任意一間公司查看 <0>{recruiterScouts}</0> 招募手牌：更稀有的候選人，如果你有 <1>+{recruiterBoost}</1> 管理"
 
@@ -18960,7 +19016,7 @@ msgstr "為你的國家設置一個歡迎文章"
 msgid "Set a welcome article for your country<0/>"
 msgstr "為你的國家設置一個歡迎文章 <0/>"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:190
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:186
 msgid "Set bounty"
 msgstr "設定賞金"
 
@@ -18993,7 +19049,7 @@ msgstr "組裝起來！"
 msgid "Set new party ethics (no longer in the game)"
 msgstr "設定新的政黨傳統（已從遊戲移除）"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:140
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:136
 msgid "Set order"
 msgstr "設置命令"
 
@@ -19426,11 +19482,12 @@ msgid "Specialist"
 msgstr "專長"
 
 #: src/components/_economy/employee/employee.traitMeta.ts:88
-#: src/components/_economy/employee/EmployeeSpecializations.tsx:54
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:52
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:58
 msgid "Specialization"
 msgstr "特產"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:795
+#: src/components/_economy/employee/WorkforceReorganize.tsx:798
 msgid "Specialization maxed"
 msgstr "專業化已滿"
 
@@ -19580,6 +19637,7 @@ msgstr "開始革命"
 msgid "Start the liberation battle?"
 msgstr ""
 
+#: src/components/_military/battle/BattleHeader.tsx:236
 #: src/components/_military/tournament/TournamentHeader.tsx:71
 #: src/components/_military/war/WarHeader.tsx:58
 msgid "Started"
@@ -19590,8 +19648,8 @@ msgid "Started <0/>"
 msgstr "開始於 <0/>"
 
 #: src/components/_military/battle/BattleHeader.tsx:267
-msgid "Started<0/><1/>"
-msgstr "開始於 <0/><1/>"
+#~ msgid "Started<0/><1/>"
+#~ msgstr "開始於 <0/><1/>"
 
 #: src/components/_user/mission/MissionsList.tsx:277
 msgid "Starting"
@@ -19658,9 +19716,9 @@ msgstr "數據上來說不可能一直這麼衰"
 msgid "Statistically rigged"
 msgstr "機率被動過吧"
 
-#: src/components/_economy/company/CompanyModal.tsx:99
-#: src/components/_economy/employee/EmployeeModal.tsx:815
+#: src/components/_economy/company/CompanyModal.tsx:118
 #: src/components/_economy/employee/EmployeeTooltip.tsx:120
+#: src/components/_economy/employee/WorkforceSummary.tsx:59
 #: src/pages/company/[companyId]/index.tsx:80
 #: src/pages/war/[warId]/index.tsx:64
 msgid "Stats"
@@ -19717,7 +19775,7 @@ msgstr "階段獎勵"
 msgid "Steps to reproduce"
 msgstr "重現步驟"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:914
+#: src/components/_economy/employee/employee.frontConfig.tsx:933
 msgid "Still finds toolboxes when storage is full"
 msgstr "就算儲藏區滿了也能找到工具箱"
 
@@ -19751,11 +19809,11 @@ msgstr "儲藏區"
 msgid "Storage capacity"
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:664
+#: src/components/_economy/employee/employeeStats.tsx:683
 msgid "Storage full"
 msgstr "儲藏區已滿"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:46
+#: src/components/_economy/employee/EmployeeHistory.tsx:27
 msgid "Story"
 msgstr "故事"
 
@@ -19864,7 +19922,7 @@ msgstr "支持我們"
 msgid "Supporter"
 msgstr "支持者"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:416
+#: src/components/_economy/employee/EmployeeMenu.tsx:92
 #: src/components/_economy/inventoryAccount/InventoryAccount.tsx:57
 #: src/components/_user/user/UserDropdown.tsx:221
 #: src/components/_user/user/UserDropdown.tsx:230
@@ -20029,11 +20087,11 @@ msgid "Take Care"
 msgstr "照顧"
 
 #. placeholder {0}: employee.name
-#: src/components/_economy/manager/ManagerCareButton.tsx:140
+#: src/components/_economy/manager/ManagerCareButton.tsx:143
 msgid "Take care of {0}?"
 msgstr "照顧 {0}？"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:76
+#: src/components/_economy/manager/ManagerCareButton.tsx:79
 msgid "Take care of an employee"
 msgstr "照顧一個員工"
 
@@ -20142,7 +20200,7 @@ msgstr "點擊儲存以保留你的點數。  "
 msgid "Tap someone to move them"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:861
+#: src/components/_economy/company/CompanyRooms.tsx:786
 msgid "Tap someone to swap with, or a free seat"
 msgstr ""
 
@@ -20191,7 +20249,7 @@ msgstr "目標地區"
 msgid "Target user"
 msgstr "目標用戶"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:493
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:504
 msgid "Tax"
 msgstr "稅"
 
@@ -20231,6 +20289,10 @@ msgstr "教一個好特質，不會有缺點。"
 #: src/components/_economy/employee/training.frontConfig.tsx:130
 msgid "Teaches two good traits at once."
 msgstr "一次教導兩個好的特質。"
+
+#: src/components/_economy/employee/WorkforceSummary.tsx:58
+msgid "Team"
+msgstr ""
 
 #. placeholder {0}: tournamentTeam.number
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:52
@@ -20483,7 +20545,7 @@ msgstr "預設組織，與國家外交綑綁。"
 msgid "The demand"
 msgstr "要求"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:797
+#: src/components/_economy/employee/WorkforceReorganize.tsx:800
 msgid "The difference once the moved employees have maxed specialization in their new company's good, against them maxed where they are now."
 msgstr "轉移員工在新公司的物品達到最高專業化後，與留任現職並達到最高專業化相比的差距。"
 
@@ -20971,7 +21033,7 @@ msgstr "工作坊現在是個叢林了。所有人都喜歡，沒有人找的到
 msgid "Their coworkers"
 msgstr "他們的同事"
 
-#: src/components/_military/battle/LastHits.tsx:359
+#: src/components/_military/battle/LastHits.tsx:363
 #: src/components/_military/damageRanking/DamageRankingList.tsx:117
 msgid "Their damage counts for no country."
 msgstr "他們的傷害不為任何國家計算。"
@@ -20992,11 +21054,11 @@ msgstr "他們的優勢點不為任何國家計算。"
 msgid "Their Luck"
 msgstr "他們的運氣值"
 
-#: src/components/_economy/employee/employeeStats.tsx:809
+#: src/components/_economy/employee/employeeStats.tsx:828
 msgid "Their manager's daily pick: +{happinessBoost} Happiness for {durationHours}h, boosts stack."
 msgstr "經理每日選擇： +{happinessBoost} 快樂值維持 {durationHours}小時，加成會疊加。"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:106
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:107
 msgid "Their next hand is never Common."
 msgstr "他的下一個手牌不會是普通。"
 
@@ -21008,7 +21070,7 @@ msgstr "下次的薪資手牌會是罕見或更好，包含重骰。一次一個
 msgid "Their output: every {OUTPUT_DIVISOR} Production banks one production point per hour, before bonuses."
 msgstr "輸出：所有 {OUTPUT_DIVISOR} 生產每小時儲存1生產值，計算紅利前。"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:829
+#: src/components/_economy/employee/employee.frontConfig.tsx:848
 msgid "Their pay multiplier rises by <0>{climberDrift}</0> every week hired"
 msgstr "它的薪資乘數提升 <0>{climberDrift}</0> 每雇用一個禮拜"
 
@@ -21032,7 +21094,7 @@ msgstr "他們從你得到 <0>{amount}</0> 和 <1>{xp}</1> 從遊戲"
 msgid "They get through it somehow, and nobody mentions it again."
 msgstr "總之他們度過了，沒人再次提起。"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:300
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:304
 msgid "They keep what they earned."
 msgstr "他們保有賺取的。"
 
@@ -21040,11 +21102,11 @@ msgstr "他們保有賺取的。"
 msgid "They laugh too. {name} and {partnerName} are old friends now, and share a barber."
 msgstr "他們也笑了。{name} 和 {partnerName} 現在是老朋友了，並共用理髮師。"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:699
+#: src/components/_economy/employee/EmployeeModal.tsx:457
 msgid "They left the company"
 msgstr "他們離開了公司"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:199
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:205
 msgid "They left the company."
 msgstr "他們離開了公司。"
 
@@ -21110,11 +21172,11 @@ msgstr "這個賞金是為國民保留的。"
 msgid "This can end with someone leaving your company for good."
 msgstr "這可以某人永遠離開公司結束。"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:121
+#: src/components/_economy/manager/ManagerCareButton.tsx:124
 msgid "This company has no employees"
 msgstr "這個公司沒有員工"
 
-#: src/components/_economy/employee/EmployeeList.tsx:272
+#: src/components/_economy/employee/EmployeeList.tsx:280
 msgid "This company is disabled and earns nothing. Once re-enabled, it would earn this much a day."
 msgstr "這個公司被停用並沒有賺東西。當重新被啟用時，每天會賺這麼多。"
 
@@ -21281,11 +21343,11 @@ msgid "This round only"
 msgstr "僅限此回合"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:552
-#: src/components/_economy/employee/WorkforceReorganize.tsx:820
+#: src/components/_economy/employee/WorkforceReorganize.tsx:823
 msgid "This setup could not be simulated."
 msgstr "這個設定無法被模擬。"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:745
+#: src/components/_economy/employee/WorkforceReorganize.tsx:748
 msgid "This setup right after the move, with every trait applied. Whoever changes company starts over on the time they have spent there."
 msgstr "這在移動後設定，帶著所有特質。任何更換公司的人重新計算他們待在這的時間。"
 
@@ -21301,7 +21363,7 @@ msgstr "這個錦標賽沒有裝備稀有度限制：所有裝備皆可使用。
 msgid "This user is not part of any family group"
 msgstr "該用戶不屬於任何家庭群組"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:141
+#: src/components/_economy/manager/ManagerCareButton.tsx:144
 msgid "This uses your pick for today. The next one opens at 00:00 UTC."
 msgstr "這花費你今天的選擇。下一個在 00:00 UTC 開啟。"
 
@@ -21373,7 +21435,7 @@ msgid "TikTok video"
 msgstr ""
 
 #: src/components/_economy/transaction/TransactionTableRow.tsx:52
-#: src/components/_military/battle/LastHits.tsx:386
+#: src/components/_military/battle/LastHits.tsx:390
 msgid "Time"
 msgstr "時間"
 
@@ -21541,7 +21603,6 @@ msgstr "接受了競爭對手的錄用通知。"
 
 #: src/components/_economy/company/CompanyRoom.tsx:300
 #: src/components/_economy/employee/employee.traitMeta.ts:87
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:287
 #: src/components/_economy/employee/EmployeeTooltip.tsx:223
 #: src/components/_economy/employee/EmployeeTooltip.tsx:234
 #: src/components/_economy/employee/ToolSelectorModal.tsx:123
@@ -21561,7 +21622,7 @@ msgstr "工具紅利"
 msgid "Tool crafted"
 msgstr "工具已合成"
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:74
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:76
 msgid "Tool given"
 msgstr "已給予工具"
 
@@ -21569,7 +21630,7 @@ msgstr "已給予工具"
 msgid "Tool Scraps"
 msgstr "工具廢料"
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:96
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:98
 #: src/components/_economy/inventory/Inventory.tsx:778
 msgid "Tool taken back"
 msgstr "已取回工具"
@@ -21597,7 +21658,7 @@ msgid "Toolbox per hour"
 msgstr "工具箱每小時"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:543
-#: src/components/_economy/employee/WorkforceSummary.tsx:547
+#: src/components/_economy/employee/WorkforceSummary.tsx:449
 msgid "Toolboxes per day"
 msgstr "工具箱每天"
 
@@ -21613,8 +21674,8 @@ msgid "Tools crafted"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:247
-msgid "Tools give a boost to <0>Production</0>. They come out of <1>Toolboxes</1>, found by your employees' Luck."
-msgstr "工具會增加 <0>生產值</0>。它們從 <1>工具箱</1> 取得，而這是依靠員工的運氣值找到的。"
+#~ msgid "Tools give a boost to <0>Production</0>. They come out of <1>Toolboxes</1>, found by your employees' Luck."
+#~ msgstr "工具會增加 <0>生產值</0>。它們從 <1>工具箱</1> 取得，而這是依靠員工的運氣值找到的。"
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:261
 #: src/components/_social/ArticleList.tsx:220
@@ -21686,13 +21747,13 @@ msgstr ""
 
 #: src/components/_economy/employee/employeeStats.tsx:190
 #: src/components/_economy/employee/employeeStats.tsx:577
-#: src/components/_economy/employee/employeeStats.tsx:759
-#: src/components/_economy/employee/employeeTags.tsx:245
-#: src/components/_economy/employee/WorkforceSummary.tsx:330
+#: src/components/_economy/employee/employeeStats.tsx:778
+#: src/components/_economy/employee/employeeTags.tsx:259
+#: src/components/_economy/employee/WorkforceSummary.tsx:232
 #: src/components/_economy/inventoryAccount/InventoryAccount.tsx:128
 #: src/components/_economy/itemTrading/TradingOrders.tsx:55
 #: src/components/_economy/itemTrading/TradingOrders.tsx:86
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:212
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:216
 #: src/components/_economy/work/WorkChart.tsx:236
 #: src/components/_military/battle/BattleDamageBonuses.tsx:277
 #: src/components/_military/mu/MuMemberList.tsx:75
@@ -21845,11 +21906,16 @@ msgstr "交易"
 
 #: src/components/_economy/company/CompanyRoom.tsx:267
 #: src/components/_economy/company/CompanyRoomPanels.tsx:466
-#: src/components/_economy/employee/EmployeeModal.tsx:400
+#: src/components/_economy/employee/EmployeeModal.tsx:255
 #: src/components/_economy/employee/TrainingDraftModal.tsx:649
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Train"
 msgstr "訓練"
+
+#. placeholder {0}: trainable.length
+#: src/components/_economy/company/CompaniesActions.tsx:64
+msgid "Train {0}"
+msgstr ""
 
 #: src/components/_economy/company/RoomTraining.tsx:304
 #: src/components/_economy/company/RoomTraining.tsx:431
@@ -21872,6 +21938,10 @@ msgstr "訓練下一個"
 #: src/components/_other/tour/tuto.frontConfig.tsx:162
 msgid "Train your employee!"
 msgstr "訓練你的員工！"
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:141
+msgid "Trained"
+msgstr ""
 
 #: src/components/_user/user/militaryRankings.frontConfig.tsx:16
 msgid "Trainee"
@@ -21910,11 +21980,12 @@ msgid "Training deals a hand of {handSize} of these, all at the same rarity, and
 msgstr "訓練會發出 {handSize} 張牌，全部都同樣的稀有度，然後你可以保留一張。"
 
 #: src/components/_economy/employee/TrainingHistory.tsx:438
-msgid "Training history"
-msgstr "訓練歷史"
+#~ msgid "Training history"
+#~ msgstr "訓練歷史"
 
 #: src/components/_economy/company/RoomTraining.tsx:267
-#: src/components/_economy/employee/employeeTags.tsx:60
+#: src/components/_economy/employee/employeeTags.tsx:64
+#: src/components/_economy/employee/employeeTags.tsx:74
 #: src/components/_economy/employee/EmployeeTooltip.tsx:139
 #: src/components/_economy/employee/TrainingCard.tsx:477
 #: src/components/_economy/employee/TrainingDraftModal.tsx:488
@@ -21929,15 +22000,18 @@ msgstr "剩餘訓練潛力"
 msgid "Training raises them all."
 msgstr "訓練提升全部。"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:500
+#: src/components/_economy/employee/WorkforceReorganize.tsx:508
 msgid "Training still ages them"
 msgstr "訓練仍然會成長"
+
+#: src/components/_economy/employee/EmployeeHistory.tsx:30
+msgid "Trainings"
+msgstr ""
 
 #: src/components/_economy/employee/training.frontConfig.tsx:280
 msgid "Trains them and a coworker together."
 msgstr "訓練他，還有同事。"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:746
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:185
 msgid "Traits"
 msgstr "特質"
@@ -22082,7 +22156,7 @@ msgstr "詛咒解除了，驗證過了，大法師也把吱吱叫修好了。"
 msgid "Under contract for {days}d"
 msgstr "在合約中 {days}天"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:125
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:126
 msgid "Under contract for <0/>: no move, no fire."
 msgstr "在合約中 <0/>：無法移動，無法開除。"
 
@@ -22178,7 +22252,7 @@ msgstr "對 <0/> 解除禁言"
 msgid "Unopened cases come back at the end."
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:665
+#: src/components/_economy/employee/employeeStats.tsx:684
 msgid "Unpaid"
 msgstr "未付款"
 
@@ -22272,7 +22346,6 @@ msgid "Upgrade your skills!"
 msgstr "升級你的技能！"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:391
-#: src/components/_economy/company/CompanyModal.tsx:79
 #: src/components/_economy/company/CompanyTags.tsx:189
 #: src/components/_economy/company/CompanyTooltip.tsx:79
 #: src/components/_military/mu/MuTooltip.tsx:139
@@ -22661,7 +22734,7 @@ msgstr "<0/> 的副總統"
 msgid "View details"
 msgstr "查看細節"
 
-#: src/components/_military/battle/BattleHeader.tsx:190
+#: src/components/_military/battle/BattleHeader.tsx:192
 msgid "View on map"
 msgstr "在地圖上查看"
 
@@ -22669,7 +22742,7 @@ msgstr "在地圖上查看"
 msgid "View ranking"
 msgstr "查看排名"
 
-#: src/components/_military/battle/BattleHeader.tsx:280
+#: src/components/_military/battle/BattleHeader.tsx:245
 msgid "Viewers"
 msgstr "觀看者"
 
@@ -22791,18 +22864,27 @@ msgid "VS"
 msgstr "VS"
 
 #: src/components/_economy/employee/EmployeeTooltip.tsx:135
+#: src/components/_economy/employee/WorkforceTeam.tsx:80
 #: src/components/_economy/transaction/TransactionList.tsx:82
 #: src/components/_economy/work/WorkChart.tsx:317
 #: src/components/_economy/work/WorkList.tsx:67
 msgid "Wage"
 msgstr "薪資"
 
+#: src/components/_economy/employee/EmployeeProfile.tsx:125
+msgid "Wage /day"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:148
+msgid "Wage ask"
+msgstr ""
+
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 #: src/components/_user/notification/notification.frontConfig.tsx:2565
 msgid "Wage changed"
 msgstr "薪資已更改"
 
-#: src/components/_economy/employee/employeeTags.tsx:189
+#: src/components/_economy/employee/employeeTags.tsx:203
 msgid "Wage expectation"
 msgstr "預期薪資"
 
@@ -22812,11 +22894,11 @@ msgid "Wage reduction proposed"
 msgstr "提議調降薪資"
 
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:63
-#: src/components/_economy/employee/WorkforceReorganize.tsx:495
+#: src/components/_economy/employee/WorkforceReorganize.tsx:503
 msgid "Wages"
 msgstr "薪資"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:311
+#: src/components/_economy/employee/WorkforceSummary.tsx:213
 msgid "Wages and manager salaries of your active companies."
 msgstr "啟用的公司中的薪資和經理薪水。"
 
@@ -22919,7 +23001,7 @@ msgstr "資產"
 #: src/components/_economy/inventory/case/RarityChances.tsx:64
 #: src/components/_user/user/SkillBar.tsx:47
 #: src/components/_user/user/SkillValue.tsx:109
-#: src/components/_user/UserEquipments.tsx:271
+#: src/components/_user/UserEquipments.tsx:277
 msgid "Weapon"
 msgstr "武器"
 
@@ -23050,7 +23132,7 @@ msgstr "新手"
 msgid "Well done! Here is your reward."
 msgstr "不錯！這裡是你的獎勵。"
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:272
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:266
 msgid "What a day of the extra production this tool gives is worth at the market value of a point. An estimate: what you really earn depends on what you make and the price you sell it at."
 msgstr "這個工具給的額外生產是由一點的市值決定的。預估：真正的收入是由你做的物品還有賣的價格決定。"
 
@@ -23074,7 +23156,7 @@ msgstr "雇用他改變公司生產的市值，減去這天的薪資。也有計
 msgid "What is wrong with it?"
 msgstr "它有什麼問題？"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:346
+#: src/components/_economy/employee/EstimatedProfit.tsx:354
 msgid "What this card changes in a day of their production at market value, minus a day of their wage. Higher production also raises the wage they ask."
 msgstr "這張卡片在一天中更改市值的生產，減去一天的工資。更高的生產也會提升他們要求的薪水。"
 
@@ -23214,7 +23296,7 @@ msgstr "放棄公司"
 msgid "Withdraw this offer?"
 msgstr "放棄這個訂單？"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:478
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:489
 msgid "Withheld from this pay at collection, for the company's country."
 msgstr "在領取薪水時由公司所在的國家扣押。"
 
@@ -23226,8 +23308,8 @@ msgstr "在一個小時內，所有人都了解筆記了。"
 msgid "Wizard Hat"
 msgstr "巫師帽"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:489
-#: src/components/_economy/employee/employee.frontConfig.tsx:517
+#: src/components/_economy/employee/employee.frontConfig.tsx:508
+#: src/components/_economy/employee/employee.frontConfig.tsx:536
 msgid "Women only."
 msgstr "僅限女性。"
 
@@ -23263,9 +23345,9 @@ msgstr "木製單體弓"
 msgid "Woolly Mammoth"
 msgstr "猛瑪象"
 
-#: src/components/_economy/company/WorkButton.tsx:293
+#: src/components/_economy/company/WorkButton.tsx:301
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:50
-#: src/components/_economy/employee/WorkforceReorganize.tsx:492
+#: src/components/_economy/employee/WorkforceReorganize.tsx:500
 #: src/components/_user/mission/mission.frontConfig.tsx:134
 msgid "Work"
 msgstr "工作"
@@ -23286,7 +23368,7 @@ msgstr "員工離職"
 msgid "Workers"
 msgstr "員工"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:383
+#: src/components/_economy/employee/WorkforceSummary.tsx:285
 msgid "Workforce"
 msgstr "勞動力"
 
@@ -23295,7 +23377,7 @@ msgid "Workforce chart"
 msgstr "勞動力表格"
 
 #: src/components/_economy/employee/teamBuilder.hooks.ts:91
-#: src/components/_economy/employee/WorkforceReorganize.tsx:295
+#: src/components/_economy/employee/WorkforceReorganize.tsx:301
 msgid "Workforce reorganized"
 msgstr "已重新整理勞動工"
 
@@ -23315,7 +23397,11 @@ msgstr "在國外工作，有快樂值 {mood} 或更少。對於 {homesick} 一�
 msgid "Working in your own company costs <0>{energyCostPerAction}</0> and adds your <1>Production</1> to its storage."
 msgstr "在你自己的公司工作花費 <0>{energyCostPerAction}</0>，並在儲存條增加你的 <1>生產值</1>。"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:203
+#: src/components/_economy/employee/EmployeeHistory.tsx:25
+msgid "Works"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeCoworkers.tsx:41
 #: src/components/_economy/employee/TrainingCoworkers.tsx:101
 msgid "Works alone"
 msgstr "單獨工作"
@@ -23480,15 +23566,15 @@ msgstr "你已是其他國家的總統了，請先卸任。"
 msgid "You are already vice president of another country. Resign first."
 msgstr "你已是其他國家的副總統了，請先卸任。"
 
-#: src/components/_political/map/MapMenu.tsx:500
+#: src/components/_political/map/MapMenu.tsx:501
 #: src/components/_user/level/LevelTrack.tsx:203
 #: src/components/_user/milestone/MilestoneTiersModal.tsx:96
 msgid "You are here"
 msgstr "你在這裡"
 
 #: src/components/_economy/manager/MyJobSection.tsx:59
-msgid "You are jobless"
-msgstr "你沒有工作"
+#~ msgid "You are jobless"
+#~ msgstr "你沒有工作"
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 msgid "You are no longer the manager of {company}."
@@ -23600,7 +23686,7 @@ msgstr "若你已有政府/國會的職位，不能申請公民身分"
 msgid "You cannot welcome yourself"
 msgstr "你不能歡迎自己"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:97
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:95
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:484
 msgid "You chose: {picked}"
 msgstr "你的選擇：{picked}"
@@ -23724,7 +23810,7 @@ msgid "You have enough Concrete for one."
 msgstr "你有足夠的混凝土以獲取一個。"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:651
-#: src/components/_economy/employee/WorkforceSummary.tsx:188
+#: src/components/_economy/employee/WorkforceSummary.tsx:137
 msgid "You have no employees yet"
 msgstr "你尚未擁有員工"
 
@@ -23832,7 +23918,7 @@ msgstr "你需要至少達到等級 {minLevel} 以銷售裝備"
 msgid "You need to be level {minLevel} to vote."
 msgstr "你需要至少達到等級 {minLevel} 以投票。"
 
-#: src/components/_user/UserEquipments.tsx:295
+#: src/components/_user/UserEquipments.tsx:301
 msgid "You need to equip a weapon first"
 msgstr "你需要先裝備一件武器"
 

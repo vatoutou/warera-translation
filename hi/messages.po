@@ -82,7 +82,7 @@ msgstr ""
 msgid "“Senior Worker” it is. It will do, for now."
 msgstr "फिलहाल, “सीनियर वर्कर” ही सही। अभी के लिए यही ठीक रहेगा"
 
-#: src/components/_economy/employee/employeeStats.tsx:683
+#: src/components/_economy/employee/employeeStats.tsx:702
 msgid "(coworker)"
 msgstr "(सहकर्मी)"
 
@@ -101,19 +101,24 @@ msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# दिन} other {# दिन}}"
 
 #. placeholder {0}: moves.length
-#: src/components/_economy/company/CompanyRooms.tsx:676
+#: src/components/_economy/company/CompanyRooms.tsx:601
 #: src/components/_economy/employee/TeamBuilder.tsx:692
-#: src/components/_economy/employee/WorkforceReorganize.tsx:359
+#: src/components/_economy/employee/WorkforceReorganize.tsx:365
 msgid "{0, plural, one {# employee changes company.} other {# employees change company.}} Their time in the company starts over."
 msgstr "{0, plural, one {# कर्मचारी कंपनी बदलता है।} other {# कर्मचारी कंपनी बदलते हैं।}} कंपनी में उनका बिताया गया समय फिर से शुरू हो जाता है।"
 
 #. placeholder {0}: data.employeeCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:460
+#: src/components/_economy/employee/WorkforceSummary.tsx:362
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr "{0, plural, one {# कर्मचारी} other {# कर्मचारी}}"
 
+#. placeholder {0}: queue.length
+#: src/components/_economy/company/CompaniesActions.tsx:93
+msgid "{0, plural, one {# event} other {# events}}"
+msgstr ""
+
 #. placeholder {0}: data.managerCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:479
+#: src/components/_economy/employee/WorkforceSummary.tsx:381
 msgid "{0, plural, one {# manager} other {# managers}}"
 msgstr "{0, plural, one {# प्रबंधक} other {# प्रबंधक}}"
 
@@ -155,7 +160,7 @@ msgstr "{0, plural, one {बिक्री के लिए रखें} other
 #. placeholder {0}: draft.maxed.days
 #. placeholder {0}: maxed.days
 #: src/components/_economy/employee/TeamBuilder.tsx:531
-#: src/components/_economy/employee/WorkforceReorganize.tsx:787
+#: src/components/_economy/employee/WorkforceReorganize.tsx:790
 msgid "{0, plural, one {Specialization maxed in # day} other {Specialization maxed in # days}}"
 msgstr "{0, plural, one {# दिन में विशेषज्ञता अधिकतम स्तर पर पहुँच जाएगी} other {# दिनों में विशेषज्ञता अधिकतम स्तर पर पहुँच जाएगी}}"
 
@@ -186,7 +191,7 @@ msgid "{0} active citizens required"
 msgstr "{0} सक्रिय नागरिक आवश्यक हैं।"
 
 #. placeholder {0}: getTimeAgo(entry.pickedAt, 'fromNow', undefined, true, true)
-#: src/components/_economy/employee/TrainingHistory.tsx:373
+#: src/components/_economy/employee/TrainingHistory.tsx:372
 msgid "{0} ago"
 msgstr "{0} पहले"
 
@@ -267,7 +272,7 @@ msgid "{0} is disabled: {who} will not work, age or train there."
 msgstr "{0} बंद है: {who} वहाँ काम नहीं करेगा, उसकी उम्र नहीं बढ़ेगी और न ही ट्रेनिंग करेगा"
 
 #. placeholder {0}: employee.name
-#: src/components/_economy/employee/EmployeeNameTags.tsx:79
+#: src/components/_economy/employee/EmployeeNameTags.tsx:85
 msgid "{0} is waiting for your decision."
 msgstr "{0} आपके फैसले का इंतज़ार कर रहा है"
 
@@ -369,13 +374,16 @@ msgid "{0}% of region development"
 msgstr ""
 
 #. placeholder {0}: days[code] ?? 0
-#. placeholder {1}: specializationBonusPercent(employee, code)
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:81
+msgid "{0}d"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeSpecializations.tsx:68
-msgid "{0}d worked: <0>{1}</0>"
-msgstr "{0} दिन काम किया: <0>{1}</0>"
+#~ msgid "{0}d worked: <0>{1}</0>"
+#~ msgstr "{0} दिन काम किया: <0>{1}</0>"
 
 #. placeholder {0}: contract.unpaidHours
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:253
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:257
 msgid "{0}h unpaid"
 msgstr "{0} घंटे बिना वेतन के"
 
@@ -451,6 +459,10 @@ msgstr ""
 
 #: src/components/_political/country/CountryUpkeepPanel.tsx:58
 msgid "{count, plural, one {# unit} other {# units}}"
+msgstr ""
+
+#: src/components/_economy/employee/WorkforceTeam.tsx:201
+msgid "{count, plural, one {# working} other {# working}}"
 msgstr ""
 
 #: src/components/_user/mission/mission.frontConfig.tsx:841
@@ -609,7 +621,7 @@ msgstr ""
 msgid "{days, plural, one {# day of their wage} other {# days of their wage}}"
 msgstr "{days, plural, one {उनके वेतन का # दिन} other {उनके वेतन के # दिन}}"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:350
+#: src/components/_economy/employee/WorkforceSummary.tsx:252
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, one {# दिन} other {# दिन}}"
 
@@ -641,7 +653,7 @@ msgstr "{entrantsCount} लोग शामिल हुए"
 msgid "{equippedCount, plural, one {# of them is equipped} other {# of them are equipped}}"
 msgstr "{equippedCount, plural, one {उनमें से # आइटम सुसज्जित है} other {उनमें से # आइटम सुसज्जित हैं}}"
 
-#: src/components/_military/battle/BattleSystem.tsx:490
+#: src/components/_military/battle/BattleSystem.tsx:491
 msgid "{eta} to win"
 msgstr ""
 
@@ -1838,7 +1850,7 @@ msgstr "{grainPerBread} <0>{0}</0> से एक <1>{1}</1> बनता है,
 msgid "{handRarityName} hand."
 msgstr "{handRarityName} हैंड"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:348
+#: src/components/_economy/employee/WorkforceSummary.tsx:250
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:62
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr "{hours, plural, one {# घंटा} other {# घंटे}}"
@@ -1851,7 +1863,7 @@ msgstr "{hours} घंटे"
 msgid "{input} days in the company"
 msgstr "कंपनी में {input} दिन"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:370
+#: src/components/_economy/employee/WorkforceReorganize.tsx:376
 msgid "{intoDisabled, plural, one {# of them goes to a disabled company: they will not work, age or train there.} other {# of them go to a disabled company: they will not work, age or train there.}}"
 msgstr "{disabledIn, plural, one {उनमें से # एक निष्क्रिय कंपनी में जाता है: वहाँ वे काम नहीं करेंगे, उनकी उम्र नहीं बढ़ेगी और न ही वे प्रशिक्षण लेंगे।} other {उनमें से # एक निष्क्रिय कंपनी में जाते हैं: वहाँ वे काम नहीं करेंगे, उनकी उम्र नहीं बढ़ेगी और न ही वे प्रशिक्षण लेंगे।}}"
 
@@ -1879,7 +1891,7 @@ msgstr "{left}/{perDay} आज बचे हुए सत्र"
 msgid "{liveStreak} day streak"
 msgstr ""
 
-#: src/components/_economy/employee/TrainingHistory.tsx:341
+#: src/components/_economy/employee/TrainingHistory.tsx:340
 msgid "{lockDays} days"
 msgstr ""
 
@@ -2081,7 +2093,7 @@ msgstr "{rebels} ने {region} में विद्रोह शुरू �
 msgid "{region} is revolting!"
 msgstr "{region} में विद्रोह हो रहा है!"
 
-#: src/components/_political/map/MapMenu.tsx:463
+#: src/components/_political/map/MapMenu.tsx:464
 msgid "{regionLootCount, plural, =1 {Collect the wooden case lying on this region} one {Collect the # wooden case lying on this region} other {Collect the # wooden cases lying on this region}}"
 msgstr "{regionLootCount, plural, =1 {इस क्षेत्र में पड़ा लकड़ी का केस इकट्ठा करें} one {इस क्षेत्र में पड़े # लकड़ी के केस को इकट्ठा करें} other {इस क्षेत्र में पड़े # लकड़ी के केस इकट्ठा करें}}"
 
@@ -2148,7 +2160,7 @@ msgstr "{total} सीटें"
 
 #. placeholder {0}: employee.potential
 #. placeholder {1}: employee.potentialMax
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:82
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:83
 msgid "{trainingsLeft} training sessions left ({0}/{1} used)."
 msgstr "{trainingsLeft} प्रशिक्षण सत्र बचे हैं ({0}/{1} used)।"
 
@@ -2413,13 +2425,13 @@ msgid "/{max, plural, one {# slot} other {# slots}}"
 msgstr "/{max, plural, one {# slot} other {# slots}}"
 
 #: src/components/_economy/employee/EmployeeImpact.tsx:74
-#: src/components/_economy/employee/EmployeeList.tsx:298
-#: src/components/_economy/employee/EmployeeList.tsx:304
-#: src/components/_economy/employee/EstimatedProfit.tsx:204
-#: src/components/_economy/employee/EstimatedProfit.tsx:397
-#: src/components/_economy/employee/EstimatedProfit.tsx:427
-#: src/components/_economy/employee/WorkforceSummary.tsx:533
-#: src/components/_economy/employee/WorkforceSummary.tsx:559
+#: src/components/_economy/employee/EmployeeList.tsx:306
+#: src/components/_economy/employee/EmployeeList.tsx:312
+#: src/components/_economy/employee/EstimatedProfit.tsx:208
+#: src/components/_economy/employee/EstimatedProfit.tsx:405
+#: src/components/_economy/employee/EstimatedProfit.tsx:435
+#: src/components/_economy/employee/WorkforceSummary.tsx:435
+#: src/components/_economy/employee/WorkforceSummary.tsx:461
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
 #: src/components/_political/country/CountryUpkeepPanel.tsx:264
 #: src/components/_political/country/CountryUpkeepPanel.tsx:272
@@ -2428,13 +2440,13 @@ msgstr "/{max, plural, one {# slot} other {# slots}}"
 msgid "/day"
 msgstr "दिन"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:468
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:490
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:506
-#: src/components/_economy/manager/ManagerBestOfferLine.tsx:41
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:479
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:501
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:517
 #: src/components/_economy/manager/ManagerOfferRow.tsx:190
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:46
 #: src/components/_economy/manager/MoveManagerModal.tsx:62
+#: src/components/_economy/manager/MyJobSection.tsx:89
 #: src/components/_political/seaLink/SeaLinkOil.tsx:11
 msgid "/h"
 msgstr "/h"
@@ -2443,7 +2455,7 @@ msgstr "/h"
 msgid "/h at {points} Management points"
 msgstr "{points} मैनेजमेंट पॉइंट्स पर /h"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:422
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:433
 msgid "/h max"
 msgstr "अधिकतम /घंटा"
 
@@ -2832,8 +2844,8 @@ msgid "<0/> kicked <1/> from the conversation"
 msgstr "<0/> ने <1/> को बातचीत से बाहर निकाल दिया।"
 
 #: src/components/_economy/employee/employeeStats.tsx:562
-#: src/components/_economy/employee/employeeStats.tsx:737
-#: src/components/_economy/employee/employeeStats.tsx:823
+#: src/components/_economy/employee/employeeStats.tsx:756
+#: src/components/_economy/employee/employeeStats.tsx:842
 msgid "<0/> left"
 msgstr "<0/> चला गया।"
 
@@ -3073,35 +3085,35 @@ msgstr "<0/>'s गिवअवे समाप्त हुआ: <1>{0}</1> प�
 msgid "<0/>Priority ends in <1/>"
 msgstr "<0/> की प्राथमिकता <1/> में समाप्त होगी।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:778
+#: src/components/_economy/employee/employee.frontConfig.tsx:797
 msgid "<0>-1%</0> per 1% of employee tax, up to <1>-30%</1>"
 msgstr "<0>-1%</0> प्रति 1% कर्मचारी कर, अधिकतम <1>-30%</1> तक"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:672
+#: src/components/_economy/employee/employee.frontConfig.tsx:691
 msgid "<0>-1</0> to all stats every 15 days at the same company, up to <1>-3</1>"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:458
+#: src/components/_economy/employee/employee.frontConfig.tsx:477
 msgid "<0>-15%</0> alongside their nemesis"
 msgstr "<0>-15%</0> उनके कट्टर दुश्मन के साथ"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:525
+#: src/components/_economy/employee/employee.frontConfig.tsx:544
 msgid "<0>-15%</0> per female coworker, up to <1>-30%</1>"
 msgstr "<0>-15%</0> प्रति महिला सहकर्मी, अधिकतम <1>-30%</1> तक"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:511
+#: src/components/_economy/employee/employee.frontConfig.tsx:530
 msgid "<0>-15%</0> per male coworker, up to <1>-30%</1>"
 msgstr "<0>-15%</0> प्रति पुरुष सहकर्मी, अधिकतम <1>-30%</1> तक"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:622
+#: src/components/_economy/employee/employee.frontConfig.tsx:641
 msgid "<0>-20%</0> until storage reaches level <1>3</1>"
 msgstr "<0>-20%</0> जब तक स्टोरेज लेवल <1>3</1> तक न पहुँच जाए"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:648
+#: src/components/_economy/employee/employee.frontConfig.tsx:667
 msgid "<0>-30%</0> for 3 days after a transfer"
 msgstr "<0>-30%</0> ट्रांसफर के बाद 3 दिनों के लिए"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:869
+#: src/components/_economy/employee/employee.frontConfig.tsx:888
 msgid "<0>-50%</0> below {quitThreshold} happiness"
 msgstr "<0>-50%</0> {quitThreshold} खुशी से नीचे"
 
@@ -3113,25 +3125,25 @@ msgstr ""
 
 #. placeholder {0}: 2
 #. placeholder {1}: 10
-#: src/components/_economy/employee/employee.frontConfig.tsx:732
+#: src/components/_economy/employee/employee.frontConfig.tsx:751
 msgid "<0>{0}</0> and <1>{1}</1> in a homeland core region"
 msgstr "<0>{0}</0> और <1>{1}</1> एक मातृभूमि के मुख्य क्षेत्र में"
 
 #. placeholder {0}: -2
 #. placeholder {1}: -5
-#: src/components/_economy/employee/employee.frontConfig.tsx:271
+#: src/components/_economy/employee/employee.frontConfig.tsx:290
 msgid "<0>{0}</0> and <1>{1}</1> when any coworker is foreign"
 msgstr "<0>{0}</0> और <1>{1}</1> जब कोई सहकर्मी विदेशी हो"
 
 #. placeholder {0}: -2
 #. placeholder {1}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:750
+#: src/components/_economy/employee/employee.frontConfig.tsx:769
 msgid "<0>{0}</0> and <1>{1}</1> when working abroad"
 msgstr "<0>{0}</0> और <1>{1}</1> विदेश में काम करते समय"
 
 #. placeholder {0}: 3
 #. placeholder {1}: 5
-#: src/components/_economy/employee/employee.frontConfig.tsx:541
+#: src/components/_economy/employee/employee.frontConfig.tsx:560
 msgid "<0>{0}</0> and <1>{1}</1> while producing their good"
 msgstr "<0>{0}</0> और <1>{1}</1> अपना माल उत्पादन करते समय"
 
@@ -3142,9 +3154,9 @@ msgstr "<0>{0}</0> शुल्क MU को वापस कर दिया �
 
 #. placeholder {0}: -1
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:338
-#: src/components/_economy/employee/employee.frontConfig.tsx:356
-#: src/components/_economy/employee/employee.frontConfig.tsx:416
+#: src/components/_economy/employee/employee.frontConfig.tsx:357
+#: src/components/_economy/employee/employee.frontConfig.tsx:375
+#: src/components/_economy/employee/employee.frontConfig.tsx:435
 msgid "<0>{0}</0> for themselves"
 msgstr "<0>{0}</0> खुद के लिए"
 
@@ -3154,43 +3166,43 @@ msgid "<0>{0}</0> ground are required to win a round, points are gained every ti
 msgstr "एक राउंड जीतने के लिए <0>{0}</0> ग्राउंड आवश्यक हैं, प्रत्येक टिक पर अंक प्राप्त होते हैं"
 
 #. placeholder {0}: -1
-#: src/components/_economy/employee/employee.frontConfig.tsx:583
+#: src/components/_economy/employee/employee.frontConfig.tsx:602
 msgid "<0>{0}</0> on anything manufactured"
 msgstr "<0>{0}</0> किसी भी निर्मित वस्तु पर"
 
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:559
+#: src/components/_economy/employee/employee.frontConfig.tsx:578
 msgid "<0>{0}</0> on manufactured goods"
 msgstr "<0>{0}</0> निर्मित वस्तुओं पर"
 
 #. placeholder {0}: -1
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:565
-#: src/components/_economy/employee/employee.frontConfig.tsx:577
+#: src/components/_economy/employee/employee.frontConfig.tsx:584
+#: src/components/_economy/employee/employee.frontConfig.tsx:596
 msgid "<0>{0}</0> on raw resources"
 msgstr "<0>{0}</0> कच्चे संसाधनों पर"
 
 #. placeholder {0}: 2
 #. placeholder {1}: 6
-#: src/components/_economy/employee/employee.frontConfig.tsx:700
+#: src/components/_economy/employee/employee.frontConfig.tsx:719
 msgid "<0>{0}</0> per 10 years past 25, up to <1>{1}</1>"
 msgstr ""
 
 #. placeholder {0}: -2
 #. placeholder {1}: -6
-#: src/components/_economy/employee/employee.frontConfig.tsx:717
+#: src/components/_economy/employee/employee.frontConfig.tsx:736
 msgid "<0>{0}</0> per 10 years past 40, up to <1>{1}</1>"
 msgstr "<0>{0}</0> 40 के बाद हर 10 साल पर, <1>{1}</1> तक"
 
 #. placeholder {0}: -5
 #. placeholder {1}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:434
+#: src/components/_economy/employee/employee.frontConfig.tsx:453
 msgid "<0>{0}</0> per better-paid coworker, up to <1>{1}</1>"
 msgstr "<0>{0}</0> बेहतर वेतन पाने वाले प्रति सहकर्मी, अधिकतम <1>{1}</1>"
 
 #. placeholder {0}: 2
 #. placeholder {1}: 4
-#: src/components/_economy/employee/employee.frontConfig.tsx:284
+#: src/components/_economy/employee/employee.frontConfig.tsx:303
 msgid "<0>{0}</0> per foreign nationality among coworkers, up to <1>{1}</1>"
 msgstr "<0>{0}</0> सहकर्मियों के बीच प्रति विदेशी राष्ट्रीयता, अधिकतम <1>{1}</1> तक"
 
@@ -3218,15 +3230,15 @@ msgstr "<0>{0}</0> <1/> को वापस कर दिया गया।"
 #. placeholder {0}: -10
 #. placeholder {0}: -2
 #. placeholder {0}: 10
-#: src/components/_economy/employee/employee.frontConfig.tsx:332
-#: src/components/_economy/employee/employee.frontConfig.tsx:422
-#: src/components/_economy/employee/employee.frontConfig.tsx:923
-#: src/components/_economy/employee/employee.frontConfig.tsx:943
+#: src/components/_economy/employee/employee.frontConfig.tsx:351
+#: src/components/_economy/employee/employee.frontConfig.tsx:441
+#: src/components/_economy/employee/employee.frontConfig.tsx:942
+#: src/components/_economy/employee/employee.frontConfig.tsx:962
 msgid "<0>{0}</0> to every coworker"
 msgstr "<0>{0}</0> हर सहकर्मी के लिए"
 
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:350
+#: src/components/_economy/employee/employee.frontConfig.tsx:369
 msgid "<0>{0}</0> to every weaker coworker"
 msgstr "<0>{0}</0> हर कमज़ोर सहकर्मी के लिए"
 
@@ -3238,32 +3250,32 @@ msgstr "<0>{0}</0> स्तर {1} तक"
 
 #. placeholder {0}: 6
 #. placeholder {1}: -2
-#: src/components/_economy/employee/employee.frontConfig.tsx:684
+#: src/components/_economy/employee/employee.frontConfig.tsx:703
 msgid "<0>{0}</0> until 40, then <1>{1}</1> per 10 years, down to none at 60"
 msgstr "<0>{0}</0> 40 तक फिर <1>{1}</1> प्रति 10 वर्ष, और 60 की उम्र तक आते-आते बिल्कुल नहीं"
 
 #. placeholder {0}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:404
+#: src/components/_economy/employee/employee.frontConfig.tsx:423
 msgid "<0>{0}</0> when they are not"
 msgstr "<0>{0}</0> जब वे नहीं होते हैं"
 
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:762
+#: src/components/_economy/employee/employee.frontConfig.tsx:781
 msgid "<0>{0}</0> when working abroad"
 msgstr "<0>{0}</0> विदेश में काम करते समय"
 
 #. placeholder {0}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:321
+#: src/components/_economy/employee/employee.frontConfig.tsx:340
 msgid "<0>{0}</0> when working alone"
 msgstr "<0>{0}</0> अकेले काम करते समय"
 
 #. placeholder {0}: -1
-#: src/components/_economy/employee/employee.frontConfig.tsx:388
+#: src/components/_economy/employee/employee.frontConfig.tsx:407
 msgid "<0>{0}</0> while nobody out-produces them"
 msgstr "<0>{0}</0> जबकि कोई भी उनसे ज़्यादा उत्पादन नहीं करता"
 
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:382
+#: src/components/_economy/employee/employee.frontConfig.tsx:401
 msgid "<0>{0}</0> while somebody out-produces them"
 msgstr "<0>{0}</0> जबकि कोई और उनसे ज़्यादा उत्पादन करता है"
 
@@ -3284,64 +3296,64 @@ msgstr ""
 msgid "<0>{bonus}</0> employee production, +{eventOdds}% event odds<1/>Card odds: <2/>"
 msgstr "<0>{bonus}</0> employee production, +{eventOdds}% इवेंट ऑड्स<1/>कार्ड ऑड्स: <2/>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:368
+#: src/components/_economy/employee/employee.frontConfig.tsx:387
 msgid "<0>{foremanHappiness}</0> to every coworker"
 msgstr "<0>{foremanHappiness}</0> हर सहकर्मी के लिए"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:257
+#: src/components/_economy/employee/employee.frontConfig.tsx:276
 msgid "<0>{nationalistHappiness}</0> when half or more coworkers are compatriots"
 msgstr "<0>{nationalistHappiness}</0> जब आधे या उससे ज़्यादा सहकर्मी देशवासी हों"
 
-#: src/components/_economy/employee/EmployeeSpecializations.tsx:41
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:60
 msgid "<0>{percentPerDay}</0> per day worked in a good, up to <1>{maxPercent}</1>. Each good keeps its own days, so a moved employee starts over in the new good and keeps the old bonus for later."
 msgstr "<0>{percentPerDay}</0> प्रति कार्य-दिवस, जो <1>{maxPercent}</1> तक जा सकता है। हर गुड (good) का हिसाब अलग-अलग रखा जाता है, इसलिए अगर किसी कर्मचारी को दूसरे गुड में भेजा जाता है, तो वहाँ उसका हिसाब नए सिरे से शुरू होता है, जबकि पुराने गुड का बोनस बाद के लिए सुरक्षित रहता है।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:791
+#: src/components/_economy/employee/employee.frontConfig.tsx:810
 msgid "<0>{statistHappiness}</0> with employee tax at 20% or more"
 msgstr "<0>{statistHappiness}</0> जहाँ कर्मचारियों पर 20% या उससे अधिक का टैक्स लगता है"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:660
+#: src/components/_economy/employee/employee.frontConfig.tsx:679
 msgid "<0>+1</0> to one stat every 5 days at the same company, up to <1>+4</1>"
 msgstr ""
 
 #. placeholder {0}: 5
-#: src/components/_economy/employee/employee.frontConfig.tsx:301
+#: src/components/_economy/employee/employee.frontConfig.tsx:320
 msgid "<0>+125%</0> and <1>{0}</1> when working alone"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:446
+#: src/components/_economy/employee/employee.frontConfig.tsx:465
 msgid "<0>+15%</0> alongside their friend"
 msgstr "<0>+15%</0> अपने दोस्त के साथ"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:483
+#: src/components/_economy/employee/employee.frontConfig.tsx:502
 msgid "<0>+15%</0> per female coworker, up to <1>+30%</1>"
 msgstr "<0>+15%</0> प्रति महिला सहकर्मी, अधिकतम <1>+30%</1> तक"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:497
+#: src/components/_economy/employee/employee.frontConfig.tsx:516
 msgid "<0>+15%</0> per male coworker, up to <1>+30%</1>"
 msgstr "<0>+15%</0> प्रति पुरुष सहकर्मी, अधिकतम <1>+30%</1> तक"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:636
+#: src/components/_economy/employee/employee.frontConfig.tsx:655
 msgid "<0>+20%</0> after 7 days at the same company"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:470
+#: src/components/_economy/employee/employee.frontConfig.tsx:489
 msgid "<0>+20%</0> alongside their sweetheart"
 msgstr "<0>+20%</0> अपने प्रियतम के साथ"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:400
+#: src/components/_economy/employee/employee.frontConfig.tsx:419
 msgid "<0>+20%</0> when paid more than every coworker"
 msgstr "<0>+20%</0> जब हर सहकर्मी से ज़्यादा भुगतान मिले"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:316
+#: src/components/_economy/employee/employee.frontConfig.tsx:335
 msgid "<0>+25%</0> per coworker, up to <1>+50%</1>"
 msgstr "<0>+25%</0> प्रति सहकर्मी, अधिकतम <1>+50%</1> तक"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:243
+#: src/components/_economy/employee/employee.frontConfig.tsx:262
 msgid "<0>+25%</0> while holding no tool"
 msgstr "<0>+25%</0> जब कोई उपकरण न पकड़ा हो"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:231
+#: src/components/_economy/employee/employee.frontConfig.tsx:250
 msgid "<0>+40%</0> while holding a tool"
 msgstr "<0>+40%</0> कोई उपकरण पकड़े रहने पर"
 
@@ -3369,7 +3381,7 @@ msgstr "चैट में <0>इमोट्स</0>"
 msgid "<0>Energy</0> to work."
 msgstr "<0>Energy</0> काम करने के लिए।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:843
+#: src/components/_economy/employee/employee.frontConfig.tsx:862
 msgid "<0>Half</0> Happiness losses"
 msgstr "<0>Half</0> खुशी का नुकसान"
 
@@ -3381,7 +3393,7 @@ msgstr "<0>Health</0> लड़ना के लिए, <1>Hunger</1> खान�
 msgid "<0>Luck</0>: finds toolboxes."
 msgstr "<0>Luck</0>: टूलबॉक्स ढूँढ़ निकालता है।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:866
+#: src/components/_economy/employee/employee.frontConfig.tsx:885
 msgid "<0>Never</0> quits"
 msgstr "<0>Never</0> हार नहीं मानता"
 
@@ -3397,11 +3409,11 @@ msgstr "<0>Production</0> तब तक कंपनी में रहता �
 msgid "<0>Production</0>: what they make."
 msgstr "<0>Production</0>: वे जो बनाते हैं।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:595
+#: src/components/_economy/employee/employee.frontConfig.tsx:614
 msgid "<0>x2</0> specialization speed"
 msgstr "<0>x2</0> विशेषज्ञता गति"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:900
+#: src/components/_economy/employee/employee.frontConfig.tsx:919
 msgid "<0>x2</0> toolbox chance"
 msgstr "<0>x2</0> टूलबॉक्स मौका"
 
@@ -4006,7 +4018,7 @@ msgstr "किसी कार्ड की दुर्लभता उसक�
 msgid "A civil war has started by <0/> in <1/>"
 msgstr "<1/> में <0/> द्वारा एक गृहयुद्ध शुरू किया गया है"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:825
+#: src/components/_economy/employee/WorkforceReorganize.tsx:828
 msgid "A company is over its employee limit."
 msgstr "एक कंपनी में कर्मचारियों की संख्या सीमा से अधिक हो गई है।"
 
@@ -4066,20 +4078,20 @@ msgstr "एक दिन में आपके कर्मचारियो�
 msgid "A day of the production this manager adds at market value, minus a day of their pay."
 msgstr "एक दिन में यह प्रबंधक जितना अतिरिक्त उत्पादन करवाता है, उसका बाज़ार मूल्य, जिसमें से उसके एक दिन का वेतन घटाया जाता है।"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:261
+#: src/components/_economy/employee/EstimatedProfit.tsx:269
 msgid "A day of their production at market value, minus a day of their wage."
 msgstr "बाज़ार मूल्य पर उनके एक दिन के उत्पादन में से, उनके एक दिन की मज़दूरी घटाकर।"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:293
-#: src/components/_economy/employee/WorkforceReorganize.tsx:524
+#: src/components/_economy/employee/WorkforceReorganize.tsx:532
 msgid "A day of this company's production at market value, minus a day of its wages and manager."
 msgstr "बाज़ार मूल्य पर इस कंपनी के एक दिन के उत्पादन में से एक दिन की मज़दूरी और प्रबंधक का वेतन घटाने के बाद बची राशि।"
 
-#: src/components/_economy/employee/EmployeeList.tsx:206
+#: src/components/_economy/employee/EmployeeList.tsx:214
 msgid "A day of this company's production at market value, minus the day's payroll."
 msgstr "इस कंपनी के एक दिन के उत्पादन का बाज़ार मूल्य, जिसमें से उस दिन का वेतन-भुगतान घटा दिया गया हो।"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:99
+#: src/components/_economy/employee/EstimatedProfit.tsx:102
 msgid "A day of your employees' production at market value, minus the day's payroll."
 msgstr "आपके कर्मचारियों के एक दिन के उत्पादन का बाज़ार मूल्य, जिसमें से उस दिन का वेतन घटा दिया जाए।"
 
@@ -4319,19 +4331,19 @@ msgstr "घर जैसा स्वाद"
 msgid "A tempting offer"
 msgstr "एक आकर्षक प्रस्ताव"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:57
+#: src/components/_economy/employee/EmployeeNameTags.tsx:62
 msgid "A training draw is ready."
 msgstr "प्रशिक्षण ड्रॉ तैयार है।"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:52
+#: src/components/_economy/employee/EmployeeNameTags.tsx:57
 msgid "A training draw is ready. Click to train."
 msgstr "प्रशिक्षण के लिए कार्ड तैयार है। प्रशिक्षण देने के लिए क्लिक करें।"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:55
+#: src/components/_economy/employee/EmployeeNameTags.tsx:60
 msgid "A training hand is waiting for your pick."
 msgstr "प्रशिक्षण के पत्तों में से एक चुनें।"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:50
+#: src/components/_economy/employee/EmployeeNameTags.tsx:55
 msgid "A training hand is waiting. Click to pick a card."
 msgstr "प्रशिक्षण के पत्ते तैयार हैं। कार्ड चुनने के लिए क्लिक करें।"
 
@@ -4426,7 +4438,7 @@ msgstr "दूसरे देश के साथ शांति स्था�
 msgid "Accepted"
 msgstr "स्वीकृत"
 
-#: src/components/_military/battle/BattleHeader.tsx:183
+#: src/components/_military/battle/BattleHeader.tsx:185
 msgid "Access war"
 msgstr "युद्ध देखें"
 
@@ -4649,7 +4661,7 @@ msgid "Affected employees"
 msgstr "प्रभावित कर्मचारी"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:517
-#: src/components/_economy/employee/WorkforceReorganize.tsx:737
+#: src/components/_economy/employee/WorkforceReorganize.tsx:740
 msgid "After /day"
 msgstr "बाद /दिन"
 
@@ -4661,7 +4673,7 @@ msgstr "विद्रोह के बाद"
 msgid "After a revolution"
 msgstr "एक क्रांति के बाद"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:501
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:512
 msgid "After tax"
 msgstr "कर के बाद"
 
@@ -4670,10 +4682,11 @@ msgid "Against the 7-day market average when it sold"
 msgstr "जब इसे बेचा गया, तो यह 7-दिन के औसत बाज़ार मूल्य की तुलना में कम था।"
 
 #: src/components/_economy/company/RoomTraining.tsx:208
+#: src/components/_economy/employee/EmployeeProfile.tsx:76
 #: src/components/_economy/employee/EmployeeTooltip.tsx:109
 #: src/components/_economy/employee/TrainingCard.tsx:524
 #: src/components/_economy/employee/TrainingDraftModal.tsx:427
-#: src/components/_economy/employee/TrainingHistory.tsx:333
+#: src/components/_economy/employee/TrainingHistory.tsx:332
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:163
 msgid "Age"
 msgstr "उम्र"
@@ -4698,7 +4711,7 @@ msgstr "आयु 40 वर्ष या उससे कम हो और प�
 msgid "Aged 45 to 55."
 msgstr "आयु 45 से 55 वर्ष हो।"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:499
+#: src/components/_economy/employee/WorkforceReorganize.tsx:507
 msgid "Aging"
 msgstr "उम्र बढ़ना"
 
@@ -4779,7 +4792,7 @@ msgstr ""
 msgid "All time"
 msgstr "पूरे समय"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:743
+#: src/components/_economy/employee/EmployeeMenu.tsx:113
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:167
 msgid "All traits"
 msgstr "सभी विशेषताएँ"
@@ -4929,7 +4942,7 @@ msgstr "एम्ब्रोसिया पैन"
 #~ msgstr ""
 
 #: src/components/_user/user/SkillValue.tsx:167
-#: src/components/_user/UserEquipments.tsx:283
+#: src/components/_user/UserEquipments.tsx:289
 #: src/utils/translations.tsx:56
 msgid "Ammo"
 msgstr "गोला-बारूद"
@@ -5046,7 +5059,7 @@ msgstr "कोई भी पक्ष, प्रस्ताव पर मतद
 msgid "Any trait"
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:202
+#: src/components/_economy/employee/employeeTags.tsx:216
 msgid "Anywhere between x{spreadLow} and x{spreadHigh}."
 msgstr ""
 
@@ -5107,7 +5120,7 @@ msgstr "आवेदन"
 msgid "Applied on save, cleared by a skill reset"
 msgstr "सेव करने पर लागू होता है, स्किल रीसेट करने पर हट जाता है"
 
-#: src/components/_economy/employee/employeeTags.tsx:238
+#: src/components/_economy/employee/employeeTags.tsx:252
 msgid "Applied on top of the above."
 msgstr "ऊपर दिए गए पर लागू होता है।"
 
@@ -5405,6 +5418,7 @@ msgstr "हमला बोनस"
 msgid "Attack orders outside its core regions cost {0}"
 msgstr "इसके मुख्य क्षेत्रों के बाहर हमला करने के आदेशों की लागत {0} है"
 
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:217
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:228
 #: src/components/_military/war/WarComparison.tsx:41
 msgid "Attacker"
@@ -5427,7 +5441,7 @@ msgstr "नीलामी में आपकी बोली पार कर 
 msgid "Auction Won"
 msgstr "नीलामी जीती"
 
-#: src/components/_military/battle/BattleHeader.tsx:368
+#: src/components/_military/battle/BattleHeader.tsx:386
 #: src/components/_military/battle/BattlesHeader.tsx:36
 #: src/components/_military/battle/BattleSideContractsModal.tsx:37
 msgid "Auctions"
@@ -5463,14 +5477,14 @@ msgstr "खाली होने पर स्वतः खरीदें"
 msgid "Autocracy"
 msgstr "निरंकुशतंत्र"
 
-#: src/components/_economy/company/CompanyProduce.tsx:119
+#: src/components/_economy/company/CompanyProduce.tsx:122
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:307
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:185
 msgid "Automated engine"
 msgstr "स्वचालित इंजन"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:613
+#: src/components/_economy/employee/employee.frontConfig.tsx:632
 msgid "Automated engine output x2 when working alone"
 msgstr "अकेले काम करते समय ऑटोमेटेड इंजन आउटपुट दोगुना (x2) हो जाता है"
 
@@ -5509,7 +5523,7 @@ msgstr "समूह का औसत स्तर"
 msgid "Away"
 msgstr "दूर"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:355
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:368
 msgid "Away for <0/>: no work, no wage."
 msgstr "<0/> तक अनुपस्थित रहने पर: न काम, न वेतन।"
 
@@ -5551,7 +5565,7 @@ msgstr "बैज प्राप्त हुआ"
 msgid "Badges"
 msgstr "बैज"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:340
+#: src/components/_economy/employee/WorkforceSummary.tsx:242
 msgid "Balance"
 msgstr "संतुलन"
 
@@ -5626,7 +5640,7 @@ msgid "Bar loses {wonBarLoss}%, then fades"
 msgstr "बार {wonBarLoss}% गिरता है, फिर कमजोर पड़ जाता है"
 
 #: src/components/_economy/employee/employeeStats.tsx:164
-#: src/components/_economy/employee/employeeStats.tsx:725
+#: src/components/_economy/employee/employeeStats.tsx:744
 msgid "Base"
 msgstr "आधार"
 
@@ -5780,7 +5794,7 @@ msgid "Become the manager of another player's company"
 msgstr "किसी दूसरे खिलाड़ी की कंपनी के मैनेजर बनें"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:513
-#: src/components/_economy/employee/WorkforceReorganize.tsx:725
+#: src/components/_economy/employee/WorkforceReorganize.tsx:728
 msgid "Before /day"
 msgstr "पहले /दिन"
 
@@ -5824,8 +5838,8 @@ msgid "Best of 5"
 msgstr ""
 
 #: src/components/_economy/manager/ManagerBestOfferLine.tsx:37
-msgid "Best position for you"
-msgstr "आपके लिए सबसे उपयुक्त पद"
+#~ msgid "Best position for you"
+#~ msgstr "आपके लिए सबसे उपयुक्त पद"
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:89
 #: src/components/_economy/caseBattle/CreateCaseBattleModal.tsx:159
@@ -5931,6 +5945,8 @@ msgstr "बॉबल हेलमेट"
 msgid "Bone Club"
 msgstr "अस्थि गदा"
 
+#: src/components/_economy/employee/EmployeeProfile.tsx:105
+#: src/components/_economy/employee/WorkforceTeam.tsx:61
 #: src/components/_user/user/SkillUpgrade.tsx:433
 msgid "Bonus"
 msgstr "बोनस"
@@ -5948,8 +5964,12 @@ msgstr "अतिरिक्त क्षति"
 msgid "Boost your Energy!"
 msgstr "अपनी ऊर्जा बढ़ाएं!"
 
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:243
+msgid "Boosts <0>Production</0>. Found in <1>Toolboxes</1>"
+msgstr ""
+
 #: src/components/_economy/inventory/Inventory.tsx:590
-#: src/components/_user/UserEquipments.tsx:373
+#: src/components/_user/UserEquipments.tsx:379
 #: src/utils/translations.tsx:239
 msgid "Boots"
 msgstr "जूते"
@@ -6041,14 +6061,15 @@ msgid "broken"
 msgstr "टूटा हुआ"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:251
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:534
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:394
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:281
 #: src/components/_economy/inventory/Inventory.tsx:883
 msgid "Broken"
 msgstr "टूटा हुआ"
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:259
-msgid "Broken: no longer boosts Production"
-msgstr "टूटा हुआ: अब उत्पादन को नहीं बढ़ाता।"
+#~ msgid "Broken: no longer boosts Production"
+#~ msgstr "टूटा हुआ: अब उत्पादन को नहीं बढ़ाता।"
 
 #: src/components/_user/badgeCollection/badgeCollection.frontConfig.tsx:265
 msgid "Bronze MU League Champion"
@@ -6203,8 +6224,8 @@ msgid "Buyers from your country see <0>{buyerTotal}</0>"
 msgstr "आपके देश के खरीदार <0>{buyerTotal}</0> देखते हैं"
 
 #: src/components/_economy/employee/WorkforceSummary.tsx:202
-msgid "By Company"
-msgstr "कंपनी द्वारा"
+#~ msgid "By Company"
+#~ msgstr "कंपनी द्वारा"
 
 #: src/components/_user/auth/ConnectFromModal.tsx:485
 msgid "By continuing, you agree to our <0>Terms of Service</0>."
@@ -6407,11 +6428,11 @@ msgstr "कप्तान"
 msgid "Cards"
 msgstr "कार्ड"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:67
+#: src/components/_economy/manager/ManagerCareButton.tsx:70
 msgid "Care"
 msgstr "देखभाल"
 
-#: src/components/_economy/employee/employeeStats.tsx:669
+#: src/components/_economy/employee/employeeStats.tsx:688
 msgid "Cared for by manager"
 msgstr "प्रबंधक द्वारा देखभाल की गई"
 
@@ -6490,7 +6511,7 @@ msgid "Challenge"
 msgstr ""
 
 #: src/components/_economy/company/RoomEvent.tsx:102
-#: src/components/_economy/employee/TrainingHistory.tsx:261
+#: src/components/_economy/employee/TrainingHistory.tsx:260
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:121
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:302
 msgid "Chance"
@@ -6514,7 +6535,7 @@ msgid "Chance to hit the target.<0/>Misses cannot crit, and deal half damage."
 msgstr "लक्ष्य पर प्रहार करने की संभावना।<0/>चूके हुए हमले क्रिटिकल नहीं हो सकते और केवल आधा डैमेज करते हैं।"
 
 #: src/components/_economy/employee/employeeStats.tsx:460
-#: src/components/_economy/employee/employeeStats.tsx:774
+#: src/components/_economy/employee/employeeStats.tsx:793
 msgid "Chance to quit"
 msgstr "छोड़ने का मौका"
 
@@ -6560,7 +6581,7 @@ msgstr "प्रबंधक का वेतन बदलें"
 msgid "Change nationality"
 msgstr "राष्ट्रीयता बदलें"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:276
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:280
 msgid "Change pay"
 msgstr "वेतन बदलें"
 
@@ -6661,7 +6682,7 @@ msgid "Chef's Skillet"
 msgstr "शेफ्स स्किलेट"
 
 #: src/components/_economy/inventory/Inventory.tsx:587
-#: src/components/_user/UserEquipments.tsx:329
+#: src/components/_user/UserEquipments.tsx:335
 #: src/utils/translations.tsx:230
 msgid "Chest"
 msgstr "चेस्ट"
@@ -6785,8 +6806,8 @@ msgstr "अपने संदेशों में {amount} प्राप्
 msgid "Claim +{0}"
 msgstr "दावा करें +{0}"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:167
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:235
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:179
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:253
 msgid "Claim <0/>"
 msgstr "दावा करें <0/>"
 
@@ -6880,7 +6901,7 @@ msgstr "जलवायु"
 msgid "Climber"
 msgstr "क्लिम्बर"
 
-#: ../__ui/src/components/Modal/Modal.tsx:347
+#: ../__ui/src/components/Modal/Modal.tsx:351
 #: ../__ui/src/components/Window/WindowHeader.tsx:204
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_economy/employee/TeamBuilder.tsx:412
@@ -6942,7 +6963,7 @@ msgid "Cold af"
 msgstr "बेहद ठंडा"
 
 #: src/components/_economy/manager/ManagerCollectButton.tsx:95
-#: src/components/_political/map/MapMenu.tsx:481
+#: src/components/_political/map/MapMenu.tsx:482
 msgid "Collect"
 msgstr "प्राप्त करें"
 
@@ -7045,7 +7066,7 @@ msgstr "कंपनियों की सीमा"
 msgid "Companies limit reached"
 msgstr "कंपनियों की सीमा पूरी हो गई"
 
-#: src/components/_economy/company/CompanyModal.tsx:128
+#: src/components/_economy/company/CompanyModal.tsx:52
 #: src/components/_other/tour/tuto.frontConfig.tsx:616
 msgid "Company"
 msgstr ""
@@ -7055,8 +7076,8 @@ msgid "Company destroyed!"
 msgstr "कंपनी नष्ट कर दी गई!"
 
 #: src/components/_economy/company/CompanyTags.tsx:63
-#: src/components/_economy/employee/EmployeeModal.tsx:396
-#: src/components/_economy/employee/WorkforceReorganize.tsx:483
+#: src/components/_economy/employee/EmployeeModal.tsx:251
+#: src/components/_economy/employee/WorkforceReorganize.tsx:491
 #: src/components/_economy/manager/ManagerOfferRow.tsx:175
 msgid "Company disabled"
 msgstr "कंपनी निष्क्रिय"
@@ -7320,7 +7341,7 @@ msgstr "जारी रखना"
 msgid "Continue with Apple"
 msgstr "Apple के साथ जारी रखें"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:340
+#: src/components/_economy/employee/TrainingHistory.tsx:339
 #: src/components/_layout/layoutInfos.frontConfig.tsx:50
 #: src/components/_military/battle/BattleDamageBonuses.tsx:182
 #: src/components/_military/mercenaryContract/MercenaryContractTopInfoCard.tsx:88
@@ -7352,7 +7373,7 @@ msgstr "अनुबंध विफल रहा"
 msgid "Contract rolled back"
 msgstr "अनुबंध वापस लिया गया"
 
-#: src/components/_military/battle/BattleHeader.tsx:375
+#: src/components/_military/battle/BattleHeader.tsx:393
 #: src/components/_military/battle/BattlesHeader.tsx:42
 #: src/components/_military/battle/BattleSideContractsModal.tsx:47
 #: src/components/_military/battle/LootSummaryRow.tsx:108
@@ -7472,7 +7493,7 @@ msgstr "लागत"
 msgid "Cost per point"
 msgstr "प्रति पॉइंट लागत"
 
-#: src/components/_economy/company/CompanyRooms.tsx:859
+#: src/components/_economy/company/CompanyRooms.tsx:784
 #: src/components/_economy/employee/TeamBuilder.tsx:765
 msgid "Could not price the other seats"
 msgstr ""
@@ -7585,12 +7606,11 @@ msgstr "देश टूर्नामेंट विजेता"
 msgid "Counts when anyone in the event has it."
 msgstr "यह तब गिना जाता है जब इवेंट में मौजूद किसी भी व्यक्ति के पास यह हो।"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:316
+#: src/components/_economy/employee/TrainingHistory.tsx:315
 msgid "Coworker"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:196
-#: src/components/_economy/employee/EmployeeModal.tsx:865
+#: src/components/_economy/employee/EmployeeCoworkers.tsx:33
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:47
 #: src/components/_economy/employee/TrainingCoworkers.tsx:89
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:142
@@ -7671,7 +7691,7 @@ msgstr "गठबंधन {0} बनाएं"
 msgid "Create API Token"
 msgstr "API टोकन बनाएँ"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:167
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:157
 msgid "Create auction"
 msgstr "नीलामी बनाएँ"
 
@@ -7699,7 +7719,7 @@ msgstr "निर्मित:"
 msgid "Creature of Habit"
 msgstr "आदतों का गुलाम"
 
-#: src/components/_economy/employee/employeeTags.tsx:228
+#: src/components/_economy/employee/employeeTags.tsx:242
 msgid "Creeps up every week since hire."
 msgstr "काम पर रखे जाने के बाद से हर हफ्ते इसमें बढ़ोतरी हो रही है।"
 
@@ -7717,7 +7737,7 @@ msgstr "क्रिटिकल हिट की संभावना"
 msgid "Crit. damages"
 msgstr "क्रिटिकल क्षति"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:889
+#: src/components/_economy/employee/employee.frontConfig.tsx:908
 msgid "Critical event outcomes, good or bad, twice as often"
 msgstr "क्रिटिकल घटनाओं के परिणाम, चाहे अच्छा हो या बुरे, दोगुनी बार सामने आते हैं।"
 
@@ -7806,7 +7826,7 @@ msgstr "कस्टम उपयोगकर्ता नाम फ़ॉन्
 msgid "Customize"
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:218
+#: src/components/_economy/employee/employeeTags.tsx:232
 msgid "Cut by Negotiation training cards."
 msgstr "कट बाय नेगोशिएशन कार्ड"
 
@@ -7863,20 +7883,20 @@ msgid "Daily Missions Reset"
 msgstr "दैनिक मिशन रीसेट"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:818
-msgid "Daily output"
-msgstr "दैनिक आउटपुट"
+#~ msgid "Daily output"
+#~ msgstr "दैनिक आउटपुट"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:565
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:576
 msgid "Daily pay"
 msgstr "दैनिक वेतन"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:309
+#: src/components/_economy/employee/WorkforceSummary.tsx:211
 msgid "Daily payroll"
 msgstr "दैनिक वेतन"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:157
-msgid "Daily production"
-msgstr "दैनिक उत्पादन"
+#~ msgid "Daily production"
+#~ msgstr "दैनिक उत्पादन"
 
 #: src/components/_layout/map.frontConfig.tsx:51
 msgid "Daily revenue"
@@ -7888,7 +7908,6 @@ msgstr "दैनिक इनाम"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:369
 #: src/components/_economy/employee/CandidateCard.tsx:182
-#: src/components/_economy/employee/EmployeeModal.tsx:827
 msgid "Daily wage"
 msgstr "दैनिक मजदूरी"
 
@@ -8153,6 +8172,7 @@ msgstr "रक्षा करें"
 msgid "Defend and liberate"
 msgstr "रक्षा करें और मुक्त कराएं"
 
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:215
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:227
 #: src/components/_military/war/WarComparison.tsx:49
 msgid "Defender"
@@ -8419,7 +8439,7 @@ msgstr "डीज़ल स्नाइपर"
 msgid "Diesel Sports Sedan"
 msgstr "डीज़ल स्पोर्ट्स सेडान"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:759
+#: src/components/_economy/employee/WorkforceReorganize.tsx:762
 msgid "Difference"
 msgstr "अंतर"
 
@@ -8449,11 +8469,12 @@ msgstr "कंपनी निष्क्रिय करें"
 msgid "Disable Order"
 msgstr "ऑर्डर अक्षम करें"
 
-#: src/components/_economy/company/CompanyModal.tsx:57
-#: src/components/_economy/company/CompanyRooms.tsx:245
+#: src/components/_economy/company/CompanyModal.tsx:79
+#: src/components/_economy/company/CompanyQuietCard.tsx:90
+#: src/components/_economy/company/CompanyRooms.tsx:241
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/TeamBuilder.tsx:277
-#: src/components/_economy/employee/WorkforceReorganize.tsx:509
+#: src/components/_economy/employee/WorkforceReorganize.tsx:517
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
 #: src/components/_other/upgrade/Upgrade.tsx:125
 #: src/components/_other/upgrade/UpgradeStatus.tsx:33
@@ -8590,7 +8611,7 @@ msgstr "हो गया"
 msgid "Dormitories"
 msgstr "छात्रावास"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:105
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:106
 #: src/components/_economy/employee/training.frontConfig.tsx:211
 #: src/components/_economy/employee/TrainingDrawOdds.tsx:297
 msgid "Double down"
@@ -8836,7 +8857,7 @@ msgstr "अर्थव्यवस्था सबसे पहले"
 msgid "Edit"
 msgstr "संपादित करें"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:149
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:123
 msgid "Edit country order"
 msgstr "देश का ऑर्डर संपादित करें"
 
@@ -8860,7 +8881,7 @@ msgstr "किट संपादित करें"
 msgid "Edit minister"
 msgstr "मंत्री संपादित करें"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:158
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:127
 msgid "Edit MU order"
 msgstr "MU ऑर्डर संपादित करें"
 
@@ -8971,13 +8992,15 @@ msgstr "शाप को अपना लें"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:323
 #: src/components/_economy/employee/CandidateCard.tsx:144
-#: src/components/_economy/employee/EmployeeHeader.tsx:63
-#: src/components/_economy/employee/EmployeeModal.tsx:686
+#: src/components/_economy/employee/EmployeeHeader.tsx:55
+#: src/components/_economy/employee/EmployeeModal.tsx:437
 #: src/components/_economy/employee/EmployeeName.tsx:78
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:292
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:403
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:305
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:447
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:525
 #: src/components/_economy/employee/MoveEmployeeModal.tsx:71
 #: src/components/_economy/employee/TeamBuilder.tsx:110
+#: src/components/_economy/employee/WorkforceTeam.tsx:144
 msgid "Employee"
 msgstr "कर्मचारी"
 
@@ -9017,19 +9040,17 @@ msgstr "कर्मचारी का नाम बदला गया!"
 #: src/components/_economy/company/CompanyTags.tsx:90
 #: src/components/_economy/company/CompanyTags.tsx:99
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:198
-#: src/components/_economy/employee/employeeStats.tsx:666
+#: src/components/_economy/employee/employeeStats.tsx:685
 #: src/components/_political/country/CountryTaxes.tsx:21
 #: src/components/_political/law/law.frontConfig.tsx:74
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:70
 msgid "Employee tax"
 msgstr "कर्मचारी कर"
 
-#: src/components/_economy/company/CompanyModal.tsx:68
-#: src/components/_economy/company/CompanyProduce.tsx:126
+#: src/components/_economy/company/CompanyProduce.tsx:129
 #: src/components/_economy/company/CompanyTags.tsx:72
-#: src/components/_economy/employee/WorkforceReorganize.tsx:472
-#: src/components/_economy/employee/WorkforceSummary.tsx:193
-#: src/components/_economy/employee/WorkforceSummary.tsx:318
+#: src/components/_economy/employee/WorkforceReorganize.tsx:480
+#: src/components/_economy/employee/WorkforceSummary.tsx:220
 #: src/components/_economy/work/WorkChart.tsx:286
 #: src/components/_layout/map.frontConfig.tsx:69
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:268
@@ -9062,7 +9083,7 @@ msgstr "कर्मचारियों जिन्हे  रख सकत�
 msgid "Employees of active companies."
 msgstr "सक्रिय कंपनियों के कर्मचारी।"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:370
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:383
 msgid "Employees only age on days they work or train. Nothing yet today, so they stay the same age."
 msgstr "कर्मचारियों की उम्र केवल उन दिनों बढ़ती है जब वे काम करते हैं या प्रशिक्षण लेते हैं। आज अभी तक उन्होंने कुछ नहीं किया है, इसलिए उनकी उम्र पहले जैसी ही रहेगी।"
 
@@ -9119,7 +9140,7 @@ msgstr "क्या यह पोल समाप्त करें?"
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:131
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:514
-#: src/components/_military/battle/BattleSystem.tsx:468
+#: src/components/_military/battle/BattleSystem.tsx:469
 #: src/components/_military/tournament/TournamentHeader.tsx:77
 #: src/components/_military/war/WarHeader.tsx:63
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -9162,7 +9183,7 @@ msgstr "एनर्जी गिफ्ट क्लेम कर लिया �
 msgid "Enlist it"
 msgstr "एनलिस्ट आईटी "
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:345
+#: src/components/_economy/employee/WorkforceSummary.tsx:247
 msgid "Enough for"
 msgstr "के लिए पर्याप्त"
 
@@ -9265,17 +9286,17 @@ msgstr "रोजाना की अनुमानित कमाई"
 msgid "Estimated from the upgrades, units, links and pacts running now"
 msgstr ""
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:549
+#: src/components/_economy/employee/WorkforceSummary.tsx:451
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "आपके कर्मचारियों के भाग्य के आधार पर अनुमानित, उन घंटों के लिए जो बैंक के उत्पादन में योगदान देते हैं।"
 
-#: src/components/_military/battle/BattleSystem.tsx:481
+#: src/components/_military/battle/BattleSystem.tsx:482
 msgid "Estimated minimum time for this side to win the current round if all ticks are won."
 msgstr "यदि सभी टिक जीते जाएँ, तो इस पक्ष के लिए वर्तमान राउंड जीतने का अनुमानित न्यूनतम समय।"
 
 #: src/components/_economy/employee/EmployeeTooltip.tsx:197
-#: src/components/_economy/employee/EstimatedProfit.tsx:94
-#: src/components/_economy/employee/EstimatedProfit.tsx:341
+#: src/components/_economy/employee/EstimatedProfit.tsx:97
+#: src/components/_economy/employee/EstimatedProfit.tsx:349
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:56
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:60
 #: src/components/_economy/work/WorkChart.tsx:248
@@ -9284,6 +9305,7 @@ msgid "Estimated profit"
 msgstr "अपेक्षित लाभ"
 
 #: src/components/_economy/company/CompanyHeader.tsx:36
+#: src/components/_economy/company/CompanyModal.tsx:113
 msgid "Estimated value"
 msgstr "अनुमानित मूल्य"
 
@@ -9293,7 +9315,7 @@ msgstr "युरेका"
 
 #: src/components/_economy/employee/employeeStats.tsx:70
 #: src/components/_economy/employee/employeeStats.tsx:502
-#: src/components/_economy/employee/employeeStats.tsx:671
+#: src/components/_economy/employee/employeeStats.tsx:690
 msgid "Event"
 msgstr "इवेंट"
 
@@ -9325,7 +9347,7 @@ msgstr "हर 2 मिनट में, जिस तरफ से ज़्य
 
 #. placeholder {0}: contract.productionBonusPercent
 #. placeholder {1}: employeeConfig.skills.managementBonusPercentPerLevel
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:575
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:586
 msgid "Every employee of this company produces <0>{0}</0> more: <1>{1}</1> per Management point, and they have <2/>."
 msgstr "इस कंपनी का हर कर्मचारी प्रति मैनेजमेंट पॉइंट <0>{0}</0> और <1>{1}</1> का उत्पादन करता है, और उनके पास <2/> है।"
 
@@ -9376,7 +9398,7 @@ msgstr "हर वह मिशन जिसका आपने कभी दा
 msgid "Every nationality and alliance bonus"
 msgstr "हर राष्ट्रीयता और गठबंधन बोनस"
 
-#: src/components/_economy/employee/employeeStats.tsx:613
+#: src/components/_economy/employee/employeeStats.tsx:619
 msgid "Every percent that scales what their Production banks, added together."
 msgstr "हर वह प्रतिशत जो उनके प्रोडक्शन बैंकों के पैमाने को बढ़ाता है, उन सबको एक साथ जोड़ दिया जाता है।"
 
@@ -9480,11 +9502,11 @@ msgstr "वेतन की अपेक्षा"
 msgid "Expects"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:807
+#: src/components/_economy/employee/employee.frontConfig.tsx:826
 msgid "Expects <0>x{greedyMultiplier}</0> the market pay"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:818
+#: src/components/_economy/employee/employee.frontConfig.tsx:837
 msgid "Expects <0>x{modestMultiplier}</0> the market pay"
 msgstr ""
 
@@ -9545,7 +9567,7 @@ msgstr "दुरुपयोग किए गए खातों को स्�
 msgid "Exploiting or ignoring bugs for personal gain is forbidden. All players are expected to report any discovered bugs and avoid taking advantage of them."
 msgstr "व्यक्तिगत लाभ के लिए बग का दुरुपयोग करना या उन्हें अनदेखा करना प्रतिबंधित है। सभी खिलाड़ियों से अपेक्षा की जाती है कि वे खोजे गए बग की रिपोर्ट करें और उनका लाभ न उठाएँ।"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:187
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:191
 msgid "Extra production for every employee of this company."
 msgstr "इस कंपनी के सभी कर्मचारियों के लिए अतिरिक्त उत्पादन।"
 
@@ -9722,7 +9744,7 @@ msgstr "अपने देश के लिए लड़ने पर +{patriot
 msgid "File it away"
 msgstr "फाइल आईटी अवे "
 
-#: src/components/_economy/company/CompanyProduce.tsx:109
+#: src/components/_economy/company/CompanyProduce.tsx:112
 msgid "Filled by work, employees and the automated engine. Only the owner spends it to produce items."
 msgstr "काम, कर्मचारियों और स्वचालित इंजन द्वारा भरा जाता है। केवल मालिक ही इसका उपयोग आइटम बनाने के लिए करता है।"
 
@@ -9766,7 +9788,7 @@ msgstr "<0/> में प्रतिरोध को वित्तपोष�
 msgid "Find a better horoscope"
 msgstr "एक बेहतर राशिफल खोजें"
 
-#: src/components/_economy/manager/MyJobSection.tsx:63
+#: src/components/_economy/manager/MyJobSection.tsx:83
 msgid "Find a job"
 msgstr "नौकरी खोजें"
 
@@ -9826,8 +9848,8 @@ msgstr "पूरे किए गए मिशन XP देते हैं। 
 msgid "Finished: your reward is waiting"
 msgstr "पूरा हो गया: आपका इनाम इंतज़ार कर रहा है"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:428
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:294
+#: src/components/_economy/employee/EmployeeMenu.tsx:131
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:298
 #: src/components/_political/government/Government.tsx:236
 #: src/components/_political/government/Ministers.tsx:147
 msgid "Fire"
@@ -9855,7 +9877,7 @@ msgstr "सरकारी सदस्य को बर्खास्त क�
 msgid "Fire minister"
 msgstr "मंत्री को बर्खास्त करें"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:299
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:303
 msgid "Fire your manager?"
 msgstr "क्या अपने मैनेजर को निकाल दें?"
 
@@ -9937,7 +9959,7 @@ msgstr "फ़ॉन्ट बदल दिया गया"
 msgid "for"
 msgstr "के लिए"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:117
+#: src/components/_economy/manager/ManagerCareButton.tsx:120
 msgid "for {durationHours}h. One pick per day, boosts stack."
 msgstr "{durationHours} घंटे के लिए। हर दिन एक पिक, बूस्ट्स स्टैक होते हैं।"
 
@@ -10056,7 +10078,7 @@ msgstr "विश्व विकास में गठबंधन के ह�
 msgid "From the development of the regions held"
 msgstr "क्षेत्रों के विकास से"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:368
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:381
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:114
 msgid "Frozen"
 msgstr "जमा हुआ"
@@ -10129,7 +10151,7 @@ msgstr "पाना"
 msgid "Gain XP by finishing missions."
 msgstr "मिशन पूरे करके XP हासिल करें।"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:301
+#: src/components/_economy/employee/TrainingHistory.tsx:300
 msgid "Gained"
 msgstr "प्राप्त की"
 
@@ -10380,11 +10402,11 @@ msgstr "गिवअवे"
 msgid "Giveaways and polls"
 msgstr "गिवअवे और पोल"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:931
+#: src/components/_economy/employee/employee.frontConfig.tsx:950
 msgid "Given at 00:00 UTC to whoever works beside them then, and kept until the next reset, even if someone changes company."
 msgstr "यह उस समय उनके साथ काम करने वाले व्यक्ति को 00:00 UTC पर दिया जाता है और अगले रीसेट तक बना रहता है, भले ही कोई व्यक्ति कंपनी बदल ले।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:970
+#: src/components/_economy/employee/employee.frontConfig.tsx:989
 msgid "Gives coworkers <0>{trainerSessions}</0> extra training sessions a day, shared between them"
 msgstr "सहकर्मियों को रोज़ाना <0>{trainerSessions}</0> अतिरिक्त ट्रेनिंग सेशन मिलते हैं, जो उनके बीच बाँटे जाते हैं।"
 
@@ -10397,7 +10419,7 @@ msgid "Globe view isn't supported on this device"
 msgstr "इस डिवाइस पर ग्लोब व्यू सपोर्ट नहीं करता है"
 
 #: src/components/_economy/inventory/Inventory.tsx:588
-#: src/components/_user/UserEquipments.tsx:395
+#: src/components/_user/UserEquipments.tsx:401
 #: src/utils/translations.tsx:248
 msgid "Gloves"
 msgstr "दस्ताने"
@@ -10448,7 +10470,7 @@ msgstr ""
 msgid "Gold MU League Champion"
 msgstr "Gold MU लीग चैंपियन"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:196
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:202
 msgid "Gone"
 msgstr "गया"
 
@@ -10730,12 +10752,13 @@ msgstr "वहाँ पर लटका हुआ"
 #: src/components/_economy/company/CompanyTags.tsx:105
 #: src/components/_economy/employee/CandidateCard.tsx:165
 #: src/components/_economy/employee/employee.frontConfig.tsx:142
+#: src/components/_economy/employee/EmployeeProfile.tsx:138
 #: src/components/_economy/employee/employeeStats.tsx:483
 #: src/components/_economy/employee/employeeStats.tsx:521
-#: src/components/_economy/employee/employeeStats.tsx:880
+#: src/components/_economy/employee/employeeStats.tsx:914
 #: src/components/_economy/employee/EmployeeTooltip.tsx:114
 #: src/components/_economy/employee/TrainingCard.tsx:89
-#: src/components/_economy/employee/WorkforceSummary.tsx:223
+#: src/components/_economy/employee/WorkforceTeam.tsx:73
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:151
 msgid "Happiness"
 msgstr "खुशी"
@@ -10883,7 +10906,7 @@ msgid "Heavy Ammo"
 msgstr "भारी गोला-बारूद"
 
 #: src/components/_economy/inventory/Inventory.tsx:586
-#: src/components/_user/UserEquipments.tsx:309
+#: src/components/_user/UserEquipments.tsx:315
 #: src/utils/translations.tsx:221
 msgid "Helmet"
 msgstr "हेलमेट"
@@ -10954,7 +10977,7 @@ msgid "Hire {name}"
 msgstr "{name} को काम पर रखें"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:345
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:158
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:162
 msgid "Hire a manager"
 msgstr "प्रबंधक नियुक्त करें"
 
@@ -10974,7 +10997,11 @@ msgstr "एक और कर्मचारी रखें!"
 msgid "Hire your first employee!"
 msgstr "अपना पहला कर्मचारी रखें!"
 
-#: src/components/_economy/employee/employeeTags.tsx:288
+#: src/components/_economy/employee/EmployeeProfile.tsx:82
+msgid "Hired"
+msgstr ""
+
+#: src/components/_economy/employee/employeeTags.tsx:302
 msgid "hired {hiredDaysAgo}d ago"
 msgstr "{hiredDaysAgo} दिन पहले काम पर रखा गया"
 
@@ -10998,12 +11025,12 @@ msgstr "7 दिन या उससे अधिक समय पहले क�
 msgid "Hiring an employee costs <0>{hireEnergyCost}</0> and no money. New candidates show up every day."
 msgstr "किसी कर्मचारी को काम पर रखने में <0>{hireEnergyCost}</0> का खर्च आता है और कोई पैसे नहीं लगते। हर दिन नए उम्मीदवार आते हैं।"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:873
+#: src/components/_economy/employee/EmployeeModal.tsx:518
 #: src/components/_military/battle/BattlesHeader.tsx:30
 msgid "History"
 msgstr "इतिहास"
 
-#: src/components/_military/battle/LastHits.tsx:298
+#: src/components/_military/battle/LastHits.tsx:302
 #: src/components/_user/mission/mission.frontConfig.tsx:168
 msgid "Hit"
 msgstr "प्रहार"
@@ -11083,7 +11110,7 @@ msgstr "खुर वाले जूते"
 msgid "Hoof Gloves"
 msgstr "खुर वाले दस्ताने"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:559
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:570
 msgid "Hourly pay"
 msgstr "प्रति घंटा वेतन"
 
@@ -11111,7 +11138,7 @@ msgstr "आप यह संदेश पहले कितनी बार द
 msgid "How many training sessions they can take."
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:193
+#: src/components/_economy/employee/employeeTags.tsx:207
 msgid "How much more or less than the market rate they ask for the same stats. It sets the wage they are paid."
 msgstr "वे उन्हीं आंकड़ों के लिए बाजार दर से कितना कम या ज्यादा मांगते हैं, इसी से तय होता है कि उन्हें कितना वेतन मिलेगा।"
 
@@ -11242,6 +11269,10 @@ msgstr "सुधारने"
 msgid "In a Military Unit, ask your mates for help every {helpCooldownHours}h: each help gives you <0>{healthPerHelp}</0>."
 msgstr "किसी मिलिट्री यूनिट में, हर {helpCooldownHours} घंटे में अपने साथियों से मदद मांगें: हर मदद से आपको <0>{healthPerHelp}</0> मिलता है।"
 
+#: src/components/_economy/employee/WorkforceTeam.tsx:347
+msgid "In disabled companies"
+msgstr ""
+
 #: src/components/_military/battle/MyBattlesRecapCard.tsx:106
 msgid "In line for"
 msgstr "की कतार में"
@@ -11250,11 +11281,11 @@ msgstr "की कतार में"
 msgid "In progress"
 msgstr "जारी है"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:246
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:250
 msgid "inactive"
 msgstr "निष्क्रिय"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:238
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:242
 #: src/components/_political/party/PartyCongressListModal.tsx:135
 #: src/components/_political/party/PartyMembers.tsx:227
 #: src/components/_user/apiToken/ApiTokenList.tsx:175
@@ -11599,7 +11630,7 @@ msgstr "इसका देश मुख्यालय को तेल दे�
 msgid "Its damage counts for no country"
 msgstr "इससे होने वाला नुकसान किसी भी देश के लिए मायने नहीं रखता।"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:485
+#: src/components/_economy/employee/WorkforceReorganize.tsx:493
 msgid "Its employees are paused until it is enabled again."
 msgstr "इसके कर्मचारियों को तब तक रोक दिया गया है, जब तक कि इसे फिर से चालू नहीं कर दिया जाता।"
 
@@ -11624,8 +11655,8 @@ msgid "Jinx"
 msgstr "बदकिस्मती"
 
 #: src/components/_economy/manager/MyJobSection.tsx:47
-msgid "Job"
-msgstr "नौकरी"
+#~ msgid "Job"
+#~ msgstr "नौकरी"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:493
 msgid "Job market"
@@ -11972,7 +12003,7 @@ msgstr "नाइफ कोजी"
 msgid "Knitted Long Johns"
 msgstr "कनिटेड लॉन्ग जोहन्स"
 
-#: src/components/_user/UserEquipments.tsx:293
+#: src/components/_user/UserEquipments.tsx:299
 msgid "Knives do not accept ammo"
 msgstr "चाकुओं में गोला-बारूद का उपयोग नहीं होता"
 
@@ -12038,8 +12069,8 @@ msgid "Last used:"
 msgstr "अंतिम उपयोग:"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:168
-msgid "Last works"
-msgstr "अंतिम रचनाएँ"
+#~ msgid "Last works"
+#~ msgstr "अंतिम रचनाएँ"
 
 #: src/components/_economy/employee/employee.traitMeta.ts:126
 msgid "Late Bloomer"
@@ -12220,7 +12251,7 @@ msgstr "छोड़ दिया"
 msgid "Left the MU"
 msgstr "MU छोड़ दिया"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:95
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:93
 msgid "Left to decide: {picked}"
 msgstr "तय करने के लिए बचे: {picked}"
 
@@ -12692,17 +12723,18 @@ msgstr "लेफ्टिनेंट जनरल"
 
 #: src/components/_economy/employee/CandidateCard.tsx:160
 #: src/components/_economy/employee/employee.frontConfig.tsx:148
+#: src/components/_economy/employee/EmployeeProfile.tsx:130
 #: src/components/_economy/employee/employeeStats.tsx:369
 #: src/components/_economy/employee/TrainingCard.tsx:88
 #: src/components/_economy/employee/TrainingCard.tsx:651
 msgid "Luck"
 msgstr "लक "
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:129
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:138
 msgid "Luck found {count} toolboxes. Click to claim them."
 msgstr "लक को {count} टूलबॉक्स मिले। उन्हें क्लेम करने के लिए क्लिक करें।"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:131
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:140
 msgid "Luck found a toolbox. Click to claim it."
 msgstr "लक को एक टूलबॉक्स मिला। इसे पाने के लिए क्लिक करें।"
 
@@ -12769,15 +12801,14 @@ msgstr "सदस्यता प्रबंधित करें"
 msgid "Management"
 msgstr "प्रबंधन"
 
-#: src/components/_economy/company/CompanyModal.tsx:87
 #: src/components/_economy/employee/employeeStats.tsx:514
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:316
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:540
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:320
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:551
 #: src/pages/company/[companyId]/index.tsx:68
 msgid "Manager"
 msgstr "प्रबंधक"
 
-#: src/components/_economy/employee/employeeStats.tsx:807
+#: src/components/_economy/employee/employeeStats.tsx:826
 msgid "Manager care"
 msgstr "प्रबंधक की देखभाल"
 
@@ -12804,7 +12835,7 @@ msgid "Manager resigned"
 msgstr "मैनेजर ने इस्तीफा दे दिया"
 
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:209
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:476
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:487
 #: src/components/_political/country/CountryTaxes.tsx:27
 #: src/components/_political/law/law.frontConfig.tsx:75
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:74
@@ -12815,15 +12846,15 @@ msgstr "प्रबंधक कर"
 msgid "Manager Tax"
 msgstr "प्रबंधक के वेतन पर कर"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:417
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:428
 msgid "Manager wanted"
 msgstr "प्रबंधक की आवश्यकता है"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:323
+#: src/components/_economy/employee/WorkforceSummary.tsx:225
 msgid "Managers"
 msgstr "प्रबंधकों"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:107
+#: src/components/_economy/employee/EstimatedProfit.tsx:110
 msgid "Manufactured goods are valued minus the raws they use. Below zero, selling the raws would earn more."
 msgstr "निर्मित वस्तुओं का मूल्य उनमें इस्तेमाल हुए कच्चे माल को घटाकर आंका जाता है। यदि यह मूल्य शून्य से नीचे चला जाए, तो कच्चे माल को सीधे बेचकर अधिक कमाई हो सकती है।"
 
@@ -12957,7 +12988,7 @@ msgstr "अधिकतम स्तर तक पहुँच गए"
 msgid "Max level reached!"
 msgstr "अधिकतम स्तर प्राप्त हो गया!"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:323
+#: src/components/_economy/employee/TrainingHistory.tsx:322
 msgid "Max potential"
 msgstr "अधिकतम पोटेंशियल"
 
@@ -12971,7 +13002,6 @@ msgid "Max rarity"
 msgstr "अधिकतम दुर्लभता"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:468
-#: src/components/_economy/employee/EmployeeModal.tsx:402
 msgid "Maxed"
 msgstr "अधिकतम"
 
@@ -13121,8 +13151,8 @@ msgstr "सदस्यता निलंबित"
 msgid "Memorandum"
 msgstr "ज्ञापन"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:503
-#: src/components/_economy/employee/employee.frontConfig.tsx:531
+#: src/components/_economy/employee/employee.frontConfig.tsx:522
+#: src/components/_economy/employee/employee.frontConfig.tsx:550
 msgid "Men only."
 msgstr "केवल पुरूष।"
 
@@ -13415,8 +13445,8 @@ msgstr "पुरुष-द्वेषी"
 msgid "Misogynist"
 msgstr "स्री जाति से द्वेष करनेवाला"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:126
-#: src/components/_economy/employee/TrainingHistory.tsx:265
+#: src/components/_economy/employee/TrainingHistory.tsx:125
+#: src/components/_economy/employee/TrainingHistory.tsx:264
 msgid "Missed"
 msgstr ""
 
@@ -13425,7 +13455,7 @@ msgstr ""
 msgid "Missed, {chance}% chance"
 msgstr ""
 
-#: src/components/_economy/inventory/ItemRecipe.tsx:68
+#: src/components/_economy/inventory/ItemRecipe.tsx:78
 msgid "Missing <0>{missing}</0> to produce"
 msgstr "उत्पादन के लिए <0>{missing}</0> की कमी है।"
 
@@ -13525,7 +13555,7 @@ msgstr "मनोबल बढ़ाना"
 msgid "Morale from 0 to 100, neutral at {neutral}."
 msgstr "मनोबल 0 से 100 तक, {neutral} पर तटस्थ।"
 
-#: src/components/_economy/employee/employeeStats.tsx:881
+#: src/components/_economy/employee/employeeStats.tsx:915
 msgid "Morale is set live by traits and conditions."
 msgstr "मनोबल, गुणों और परिस्थितियों से तय होता है।"
 
@@ -13594,8 +13624,8 @@ msgid "Motions"
 msgstr "प्रस्ताव"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:414
-#: src/components/_economy/employee/EmployeeModal.tsx:421
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:285
+#: src/components/_economy/employee/EmployeeMenu.tsx:98
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:289
 msgid "Move"
 msgstr "कदम"
 
@@ -13659,7 +13689,7 @@ msgstr "क्या आप अपने प्रबंधक को स्थ�
 msgid "Moved"
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:667
+#: src/components/_economy/employee/employeeStats.tsx:686
 msgid "Moved recently"
 msgstr "हाल ही में कहीं और चले गए"
 
@@ -13806,7 +13836,8 @@ msgstr "मेरी पार्टी सूची"
 msgid "My tier {0}"
 msgstr "मेरा टियर {0}"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:177
+#: src/components/_economy/company/CompaniesActions.tsx:119
+#: src/components/_economy/employee/WorkforceSummary.tsx:116
 msgid "My workforce"
 msgstr "मेरा कार्यबल"
 
@@ -13916,7 +13947,7 @@ msgstr "नकारात्मक भाड़े के सैनिक प�
 msgid "Negotiate: mixed grapes"
 msgstr "मोल-भाव करें: मिश्रित अंगूर"
 
-#: src/components/_economy/employee/employeeTags.tsx:217
+#: src/components/_economy/employee/employeeTags.tsx:231
 #: src/components/_economy/employee/training.frontConfig.tsx:166
 msgid "Negotiation"
 msgstr "बातचीत"
@@ -13997,7 +14028,7 @@ msgstr "नेको टैंक"
 msgid "Nemesis"
 msgstr "कट्टर दुश्मन"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:329
+#: src/components/_economy/employee/TrainingHistory.tsx:328
 msgid "Never Common"
 msgstr ""
 
@@ -14221,7 +14252,7 @@ msgstr "अगला"
 msgid "Next event ({nextCount} left)"
 msgstr "अगली घटना ({nextCount} बाकी)"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:328
+#: src/components/_economy/employee/TrainingHistory.tsx:327
 msgid "Next hand"
 msgstr ""
 
@@ -14266,7 +14297,7 @@ msgstr "अगला टिक"
 msgid "Next tier {currentTier}"
 msgstr "अगला स्तर {currentTier}"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:452
+#: src/components/_economy/employee/EmployeeModal.tsx:272
 msgid "Next to train"
 msgstr "ट्रेन के बगल में"
 
@@ -14356,6 +14387,10 @@ msgstr ""
 msgid "No candidates"
 msgstr ""
 
+#: src/components/_economy/employee/TrainingHistory.tsx:434
+msgid "No cards recorded"
+msgstr ""
+
 #: src/components/_economy/employee/employeeStats.tsx:456
 msgid "No change"
 msgstr "कोई परिवर्तन नहीं होता है"
@@ -14397,8 +14432,8 @@ msgid "No damages ranking yet."
 msgstr "अभी तक कोई क्षति रैंकिंग नहीं।"
 
 #: src/components/_economy/employee/EmployeeSpecializations.tsx:59
-msgid "No days worked yet"
-msgstr "अभी तक कोई दिन काम नहीं किया है"
+#~ msgid "No days worked yet"
+#~ msgstr "अभी तक कोई दिन काम नहीं किया है"
 
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:421
 msgid "No defensive pact"
@@ -14412,8 +14447,8 @@ msgstr "अभी तक कोई दान नहीं"
 msgid "No effect"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:774
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:296
+#: src/components/_economy/employee/EmployeeTraitList.tsx:76
 msgid "No effect now"
 msgstr "अब कोई असर नहीं"
 
@@ -14425,8 +14460,8 @@ msgstr "कोई प्रभाव नहीं"
 msgid "No emotes found"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:459
-#: src/components/_economy/employee/WorkforceReorganize.tsx:556
+#: src/components/_economy/employee/EmployeeList.tsx:471
+#: src/components/_economy/employee/WorkforceReorganize.tsx:564
 msgid "No employees"
 msgstr "कोई कर्मचारी नहीं"
 
@@ -14458,7 +14493,7 @@ msgstr "अंगूर नहीं"
 msgid "No ground ranking yet."
 msgstr "अभी तक कोई ग्राउंड रैंकिंग नहीं।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:605
+#: src/components/_economy/employee/employee.frontConfig.tsx:624
 msgid "No Happiness loss when storage is full"
 msgstr "स्टोरेज भर जाने पर खुशी (हैप्पीनेस) में कोई कमी नहीं आती"
 
@@ -14501,7 +14536,7 @@ msgstr "अब और नहीं <0/>"
 msgid "No longer on the roster."
 msgstr "अब सूची में नहीं हैं"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:145
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:149
 msgid "No manager"
 msgstr ""
 
@@ -14699,6 +14734,10 @@ msgstr "अभी तक कोई स्किन नहीं है"
 msgid "No State Army expense yet"
 msgstr "अभी तक राज्य की सेना पर कोई खर्च नहीं"
 
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:45
+msgid "No story yet"
+msgstr ""
+
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:355
 msgid "No sworn enemy"
 msgstr "कोई शपथ लिया हुआ दुश्मन नहीं"
@@ -14712,6 +14751,7 @@ msgid "No tier yet"
 msgstr "अभी तक कोई टियर नहीं"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:246
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:233
 msgid "No tool"
 msgstr ""
 
@@ -14729,7 +14769,7 @@ msgid "No trading orders"
 msgstr "कोई व्यापार आदेश नहीं"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:395
-#: src/components/_economy/employee/EmployeeModal.tsx:803
+#: src/components/_economy/employee/EmployeeTraitList.tsx:38
 msgid "No traits"
 msgstr "कोई विशेषता नहीं"
 
@@ -14894,7 +14934,7 @@ msgstr ""
 msgid "Not all forms of helping are treated as boosting or exploiting; the intent will be assessed in line with the list provided above."
 msgstr "सहायता के सभी रूपों को बूस्टिंग या शोषण नहीं माना जाता; उद्देश्य का मूल्यांकन ऊपर दी गई सूची के अनुसार किया जाएगा।"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:215
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:219
 msgid "Not applied while they are away"
 msgstr "उनके बाहर रहने के दौरान लागू नहीं होता"
 
@@ -14914,7 +14954,7 @@ msgstr "बुरा नहीं!"
 msgid "Not built"
 msgstr ""
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:240
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:244
 msgid "Not connected for days: no bonus and no pay until they return."
 msgstr "कई दिनों तक कनेक्ट नहीं रहे: जब तक वे वापस नहीं आते, तब तक कोई बोनस और कोई वेतन नहीं मिलेगा।"
 
@@ -14977,13 +15017,17 @@ msgstr "इस घंटे भुगतान नहीं मिला"
 msgid "Not started"
 msgstr "शुरू नहीं हुआ"
 
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:286
+msgid "Not usable here"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeTooltip.tsx:250
 msgid "not usable in this company"
 msgstr "इस कंपनी में इस्तेमाल के लायक नहीं"
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:261
-msgid "Not usable in this company"
-msgstr "इस कंपनी में इस्तेमाल के लायक नहीं"
+#~ msgid "Not usable in this company"
+#~ msgstr "इस कंपनी में इस्तेमाल के लायक नहीं"
 
 #: src/components/_economy/company/CompanyTags.tsx:75
 msgid "Not working"
@@ -15022,8 +15066,8 @@ msgstr ""
 msgid "Nothing to answer"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:408
-#: src/components/_economy/employee/employee.frontConfig.tsx:426
+#: src/components/_economy/employee/employee.frontConfig.tsx:427
+#: src/components/_economy/employee/employee.frontConfig.tsx:445
 msgid "Nothing while alone."
 msgstr "अकेले होने पर कुछ नहीं"
 
@@ -15173,12 +15217,12 @@ msgstr "कब्ज़े में तेल लगाएँ"
 msgid "Oil upkeep"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:319
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:332
 #: src/components/_other/tour/TutorialStep.tsx:654
 msgid "OK"
 msgstr "ठीक है"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:501
+#: src/components/_economy/employee/EmployeeModal.tsx:311
 msgid "OK, remove them"
 msgstr "ठीक है, उन्हें हटा दें"
 
@@ -15319,7 +15363,7 @@ msgstr ""
 msgid "Only citizens of <0/> can vote."
 msgstr "केवल <0/> के नागरिक ही वोट दे सकते हैं।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:475
+#: src/components/_economy/employee/employee.frontConfig.tsx:494
 #: src/components/_economy/employee/EmployeeTraitArg.tsx:121
 msgid "Only ever from an office romance."
 msgstr "सिर्फ ऑफिस रोमांस से ही।"
@@ -15337,7 +15381,7 @@ msgstr "केवल बिल्कुल सही स्थिति वा�
 msgid "Only MU owners and commanders can register the unit"
 msgstr "केवल MU मालिक और कमांडर ही यूनिट को रजिस्टर कर सकते हैं।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:962
+#: src/components/_economy/employee/employee.frontConfig.tsx:981
 msgid "Only on days they work. Refills at 00:00 UTC."
 msgstr ""
 
@@ -15564,11 +15608,11 @@ msgid "Order the tool put back together"
 msgstr "टूल को दोबारा जोड़ने का आदेश दें।"
 
 #: src/components/_military/battle/ActiveBattlesList.tsx:87
-#: src/components/_military/battle/BattleCountrySide.tsx:133
+#: src/components/_military/battle/BattleCountrySide.tsx:129
 msgid "Orders"
 msgstr "आदेश"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:203
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:235
 msgid "Orders & actions"
 msgstr "आदेश और कार्यवाहियाँ"
 
@@ -15585,6 +15629,10 @@ msgstr "<0/> के आदेश"
 #: src/components/_political/govType/govType.frontConfig.tsx:304
 msgid "Orders on allies' and pact partners' battles cost {0}"
 msgstr "सहयोगियों और समझौते के साझेदारों की लड़ाइयों में आदेश देने की लागत {0} है।"
+
+#: src/components/_economy/employee/WorkforceSummary.tsx:55
+msgid "Organize"
+msgstr ""
 
 #: src/components/_political/map/MapMenu.tsx:280
 msgid "Origin"
@@ -15618,6 +15666,14 @@ msgstr "क्हेल्थ बार खत्म हो गया?"
 #: src/components/_political/partyMotion/PartyMotion.tsx:98
 msgid "Outcome"
 msgstr "परिणाम"
+
+#: src/components/_economy/employee/WorkforceTeam.tsx:67
+msgid "Output"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:116
+msgid "Output /day"
+msgstr ""
 
 #: src/components/_military/damageRanking/DamageRankingSides.tsx:182
 msgid "Overall"
@@ -15728,7 +15784,7 @@ msgid "Paint whole kit"
 msgstr "पूरी किट को रंगें"
 
 #: src/components/_economy/inventory/Inventory.tsx:589
-#: src/components/_user/UserEquipments.tsx:351
+#: src/components/_user/UserEquipments.tsx:357
 #: src/utils/translations.tsx:257
 msgid "Pants"
 msgstr "पैंट"
@@ -15920,9 +15976,9 @@ msgstr "देशभक्तिपूर्ण"
 msgid "Patriotic bonus {0} → {1}"
 msgstr "देशभक्ति बोनस {0} → {1}"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:493
-#: src/components/_economy/employee/WorkforceReorganize.tsx:496
-#: src/components/_economy/employee/WorkforceReorganize.tsx:502
+#: src/components/_economy/employee/WorkforceReorganize.tsx:501
+#: src/components/_economy/employee/WorkforceReorganize.tsx:504
+#: src/components/_economy/employee/WorkforceReorganize.tsx:510
 #: src/components/_other/tour/TutorialGuidesList.tsx:52
 msgid "Paused"
 msgstr "रुका हुआ"
@@ -15941,7 +15997,7 @@ msgstr "रुका हुआ है: यहाँ कोई प्रबंध
 msgid "Paused: nobody works, ages or trains here"
 msgstr "रुका हुआ: यहाँ कोई काम नहीं करता, न कोई उम्र बढ़ाता है और न ही कोई प्रशिक्षण लेता है।"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:485
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:496
 #: src/components/_economy/manager/ManagerOfferRow.tsx:147
 msgid "Pay"
 msgstr "वेतन"
@@ -15952,7 +16008,7 @@ msgstr "वेतन"
 msgid "Pay cut"
 msgstr "वेतन में कटौती"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:258
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:262
 msgid "pay cut pending"
 msgstr "वेतन कटौती लंबित"
 
@@ -15984,8 +16040,8 @@ msgstr "कोर्स के लिए भुगतान करें"
 msgid "Pay less to make a profit"
 msgstr "मुनाफा कमाने के लिए कम भुगतान करें"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:311
-#: src/components/_economy/employee/TrainingHistory.tsx:337
+#: src/components/_economy/employee/TrainingHistory.tsx:310
+#: src/components/_economy/employee/TrainingHistory.tsx:336
 msgid "Pay multiplier"
 msgstr ""
 
@@ -16015,12 +16071,12 @@ msgstr "भुगतान सफल! खेल का समर्थन कर
 msgid "Payout"
 msgstr "भुगतान"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:157
-#: src/components/_economy/employee/EstimatedProfit.tsx:359
+#: src/components/_economy/employee/EstimatedProfit.tsx:160
+#: src/components/_economy/employee/EstimatedProfit.tsx:367
 msgid "Payroll"
 msgstr "पेरोल"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:510
+#: src/components/_economy/employee/WorkforceSummary.tsx:412
 msgid "Payroll of all your companies, employees and managers, divided by the production it banks."
 msgstr "आपकी सभी कंपनियों, कर्मचारियों और प्रबंधकों का पेरोल, जिसे उससे होने वाले उत्पादन से विभाजित किया गया है।"
 
@@ -16075,7 +16131,7 @@ msgstr "हर दिन"
 msgid "per day to <0/>."
 msgstr "प्रति दिन <0/>"
 
-#: src/components/_economy/company/CompanyProduce.tsx:134
+#: src/components/_economy/company/CompanyProduce.tsx:137
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:128
 #: src/components/_political/region/ResistanceBar.tsx:78
 msgid "Per hour"
@@ -16097,7 +16153,7 @@ msgstr "प्रति मिशन"
 msgid "Per pact"
 msgstr "समझौते के अनुसार"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:204
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:208
 msgid "Per point"
 msgstr "प्रति अंक"
 
@@ -16117,7 +16173,7 @@ msgstr ""
 msgid "Permanently dissolve the alliance."
 msgstr "गठबंधन को स्थायी रूप से भंग कर दें।"
 
-#: src/components/_economy/employee/employeeStats.tsx:674
+#: src/components/_economy/employee/employeeStats.tsx:693
 msgid "Personal morale"
 msgstr "व्यक्तिगत मनोबल"
 
@@ -16157,7 +16213,7 @@ msgstr ""
 msgid "Pick {cardTitle}"
 msgstr "{cardTitle} चुनें"
 
-#: src/components/_economy/employee/EmployeeList.tsx:376
+#: src/components/_economy/employee/EmployeeList.tsx:384
 #: src/components/_economy/employee/RecruitModal.tsx:322
 msgid "Pick a candidate"
 msgstr "एक उम्मीदवार चुनें"
@@ -16171,7 +16227,7 @@ msgstr "एक उम्मीदवार चुनें!"
 #: src/components/_economy/company/CompanyRoom.tsx:267
 #: src/components/_economy/company/CompanyRoomPanels.tsx:464
 #: src/components/_economy/company/RoomTraining.tsx:538
-#: src/components/_economy/employee/EmployeeModal.tsx:398
+#: src/components/_economy/employee/EmployeeModal.tsx:253
 #: src/components/_economy/employee/TrainingDraftModal.tsx:788
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Pick a card"
@@ -16219,7 +16275,7 @@ msgstr "एक चुनें, बाकी सब खो जाएंगे।
 msgid "Pick up to {maxItemsPerListing} weapons or equipment in perfect condition to put on sale."
 msgstr "बिक्री के लिए अधिकतम {maxItemsPerListing} बिल्कुल सही हालत वाले हथियार या उपकरण चुनें।"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:372
+#: src/components/_economy/employee/TrainingHistory.tsx:371
 msgid "Picked"
 msgstr "उठाया"
 
@@ -16308,7 +16364,7 @@ msgstr ""
 msgid "Players currently in this region."
 msgstr "इस क्षेत्र में वर्तमान में मौजूद खिलाड़ी।"
 
-#: src/components/_military/battle/BattleHeader.tsx:281
+#: src/components/_military/battle/BattleHeader.tsx:246
 msgid "Players watching this battle right now (refreshes every 30 seconds)."
 msgstr "इस समय इस लड़ाई को देख रहे खिलाड़ी (हर 30 सेकंड में अपडेट होता है)।"
 
@@ -16689,7 +16745,7 @@ msgstr "गोपनीयता"
 msgid "Private"
 msgstr "प्राइवेट"
 
-#: src/components/_military/battle/LastHits.tsx:355
+#: src/components/_military/battle/LastHits.tsx:359
 #: src/components/_military/damageRanking/DamageRankingList.tsx:111
 #: src/components/_military/damageRanking/DamageRankingList.tsx:121
 msgid "Private Mercenaries"
@@ -16724,7 +16780,7 @@ msgstr "केवल प्रो"
 msgid "Probability of landing a critical hit"
 msgstr "क्रिटिकल हिट लगने की संभावना"
 
-#: src/components/_economy/company/ProduceButton.tsx:88
+#: src/components/_economy/company/ProduceButton.tsx:91
 #: src/components/_economy/company/StockButton.tsx:65
 #: src/components/_user/mission/mission.frontConfig.tsx:731
 msgid "Produce"
@@ -16753,13 +16809,13 @@ msgstr "उत्पादित वस्तु बदल दी गई!"
 #: src/components/_economy/company/CompanyTags.tsx:68
 #: src/components/_economy/employee/CandidateCard.tsx:155
 #: src/components/_economy/employee/employee.frontConfig.tsx:131
-#: src/components/_economy/employee/EmployeeModal.tsx:857
+#: src/components/_economy/employee/EmployeeHistory.tsx:22
+#: src/components/_economy/employee/EmployeeProfile.tsx:98
 #: src/components/_economy/employee/employeeStats.tsx:247
 #: src/components/_economy/employee/employeeStats.tsx:264
 #: src/components/_economy/employee/employeeStats.tsx:455
-#: src/components/_economy/employee/employeeStats.tsx:765
+#: src/components/_economy/employee/employeeStats.tsx:784
 #: src/components/_economy/employee/TrainingCard.tsx:87
-#: src/components/_economy/employee/WorkforceSummary.tsx:209
 #: src/components/_economy/strategicResource/StrategicResourceEffect.tsx:51
 #: src/components/_economy/work/WorkChart.tsx:266
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:193
@@ -16778,10 +16834,10 @@ msgid "Production at 100"
 msgstr "100 पर उत्पादन"
 
 #: src/components/_economy/company/CompanyProductionBonusTag.tsx:46
-#: src/components/_economy/employee/employeeStats.tsx:611
+#: src/components/_economy/employee/employeeStats.tsx:617
 #: src/components/_economy/employee/EmployeeTooltip.tsx:129
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:185
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:568
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:189
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:579
 msgid "Production bonus"
 msgstr "उत्पादन बोनस"
 
@@ -16802,12 +16858,12 @@ msgstr "यह प्रोडक्शन पॉइंट्स रख सक�
 msgid "Production points made per day at the current rate, bonuses included."
 msgstr "मौजूदा दर के अनुसार, बोनस सहित प्रतिदिन बनने वाले प्रोडक्शन पॉइंट्स"
 
-#: src/components/_economy/company/CompanyProduce.tsx:107
+#: src/components/_economy/company/CompanyProduce.tsx:110
 msgid "Production storage"
 msgstr "उत्पादन भंडारण"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:142
-#: src/components/_economy/employee/EstimatedProfit.tsx:354
+#: src/components/_economy/employee/EstimatedProfit.tsx:145
+#: src/components/_economy/employee/EstimatedProfit.tsx:362
 #: src/components/_economy/work/WorkList.tsx:49
 msgid "Production value"
 msgstr "उत्पादन मूल्य"
@@ -16836,9 +16892,9 @@ msgstr "केवल पेशेवर (5+ प्रतिष्ठा)"
 msgid "Profile"
 msgstr "प्रोफ़ाइल"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:168
-#: src/components/_economy/employee/EstimatedProfit.tsx:369
-#: src/components/_economy/employee/WorkforceSummary.tsx:216
+#: src/components/_economy/employee/EstimatedProfit.tsx:171
+#: src/components/_economy/employee/EstimatedProfit.tsx:377
+#: src/components/_economy/employee/WorkforceTeam.tsx:86
 #: src/components/_economy/work/WorkList.tsx:75
 msgid "Profit"
 msgstr "लाभ"
@@ -17031,7 +17087,7 @@ msgstr "क्विंटेसेंस स्टिल"
 msgid "Quit"
 msgstr "छोड़ना"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:854
+#: src/components/_economy/employee/employee.frontConfig.tsx:873
 msgid "Quits below <0>{flightRiskQuitThreshold}</0> happiness instead of {quitThreshold}"
 msgstr "{quitThreshold} के बजाय <0>{flightRiskQuitThreshold}</0> से कम खुशी होने पर नौकरी छोड़ देते हैं।"
 
@@ -17067,7 +17123,7 @@ msgstr "रैंडम विशेषता, रैंडम स्टेट �
 msgid "Rank"
 msgstr "रैंक"
 
-#: src/components/_military/battle/BattleHeader.tsx:362
+#: src/components/_military/battle/BattleHeader.tsx:380
 msgid "Ranking"
 msgstr "रैंकिंग"
 
@@ -17120,7 +17176,7 @@ msgstr "दुर्लभ + ट्रेनिंग कार्ड"
 msgid "Rarities"
 msgstr ""
 
-#: src/components/_economy/employee/TrainingHistory.tsx:367
+#: src/components/_economy/employee/TrainingHistory.tsx:366
 msgid "Rarity"
 msgstr "दुर्लभ वस्तु"
 
@@ -17350,7 +17406,7 @@ msgstr "भर्ती"
 
 #: src/components/_economy/company/CompanyRoom.tsx:422
 #: src/components/_economy/company/RoomRecruiting.tsx:134
-#: src/components/_economy/employee/EmployeeList.tsx:379
+#: src/components/_economy/employee/EmployeeList.tsx:387
 #: src/components/_economy/employee/RecruitModal.tsx:351
 #: src/components/_economy/employee/RecruitModal.tsx:500
 msgctxt "verb: hire employees"
@@ -17433,7 +17489,7 @@ msgstr "रेफर करने वाला निर्धारित क�
 msgid "Referrer username"
 msgstr "रेफर करने वाले का उपयोगकर्ता नाम"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:975
+#: src/components/_economy/employee/employee.frontConfig.tsx:994
 msgid "Refills at 00:00 UTC."
 msgstr "00:00 UTC पर रीफिल होता है।"
 
@@ -17499,7 +17555,7 @@ msgstr "का क्षेत्र"
 msgid "Region transfer"
 msgstr "क्षेत्र हस्तांतरण"
 
-#: src/components/_economy/employee/employeeStats.tsx:668
+#: src/components/_economy/employee/employeeStats.tsx:687
 msgid "Region under attack"
 msgstr "हमले की चपेट में आया क्षेत्र"
 
@@ -17690,7 +17746,7 @@ msgstr "एक निष्क्रिय कांग्रेस सदस्
 msgid "Remove announcement"
 msgstr "घोषणा हटाएं"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:177
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:171
 msgid "Remove bounty"
 msgstr "इनाम हटाएँ"
 
@@ -17740,7 +17796,7 @@ msgstr ""
 msgid "Remove vote"
 msgstr "वोट हटाएँ"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:306
+#: src/components/_economy/employee/TrainingHistory.tsx:305
 msgid "Removed"
 msgstr "निकाला गया"
 
@@ -17758,7 +17814,7 @@ msgid "Removed from saved"
 msgstr "सहेजे गए से हटाया गया"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:358
-#: src/components/_economy/employee/EmployeeModal.tsx:414
+#: src/components/_economy/employee/EmployeeMenu.tsx:90
 #: src/components/_economy/employee/EmployeeRenameModal.tsx:83
 #: src/components/_political/government/Government.tsx:220
 #: src/components/_user/user/SkillPresetsModal.tsx:231
@@ -17881,7 +17937,7 @@ msgstr "गिवअवे की रिपोर्ट करें"
 msgid "Report message"
 msgstr "संदेश की रिपोर्ट करें"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:537
+#: src/components/_economy/employee/EmployeeMenu.tsx:106
 msgid "Report name"
 msgstr "नाम की रिपोर्ट करें"
 
@@ -17951,17 +18007,17 @@ msgstr "सभी फिर से रोल करें"
 msgid "Reroll Mission"
 msgstr "मिशन पुनः रोल करें"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:703
+#: src/components/_economy/employee/WorkforceReorganize.tsx:706
 #: src/components/_user/user/UserSkills.tsx:289
 #: src/components/_user/user/UserSkillsLine.tsx:63
 msgid "Reset"
 msgstr "रीसेट"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:544
+#: src/components/_economy/employee/EmployeeMenu.tsx:119
 msgid "Reset name"
 msgstr "नाम पहले जैसा करें"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:550
+#: src/components/_economy/employee/EmployeeMenu.tsx:125
 msgid "Reset Name"
 msgstr "नाम रीसेट करें"
 
@@ -18233,7 +18289,7 @@ msgstr "धन वापसी (MU/उपयोगकर्ताओं से �
 msgid "Rolled {rolled}"
 msgstr "रोल किया गया {rolled}"
 
-#: src/components/_economy/employee/employeeTags.tsx:200
+#: src/components/_economy/employee/employeeTags.tsx:214
 msgid "Rolled at hire"
 msgstr "भर्ती के समय रोल किया गया"
 
@@ -18413,7 +18469,7 @@ msgstr "राउंड समाप्त होने वाला है"
 msgid "Round ended"
 msgstr "राउंड समाप्त हुआ"
 
-#: src/components/_military/battle/BattleSystem.tsx:479
+#: src/components/_military/battle/BattleSystem.tsx:480
 msgid "Round ETA"
 msgstr "राउंड ETA"
 
@@ -18444,7 +18500,7 @@ msgstr "नियम"
 msgid "Run in elections"
 msgstr "चुनाव लड़ें"
 
-#: src/components/_economy/employee/employeeStats.tsx:827
+#: src/components/_economy/employee/employeeStats.tsx:846
 msgid "Running"
 msgstr "दौड़ना"
 
@@ -18561,7 +18617,7 @@ msgstr "सांता की पतलून"
 #: src/components/_common/DiscordLinkModal.tsx:85
 #: src/components/_economy/company/CompanyReorderModal.tsx:135
 #: src/components/_economy/employee/TeamBuilder.tsx:573
-#: src/components/_economy/employee/WorkforceReorganize.tsx:712
+#: src/components/_economy/employee/WorkforceReorganize.tsx:715
 #: src/components/_economy/manager/ManagerOfferFormModal.tsx:199
 #: src/components/_economy/manager/ManagerRateFormModal.tsx:135
 #: src/components/_military/order/BattleOrderList.tsx:220
@@ -18587,9 +18643,9 @@ msgstr "वर्तमान सहेजें"
 msgid "Save poll"
 msgstr "पोल सेव करें"
 
-#: src/components/_economy/company/CompanyRooms.tsx:675
+#: src/components/_economy/company/CompanyRooms.tsx:600
 #: src/components/_economy/employee/TeamBuilder.tsx:691
-#: src/components/_economy/employee/WorkforceReorganize.tsx:357
+#: src/components/_economy/employee/WorkforceReorganize.tsx:363
 msgid "Save this setup?"
 msgstr "क्या यह सेटअप सेव करें?"
 
@@ -18656,7 +18712,7 @@ msgstr "विज्ञान इसकी पुष्टि करता ह�
 msgid "Science confirms it: ham works. The whole shift runs faster."
 msgstr "विज्ञान इसकी पुष्टि करता है: हैम काम करता है। पूरा सिस्टम तेज़ी से चलता है।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:956
+#: src/components/_economy/employee/employee.frontConfig.tsx:975
 msgid "Scouts <0>{recruiterScouts}</0> recruit hand a day for any of your companies: rarer candidates, as if you had <1>+{recruiterBoost}</1> Management"
 msgstr ""
 
@@ -18961,7 +19017,7 @@ msgstr "अपने देश के लिए स्वागत लेख स
 msgid "Set a welcome article for your country<0/>"
 msgstr "अपने देश के लिए स्वागत लेख सेट करें<0/>"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:190
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:186
 msgid "Set bounty"
 msgstr "इनाम निर्धारित करें"
 
@@ -18994,7 +19050,7 @@ msgstr "इसे स्थापित!"
 msgid "Set new party ethics (no longer in the game)"
 msgstr "पार्टी की नई नीतियाँ निर्धारित करें (no longer in the game)"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:140
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:136
 msgid "Set order"
 msgstr "आदेश निर्धारित करें"
 
@@ -19427,11 +19483,12 @@ msgid "Specialist"
 msgstr "विशेषज्ञ"
 
 #: src/components/_economy/employee/employee.traitMeta.ts:88
-#: src/components/_economy/employee/EmployeeSpecializations.tsx:54
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:52
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:58
 msgid "Specialization"
 msgstr "विशेषीकरण"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:795
+#: src/components/_economy/employee/WorkforceReorganize.tsx:798
 msgid "Specialization maxed"
 msgstr "विशेषज्ञता का स्तर अधिकतम हो गया है"
 
@@ -19581,6 +19638,7 @@ msgstr "क्रांति शुरू करें"
 msgid "Start the liberation battle?"
 msgstr ""
 
+#: src/components/_military/battle/BattleHeader.tsx:236
 #: src/components/_military/tournament/TournamentHeader.tsx:71
 #: src/components/_military/war/WarHeader.tsx:58
 msgid "Started"
@@ -19591,8 +19649,8 @@ msgid "Started <0/>"
 msgstr "<0/> शुरू हुआ"
 
 #: src/components/_military/battle/BattleHeader.tsx:267
-msgid "Started<0/><1/>"
-msgstr "शुरू हुआ<0/><1/>"
+#~ msgid "Started<0/><1/>"
+#~ msgstr "शुरू हुआ<0/><1/>"
 
 #: src/components/_user/mission/MissionsList.tsx:277
 msgid "Starting"
@@ -19659,9 +19717,9 @@ msgstr "सांख्यिकीय रूप से इतना बदक�
 msgid "Statistically rigged"
 msgstr "सांख्यिकीय रूप से धांधली की गई"
 
-#: src/components/_economy/company/CompanyModal.tsx:99
-#: src/components/_economy/employee/EmployeeModal.tsx:815
+#: src/components/_economy/company/CompanyModal.tsx:118
 #: src/components/_economy/employee/EmployeeTooltip.tsx:120
+#: src/components/_economy/employee/WorkforceSummary.tsx:59
 #: src/pages/company/[companyId]/index.tsx:80
 #: src/pages/war/[warId]/index.tsx:64
 msgid "Stats"
@@ -19718,7 +19776,7 @@ msgstr "चरण इनाम"
 msgid "Steps to reproduce"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:914
+#: src/components/_economy/employee/employee.frontConfig.tsx:933
 msgid "Still finds toolboxes when storage is full"
 msgstr "स्टोरेज फुल होने पर भी टूलबॉक्स मिल जाते हैं"
 
@@ -19752,11 +19810,11 @@ msgstr "भंडारण"
 msgid "Storage capacity"
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:664
+#: src/components/_economy/employee/employeeStats.tsx:683
 msgid "Storage full"
 msgstr "जगह भर गई है"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:46
+#: src/components/_economy/employee/EmployeeHistory.tsx:27
 msgid "Story"
 msgstr "कहानी"
 
@@ -19865,7 +19923,7 @@ msgstr "हमारा समर्थन करें"
 msgid "Supporter"
 msgstr "समर्थक"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:416
+#: src/components/_economy/employee/EmployeeMenu.tsx:92
 #: src/components/_economy/inventoryAccount/InventoryAccount.tsx:57
 #: src/components/_user/user/UserDropdown.tsx:221
 #: src/components/_user/user/UserDropdown.tsx:230
@@ -20030,11 +20088,11 @@ msgid "Take Care"
 msgstr "देखभाल करें"
 
 #. placeholder {0}: employee.name
-#: src/components/_economy/manager/ManagerCareButton.tsx:140
+#: src/components/_economy/manager/ManagerCareButton.tsx:143
 msgid "Take care of {0}?"
 msgstr "{0} का ध्यान रखें?"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:76
+#: src/components/_economy/manager/ManagerCareButton.tsx:79
 msgid "Take care of an employee"
 msgstr "किसी कर्मचारी की देखभाल करें"
 
@@ -20143,7 +20201,7 @@ msgstr "अपने पॉइंट्स सुरक्षित रखने
 msgid "Tap someone to move them"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:861
+#: src/components/_economy/company/CompanyRooms.tsx:786
 msgid "Tap someone to swap with, or a free seat"
 msgstr ""
 
@@ -20192,7 +20250,7 @@ msgstr "लक्षित क्षेत्र"
 msgid "Target user"
 msgstr "लक्षित उपयोगकर्ता"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:493
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:504
 msgid "Tax"
 msgstr "कर"
 
@@ -20231,6 +20289,10 @@ msgstr "एक अच्छा गुण सिखाता है, कोई �
 
 #: src/components/_economy/employee/training.frontConfig.tsx:130
 msgid "Teaches two good traits at once."
+msgstr ""
+
+#: src/components/_economy/employee/WorkforceSummary.tsx:58
+msgid "Team"
 msgstr ""
 
 #. placeholder {0}: tournamentTeam.number
@@ -20484,7 +20546,7 @@ msgstr "डिफ़ॉल्ट इकाई, जो अपने देश क
 msgid "The demand"
 msgstr "न डिमांड"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:797
+#: src/components/_economy/employee/WorkforceReorganize.tsx:800
 msgid "The difference once the moved employees have maxed specialization in their new company's good, against them maxed where they are now."
 msgstr "स्थानांतरित कर्मचारियों के नई कंपनी के सामान में विशेषज्ञता का स्तर अधिकतम करने के बाद का अंतर, उनकी वर्तमान कंपनी में विशेषज्ञता का स्तर अधिकतम होने की स्थिति की तुलना में।"
 
@@ -20972,7 +21034,7 @@ msgstr "वर्कशॉप अब एक जंगल बन गई है।
 msgid "Their coworkers"
 msgstr "उनके सहकर्मी"
 
-#: src/components/_military/battle/LastHits.tsx:359
+#: src/components/_military/battle/LastHits.tsx:363
 #: src/components/_military/damageRanking/DamageRankingList.tsx:117
 msgid "Their damage counts for no country."
 msgstr "उनका डैमेज किसी भी देश के खाते में नहीं गिना जाता।"
@@ -20993,11 +21055,11 @@ msgstr "उनके ग्राउंड पॉइंट्स किसी �
 msgid "Their Luck"
 msgstr "उनकी किस्मत"
 
-#: src/components/_economy/employee/employeeStats.tsx:809
+#: src/components/_economy/employee/employeeStats.tsx:828
 msgid "Their manager's daily pick: +{happinessBoost} Happiness for {durationHours}h, boosts stack."
 msgstr "उनके मैनेजर की रोज़ाना पसंद: {durationHours} घंटे के लिए +{happinessBoost} खुशी। बूस्ट एक-दूसरे के साथ जुड़ते हैं।"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:106
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:107
 msgid "Their next hand is never Common."
 msgstr ""
 
@@ -21009,7 +21071,7 @@ msgstr ""
 msgid "Their output: every {OUTPUT_DIVISOR} Production banks one production point per hour, before bonuses."
 msgstr "उनका आउटपुट: हर {OUTPUT_DIVISOR} प्रोडक्शन पर, बोनस से पहले, हर घंटे एक प्रोडक्शन पॉइंट जमा होता है।"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:829
+#: src/components/_economy/employee/employee.frontConfig.tsx:848
 msgid "Their pay multiplier rises by <0>{climberDrift}</0> every week hired"
 msgstr ""
 
@@ -21033,7 +21095,7 @@ msgstr "उन्हें आपसे <0>{amount}</0> और गेम से 
 msgid "They get through it somehow, and nobody mentions it again."
 msgstr "वे किसी तरह इससे उबर जाते हैं और फिर कोई भी इस बारे में दोबारा बात नहीं करता।"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:300
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:304
 msgid "They keep what they earned."
 msgstr "वे अपनी कमाई अपने पास रखते हैं।"
 
@@ -21041,11 +21103,11 @@ msgstr "वे अपनी कमाई अपने पास रखते ह
 msgid "They laugh too. {name} and {partnerName} are old friends now, and share a barber."
 msgstr "वे भी हँसते हैं। {name} और {partnerName} अब पुराने दोस्त हैं और एक ही नाई के पास बाल कटवाते हैं।"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:699
+#: src/components/_economy/employee/EmployeeModal.tsx:457
 msgid "They left the company"
 msgstr "उन्होंने कंपनी छोड़ दी।"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:199
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:205
 msgid "They left the company."
 msgstr "उन्होंने कंपनी छोड़ दी।"
 
@@ -21111,11 +21173,11 @@ msgstr "यह इनाम केवल नागरिकों के लि�
 msgid "This can end with someone leaving your company for good."
 msgstr "इसका अंत किसी के हमेशा के लिए आपकी कंपनी छोड़ने के साथ हो सकता है।"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:121
+#: src/components/_economy/manager/ManagerCareButton.tsx:124
 msgid "This company has no employees"
 msgstr "इस कंपनी में कोई कर्मचारी नहीं है"
 
-#: src/components/_economy/employee/EmployeeList.tsx:272
+#: src/components/_economy/employee/EmployeeList.tsx:280
 msgid "This company is disabled and earns nothing. Once re-enabled, it would earn this much a day."
 msgstr "यह कंपनी बंद है और कुछ भी नहीं कमाती। दोबारा चालू होने पर, यह हर दिन इतनी कमाई करेगी।"
 
@@ -21282,11 +21344,11 @@ msgid "This round only"
 msgstr "केवल यह राउंड"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:552
-#: src/components/_economy/employee/WorkforceReorganize.tsx:820
+#: src/components/_economy/employee/WorkforceReorganize.tsx:823
 msgid "This setup could not be simulated."
 msgstr "इस सेटअप का सिमुलेशन नहीं किया जा सका।"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:745
+#: src/components/_economy/employee/WorkforceReorganize.tsx:748
 msgid "This setup right after the move, with every trait applied. Whoever changes company starts over on the time they have spent there."
 msgstr "हर गुण लागू होने के बाद, जगह बदलते ही यह सेटअप ऐसा होगा। जो भी कंपनी बदलेगा, उस कंपनी में बिताया गया उसका समय फिर से शून्य से शुरू होगा।"
 
@@ -21302,7 +21364,7 @@ msgstr "इस टूर्नामेंट में उपकरणों �
 msgid "This user is not part of any family group"
 msgstr "यह उपयोगकर्ता किसी भी परिवार समूह का हिस्सा नहीं है"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:141
+#: src/components/_economy/manager/ManagerCareButton.tsx:144
 msgid "This uses your pick for today. The next one opens at 00:00 UTC."
 msgstr "इससे आज के लिए आपका एक मौका इस्तेमाल हो जाएगा। अगला मौका 00:00 UTC पर मिलेगा।"
 
@@ -21374,7 +21436,7 @@ msgid "TikTok video"
 msgstr ""
 
 #: src/components/_economy/transaction/TransactionTableRow.tsx:52
-#: src/components/_military/battle/LastHits.tsx:386
+#: src/components/_military/battle/LastHits.tsx:390
 msgid "Time"
 msgstr "समय"
 
@@ -21542,7 +21604,6 @@ msgstr "एक प्रतिद्वंद्वी कंपनी से �
 
 #: src/components/_economy/company/CompanyRoom.tsx:300
 #: src/components/_economy/employee/employee.traitMeta.ts:87
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:287
 #: src/components/_economy/employee/EmployeeTooltip.tsx:223
 #: src/components/_economy/employee/EmployeeTooltip.tsx:234
 #: src/components/_economy/employee/ToolSelectorModal.tsx:123
@@ -21562,7 +21623,7 @@ msgstr "टूल बोनस"
 msgid "Tool crafted"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:74
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:76
 msgid "Tool given"
 msgstr "टूल दे दिया गया"
 
@@ -21570,7 +21631,7 @@ msgstr "टूल दे दिया गया"
 msgid "Tool Scraps"
 msgstr "औज़ारों के पुर्ज़े"
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:96
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:98
 #: src/components/_economy/inventory/Inventory.tsx:778
 msgid "Tool taken back"
 msgstr "टूल वापस ले लिया गया"
@@ -21598,7 +21659,7 @@ msgid "Toolbox per hour"
 msgstr "प्रति घंटा टूलबॉक्स"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:543
-#: src/components/_economy/employee/WorkforceSummary.tsx:547
+#: src/components/_economy/employee/WorkforceSummary.tsx:449
 msgid "Toolboxes per day"
 msgstr "प्रति दिन टूल बॉक्स"
 
@@ -21614,8 +21675,8 @@ msgid "Tools crafted"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:247
-msgid "Tools give a boost to <0>Production</0>. They come out of <1>Toolboxes</1>, found by your employees' Luck."
-msgstr "टूल्स से <0>उत्पादन</0> बढ़ता है। ये <1>टूलबॉक्स</1> से मिलते हैं, जिन्हें आपके कर्मचारियों की किस्मत से हासिल किया जाता है।"
+#~ msgid "Tools give a boost to <0>Production</0>. They come out of <1>Toolboxes</1>, found by your employees' Luck."
+#~ msgstr "टूल्स से <0>उत्पादन</0> बढ़ता है। ये <1>टूलबॉक्स</1> से मिलते हैं, जिन्हें आपके कर्मचारियों की किस्मत से हासिल किया जाता है।"
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:261
 #: src/components/_social/ArticleList.tsx:220
@@ -21687,13 +21748,13 @@ msgstr ""
 
 #: src/components/_economy/employee/employeeStats.tsx:190
 #: src/components/_economy/employee/employeeStats.tsx:577
-#: src/components/_economy/employee/employeeStats.tsx:759
-#: src/components/_economy/employee/employeeTags.tsx:245
-#: src/components/_economy/employee/WorkforceSummary.tsx:330
+#: src/components/_economy/employee/employeeStats.tsx:778
+#: src/components/_economy/employee/employeeTags.tsx:259
+#: src/components/_economy/employee/WorkforceSummary.tsx:232
 #: src/components/_economy/inventoryAccount/InventoryAccount.tsx:128
 #: src/components/_economy/itemTrading/TradingOrders.tsx:55
 #: src/components/_economy/itemTrading/TradingOrders.tsx:86
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:212
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:216
 #: src/components/_economy/work/WorkChart.tsx:236
 #: src/components/_military/battle/BattleDamageBonuses.tsx:277
 #: src/components/_military/mu/MuMemberList.tsx:75
@@ -21846,11 +21907,16 @@ msgstr "व्यापार लेन-देन"
 
 #: src/components/_economy/company/CompanyRoom.tsx:267
 #: src/components/_economy/company/CompanyRoomPanels.tsx:466
-#: src/components/_economy/employee/EmployeeModal.tsx:400
+#: src/components/_economy/employee/EmployeeModal.tsx:255
 #: src/components/_economy/employee/TrainingDraftModal.tsx:649
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Train"
 msgstr "प्रशिक्षित करें"
+
+#. placeholder {0}: trainable.length
+#: src/components/_economy/company/CompaniesActions.tsx:64
+msgid "Train {0}"
+msgstr ""
 
 #: src/components/_economy/company/RoomTraining.tsx:304
 #: src/components/_economy/company/RoomTraining.tsx:431
@@ -21873,6 +21939,10 @@ msgstr "अगले को प्रशिक्षित करें"
 #: src/components/_other/tour/tuto.frontConfig.tsx:162
 msgid "Train your employee!"
 msgstr "अपने कर्मचारी को ट्रेनिंग दें!"
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:141
+msgid "Trained"
+msgstr ""
 
 #: src/components/_user/user/militaryRankings.frontConfig.tsx:16
 msgid "Trainee"
@@ -21911,11 +21981,12 @@ msgid "Training deals a hand of {handSize} of these, all at the same rarity, and
 msgstr "ट्रेनिंग से आपको एक ही रेयरिटी के इन विकल्पों में से {handSize} विकल्प मिलते हैं, जिनमें से आप एक चुन सकते हैं।"
 
 #: src/components/_economy/employee/TrainingHistory.tsx:438
-msgid "Training history"
-msgstr "ट्रेनिंग का इतिहास"
+#~ msgid "Training history"
+#~ msgstr "ट्रेनिंग का इतिहास"
 
 #: src/components/_economy/company/RoomTraining.tsx:267
-#: src/components/_economy/employee/employeeTags.tsx:60
+#: src/components/_economy/employee/employeeTags.tsx:64
+#: src/components/_economy/employee/employeeTags.tsx:74
 #: src/components/_economy/employee/EmployeeTooltip.tsx:139
 #: src/components/_economy/employee/TrainingCard.tsx:477
 #: src/components/_economy/employee/TrainingDraftModal.tsx:488
@@ -21930,15 +22001,18 @@ msgstr "बाकी बची ट्रेनिंग क्षमता"
 msgid "Training raises them all."
 msgstr "ट्रेनिंग से ये सभी बढ़ते हैं।"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:500
+#: src/components/_economy/employee/WorkforceReorganize.tsx:508
 msgid "Training still ages them"
 msgstr "ट्रेनिंग से भी उनकी उम्र बढ़ती है।"
+
+#: src/components/_economy/employee/EmployeeHistory.tsx:30
+msgid "Trainings"
+msgstr ""
 
 #: src/components/_economy/employee/training.frontConfig.tsx:280
 msgid "Trains them and a coworker together."
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:746
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:185
 msgid "Traits"
 msgstr "विशेषताएँ"
@@ -22083,7 +22157,7 @@ msgstr "श्राप से मुक्त, प्रमाणित, और
 msgid "Under contract for {days}d"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:125
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:126
 msgid "Under contract for <0/>: no move, no fire."
 msgstr ""
 
@@ -22179,7 +22253,7 @@ msgstr "<0/> का म्यूट हटाया गया"
 msgid "Unopened cases come back at the end."
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:665
+#: src/components/_economy/employee/employeeStats.tsx:684
 msgid "Unpaid"
 msgstr "अवैतनिक"
 
@@ -22273,7 +22347,6 @@ msgid "Upgrade your skills!"
 msgstr "अपने कौशल अपग्रेड करें!"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:391
-#: src/components/_economy/company/CompanyModal.tsx:79
 #: src/components/_economy/company/CompanyTags.tsx:189
 #: src/components/_economy/company/CompanyTooltip.tsx:79
 #: src/components/_military/mu/MuTooltip.tsx:139
@@ -22662,7 +22735,7 @@ msgstr "<0/> के उपराष्ट्रपति"
 msgid "View details"
 msgstr "विवरण देखें"
 
-#: src/components/_military/battle/BattleHeader.tsx:190
+#: src/components/_military/battle/BattleHeader.tsx:192
 msgid "View on map"
 msgstr "मानचित्र पर देखें"
 
@@ -22670,7 +22743,7 @@ msgstr "मानचित्र पर देखें"
 msgid "View ranking"
 msgstr "रैंकिंग देखें"
 
-#: src/components/_military/battle/BattleHeader.tsx:280
+#: src/components/_military/battle/BattleHeader.tsx:245
 msgid "Viewers"
 msgstr "दर्शक"
 
@@ -22792,18 +22865,27 @@ msgid "VS"
 msgstr "बनाम"
 
 #: src/components/_economy/employee/EmployeeTooltip.tsx:135
+#: src/components/_economy/employee/WorkforceTeam.tsx:80
 #: src/components/_economy/transaction/TransactionList.tsx:82
 #: src/components/_economy/work/WorkChart.tsx:317
 #: src/components/_economy/work/WorkList.tsx:67
 msgid "Wage"
 msgstr "वेतन"
 
+#: src/components/_economy/employee/EmployeeProfile.tsx:125
+msgid "Wage /day"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:148
+msgid "Wage ask"
+msgstr ""
+
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 #: src/components/_user/notification/notification.frontConfig.tsx:2565
 msgid "Wage changed"
 msgstr "वेतन बदला गया"
 
-#: src/components/_economy/employee/employeeTags.tsx:189
+#: src/components/_economy/employee/employeeTags.tsx:203
 msgid "Wage expectation"
 msgstr "अपेक्षित वेतन"
 
@@ -22813,11 +22895,11 @@ msgid "Wage reduction proposed"
 msgstr "वेतन कटौती का प्रस्ताव"
 
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:63
-#: src/components/_economy/employee/WorkforceReorganize.tsx:495
+#: src/components/_economy/employee/WorkforceReorganize.tsx:503
 msgid "Wages"
 msgstr "वेतन"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:311
+#: src/components/_economy/employee/WorkforceSummary.tsx:213
 msgid "Wages and manager salaries of your active companies."
 msgstr "आपकी सक्रिय कंपनियों के कर्मचारियों का वेतन और प्रबंधकों का वेतन।"
 
@@ -22920,7 +23002,7 @@ msgstr "संपत्ति"
 #: src/components/_economy/inventory/case/RarityChances.tsx:64
 #: src/components/_user/user/SkillBar.tsx:47
 #: src/components/_user/user/SkillValue.tsx:109
-#: src/components/_user/UserEquipments.tsx:271
+#: src/components/_user/UserEquipments.tsx:277
 msgid "Weapon"
 msgstr "हथियार"
 
@@ -23051,7 +23133,7 @@ msgstr "स्वागतकर्ता"
 msgid "Well done! Here is your reward."
 msgstr "बहुत बढ़िया! यह रहा आपका इनाम।"
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:272
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:266
 msgid "What a day of the extra production this tool gives is worth at the market value of a point. An estimate: what you really earn depends on what you make and the price you sell it at."
 msgstr "बाज़ार में एक प्रोडक्शन पॉइंट के मूल्य के हिसाब से, यह टूल एक दिन में जितना अतिरिक्त प्रोडक्शन देता है, उसकी कीमत। यह केवल एक अनुमान है। आपकी वास्तविक कमाई इस बात पर निर्भर करती है कि आप क्या बनाते हैं और उसे किस कीमत पर बेचते हैं।"
 
@@ -23075,7 +23157,7 @@ msgstr ""
 msgid "What is wrong with it?"
 msgstr "इसमें क्या समस्या है?"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:346
+#: src/components/_economy/employee/EstimatedProfit.tsx:354
 msgid "What this card changes in a day of their production at market value, minus a day of their wage. Higher production also raises the wage they ask."
 msgstr "यह कार्ड बाज़ार मूल्य के हिसाब से उनके एक दिन के उत्पादन में होने वाले बदलाव में से एक दिन का वेतन घटाकर दिखाता है। उत्पादन जितना ज़्यादा होगा, वे उतना ही ज़्यादा वेतन माँगेंगे।"
 
@@ -23215,7 +23297,7 @@ msgstr "कंपनी को वापस लें"
 msgid "Withdraw this offer?"
 msgstr "क्या आप यह ऑफर वापस लेना चाहते हैं?"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:478
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:489
 msgid "Withheld from this pay at collection, for the company's country."
 msgstr "कंपनी के देश के लिए, इस वेतन से वसूली के समय काटी गई राशि।"
 
@@ -23227,8 +23309,8 @@ msgstr "एक घंटे के भीतर, सभी लोग उस न�
 msgid "Wizard Hat"
 msgstr "जादूगर की टोपी"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:489
-#: src/components/_economy/employee/employee.frontConfig.tsx:517
+#: src/components/_economy/employee/employee.frontConfig.tsx:508
+#: src/components/_economy/employee/employee.frontConfig.tsx:536
 msgid "Women only."
 msgstr "केवल महिलाओं के लिए।"
 
@@ -23264,9 +23346,9 @@ msgstr "लकड़ी का सेल्फ बो"
 msgid "Woolly Mammoth"
 msgstr "ऊनी मैमथ"
 
-#: src/components/_economy/company/WorkButton.tsx:293
+#: src/components/_economy/company/WorkButton.tsx:301
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:50
-#: src/components/_economy/employee/WorkforceReorganize.tsx:492
+#: src/components/_economy/employee/WorkforceReorganize.tsx:500
 #: src/components/_user/mission/mission.frontConfig.tsx:134
 msgid "Work"
 msgstr "कार्य"
@@ -23287,7 +23369,7 @@ msgstr "कर्मचारी चला गया"
 msgid "Workers"
 msgstr "कर्मचारी"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:383
+#: src/components/_economy/employee/WorkforceSummary.tsx:285
 msgid "Workforce"
 msgstr "कार्यबल"
 
@@ -23296,7 +23378,7 @@ msgid "Workforce chart"
 msgstr "कार्यबल चार्ट"
 
 #: src/components/_economy/employee/teamBuilder.hooks.ts:91
-#: src/components/_economy/employee/WorkforceReorganize.tsx:295
+#: src/components/_economy/employee/WorkforceReorganize.tsx:301
 msgid "Workforce reorganized"
 msgstr "कार्यबल का पुनर्गठन किया गया।"
 
@@ -23316,7 +23398,11 @@ msgstr "विदेश में काम कर रहे हैं और �
 msgid "Working in your own company costs <0>{energyCostPerAction}</0> and adds your <1>Production</1> to its storage."
 msgstr "अपनी कंपनी में काम करने पर <0>{energyCostPerAction}</0> खर्च होते हैं और आपका <1>Production</1> कंपनी के स्टोरेज में जुड़ जाता है।"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:203
+#: src/components/_economy/employee/EmployeeHistory.tsx:25
+msgid "Works"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeCoworkers.tsx:41
 #: src/components/_economy/employee/TrainingCoworkers.tsx:101
 msgid "Works alone"
 msgstr "अकेले काम करता"
@@ -23481,15 +23567,15 @@ msgstr "आप पहले से किसी अन्य देश के �
 msgid "You are already vice president of another country. Resign first."
 msgstr "आप पहले से किसी अन्य देश के उपराष्ट्रपति हैं। पहले इस्तीफा दें।"
 
-#: src/components/_political/map/MapMenu.tsx:500
+#: src/components/_political/map/MapMenu.tsx:501
 #: src/components/_user/level/LevelTrack.tsx:203
 #: src/components/_user/milestone/MilestoneTiersModal.tsx:96
 msgid "You are here"
 msgstr "आप यहाँ हैं।"
 
 #: src/components/_economy/manager/MyJobSection.tsx:59
-msgid "You are jobless"
-msgstr "आप बेरोजगार हैं"
+#~ msgid "You are jobless"
+#~ msgstr "आप बेरोजगार हैं"
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 msgid "You are no longer the manager of {company}."
@@ -23601,7 +23687,7 @@ msgstr "यदि आपके पास सरकार या कांग्�
 msgid "You cannot welcome yourself"
 msgstr "आप स्वयं का स्वागत नहीं कर सकते"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:97
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:95
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:484
 msgid "You chose: {picked}"
 msgstr "आपने चुना: {picked}"
@@ -23725,7 +23811,7 @@ msgid "You have enough Concrete for one."
 msgstr "आपके पास एक के लिए पर्याप्त कंक्रीट है।"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:651
-#: src/components/_economy/employee/WorkforceSummary.tsx:188
+#: src/components/_economy/employee/WorkforceSummary.tsx:137
 msgid "You have no employees yet"
 msgstr "आपके पास अभी तक कोई कर्मचारी नहीं है।"
 
@@ -23833,7 +23919,7 @@ msgstr "उपकरण बेचने के लिए आपका लेव�
 msgid "You need to be level {minLevel} to vote."
 msgstr "वोट देने के लिए आपका लेवल {minLevel} होना ज़रूरी है।"
 
-#: src/components/_user/UserEquipments.tsx:295
+#: src/components/_user/UserEquipments.tsx:301
 msgid "You need to equip a weapon first"
 msgstr "आपको पहले एक हथियार सुसज्जित करना होगा"
 

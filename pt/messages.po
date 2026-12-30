@@ -82,7 +82,7 @@ msgstr ""
 msgid "“Senior Worker” it is. It will do, for now."
 msgstr "«Trabalhador Sénior», então. Serve, por agora."
 
-#: src/components/_economy/employee/employeeStats.tsx:683
+#: src/components/_economy/employee/employeeStats.tsx:702
 msgid "(coworker)"
 msgstr "(colega)"
 
@@ -101,19 +101,24 @@ msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# dia} other {# dias}}"
 
 #. placeholder {0}: moves.length
-#: src/components/_economy/company/CompanyRooms.tsx:676
+#: src/components/_economy/company/CompanyRooms.tsx:601
 #: src/components/_economy/employee/TeamBuilder.tsx:692
-#: src/components/_economy/employee/WorkforceReorganize.tsx:359
+#: src/components/_economy/employee/WorkforceReorganize.tsx:365
 msgid "{0, plural, one {# employee changes company.} other {# employees change company.}} Their time in the company starts over."
 msgstr "{0, plural, one {# trabalhador muda de empresa.} other {# trabalhadores mudam de empresa.}} O tempo na empresa recomeça do zero."
 
 #. placeholder {0}: data.employeeCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:460
+#: src/components/_economy/employee/WorkforceSummary.tsx:362
 msgid "{0, plural, one {# employee} other {# employees}}"
 msgstr "{0, plural, one {# trabalhador} other {# trabalhadores}}"
 
+#. placeholder {0}: queue.length
+#: src/components/_economy/company/CompaniesActions.tsx:93
+msgid "{0, plural, one {# event} other {# events}}"
+msgstr ""
+
 #. placeholder {0}: data.managerCount
-#: src/components/_economy/employee/WorkforceSummary.tsx:479
+#: src/components/_economy/employee/WorkforceSummary.tsx:381
 msgid "{0, plural, one {# manager} other {# managers}}"
 msgstr "{0, plural, one {# gestor} other {# gestores}}"
 
@@ -155,7 +160,7 @@ msgstr "{0, plural, one {Colocar à venda} other {Colocar # itens à venda}}"
 #. placeholder {0}: draft.maxed.days
 #. placeholder {0}: maxed.days
 #: src/components/_economy/employee/TeamBuilder.tsx:531
-#: src/components/_economy/employee/WorkforceReorganize.tsx:787
+#: src/components/_economy/employee/WorkforceReorganize.tsx:790
 msgid "{0, plural, one {Specialization maxed in # day} other {Specialization maxed in # days}}"
 msgstr "{0, plural, one {Especialização máxima alcançada em # dia} other {Especialização máxima alcançada em # dias}}"
 
@@ -186,7 +191,7 @@ msgid "{0} active citizens required"
 msgstr "{0} cidadãos ativos necessários"
 
 #. placeholder {0}: getTimeAgo(entry.pickedAt, 'fromNow', undefined, true, true)
-#: src/components/_economy/employee/TrainingHistory.tsx:373
+#: src/components/_economy/employee/TrainingHistory.tsx:372
 msgid "{0} ago"
 msgstr "há {0}"
 
@@ -267,7 +272,7 @@ msgid "{0} is disabled: {who} will not work, age or train there."
 msgstr "{0} está desativada: {who} não vai trabalhar, envelhecer nem treinar lá."
 
 #. placeholder {0}: employee.name
-#: src/components/_economy/employee/EmployeeNameTags.tsx:79
+#: src/components/_economy/employee/EmployeeNameTags.tsx:85
 msgid "{0} is waiting for your decision."
 msgstr "{0} está à espera da tua decisão."
 
@@ -369,13 +374,16 @@ msgid "{0}% of region development"
 msgstr ""
 
 #. placeholder {0}: days[code] ?? 0
-#. placeholder {1}: specializationBonusPercent(employee, code)
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:81
+msgid "{0}d"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeSpecializations.tsx:68
-msgid "{0}d worked: <0>{1}</0>"
-msgstr "{0}d trabalhados: <0>{1}</0>"
+#~ msgid "{0}d worked: <0>{1}</0>"
+#~ msgstr "{0}d trabalhados: <0>{1}</0>"
 
 #. placeholder {0}: contract.unpaidHours
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:253
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:257
 msgid "{0}h unpaid"
 msgstr "{0}h por pagar"
 
@@ -451,6 +459,10 @@ msgstr ""
 
 #: src/components/_political/country/CountryUpkeepPanel.tsx:58
 msgid "{count, plural, one {# unit} other {# units}}"
+msgstr ""
+
+#: src/components/_economy/employee/WorkforceTeam.tsx:201
+msgid "{count, plural, one {# working} other {# working}}"
 msgstr ""
 
 #: src/components/_user/mission/mission.frontConfig.tsx:841
@@ -609,7 +621,7 @@ msgstr ""
 msgid "{days, plural, one {# day of their wage} other {# days of their wage}}"
 msgstr "{days, plural, one {# do salário diário} other {# do salário diário}}"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:350
+#: src/components/_economy/employee/WorkforceSummary.tsx:252
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, one {# dia} other {# dias}}"
 
@@ -641,7 +653,7 @@ msgstr "{entrantsCount} inscritos"
 msgid "{equippedCount, plural, one {# of them is equipped} other {# of them are equipped}}"
 msgstr "{equippedCount, plural, one {# está equipado} other {# estão equipados}}"
 
-#: src/components/_military/battle/BattleSystem.tsx:490
+#: src/components/_military/battle/BattleSystem.tsx:491
 msgid "{eta} to win"
 msgstr ""
 
@@ -1838,7 +1850,7 @@ msgstr "{grainPerBread} <0>{0}</0> fazem um <1>{1}</1>, {ironPerSteel} <2>{2}</2
 msgid "{handRarityName} hand."
 msgstr "Mão {handRarityName}."
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:348
+#: src/components/_economy/employee/WorkforceSummary.tsx:250
 #: src/components/_economy/employeeEvent/EmployeeEventEffects.tsx:62
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr "{hours, plural, one {# hora} other {# horas}}"
@@ -1851,7 +1863,7 @@ msgstr "{hours} horas"
 msgid "{input} days in the company"
 msgstr "{input} dias na empresa"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:370
+#: src/components/_economy/employee/WorkforceReorganize.tsx:376
 msgid "{intoDisabled, plural, one {# of them goes to a disabled company: they will not work, age or train there.} other {# of them go to a disabled company: they will not work, age or train there.}}"
 msgstr "{intoDisabled, plural, one {# vai para uma empresa desativada: não vai trabalhar, envelhecer nem treinar lá.} other {# vão para uma empresa desativada: não vão trabalhar, envelhecer nem treinar lá.}}"
 
@@ -1879,7 +1891,7 @@ msgstr "{left}/{perDay} sessões restantes hoje"
 msgid "{liveStreak} day streak"
 msgstr ""
 
-#: src/components/_economy/employee/TrainingHistory.tsx:341
+#: src/components/_economy/employee/TrainingHistory.tsx:340
 msgid "{lockDays} days"
 msgstr ""
 
@@ -2081,7 +2093,7 @@ msgstr "{rebels} iniciou uma revolta em {region}"
 msgid "{region} is revolting!"
 msgstr "Está a decorrer uma revolta em {region}!"
 
-#: src/components/_political/map/MapMenu.tsx:463
+#: src/components/_political/map/MapMenu.tsx:464
 msgid "{regionLootCount, plural, =1 {Collect the wooden case lying on this region} one {Collect the # wooden case lying on this region} other {Collect the # wooden cases lying on this region}}"
 msgstr "{regionLootCount, plural, =1 {Recolhe a caixa de madeira nesta região} one {Recolhe as # caixas de madeira nesta região} other {Recolhe as # caixas de madeira nesta região}}"
 
@@ -2148,7 +2160,7 @@ msgstr "{total} lugares"
 
 #. placeholder {0}: employee.potential
 #. placeholder {1}: employee.potentialMax
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:82
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:83
 msgid "{trainingsLeft} training sessions left ({0}/{1} used)."
 msgstr "{trainingsLeft} sessões de treino restantes ({0}/{1} usadas)."
 
@@ -2413,13 +2425,13 @@ msgid "/{max, plural, one {# slot} other {# slots}}"
 msgstr "/{max, plural, one {# lugar} other {# lugares}}"
 
 #: src/components/_economy/employee/EmployeeImpact.tsx:74
-#: src/components/_economy/employee/EmployeeList.tsx:298
-#: src/components/_economy/employee/EmployeeList.tsx:304
-#: src/components/_economy/employee/EstimatedProfit.tsx:204
-#: src/components/_economy/employee/EstimatedProfit.tsx:397
-#: src/components/_economy/employee/EstimatedProfit.tsx:427
-#: src/components/_economy/employee/WorkforceSummary.tsx:533
-#: src/components/_economy/employee/WorkforceSummary.tsx:559
+#: src/components/_economy/employee/EmployeeList.tsx:306
+#: src/components/_economy/employee/EmployeeList.tsx:312
+#: src/components/_economy/employee/EstimatedProfit.tsx:208
+#: src/components/_economy/employee/EstimatedProfit.tsx:405
+#: src/components/_economy/employee/EstimatedProfit.tsx:435
+#: src/components/_economy/employee/WorkforceSummary.tsx:435
+#: src/components/_economy/employee/WorkforceSummary.tsx:461
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:95
 #: src/components/_political/country/CountryUpkeepPanel.tsx:264
 #: src/components/_political/country/CountryUpkeepPanel.tsx:272
@@ -2428,13 +2440,13 @@ msgstr "/{max, plural, one {# lugar} other {# lugares}}"
 msgid "/day"
 msgstr "/dia"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:468
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:490
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:506
-#: src/components/_economy/manager/ManagerBestOfferLine.tsx:41
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:479
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:501
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:517
 #: src/components/_economy/manager/ManagerOfferRow.tsx:190
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:46
 #: src/components/_economy/manager/MoveManagerModal.tsx:62
+#: src/components/_economy/manager/MyJobSection.tsx:89
 #: src/components/_political/seaLink/SeaLinkOil.tsx:11
 msgid "/h"
 msgstr "/h"
@@ -2443,7 +2455,7 @@ msgstr "/h"
 msgid "/h at {points} Management points"
 msgstr "/h com {points} pontos de Gestão"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:422
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:433
 msgid "/h max"
 msgstr "/h max"
 
@@ -2832,8 +2844,8 @@ msgid "<0/> kicked <1/> from the conversation"
 msgstr "<0/> removeu <1/> da conversa"
 
 #: src/components/_economy/employee/employeeStats.tsx:562
-#: src/components/_economy/employee/employeeStats.tsx:737
-#: src/components/_economy/employee/employeeStats.tsx:823
+#: src/components/_economy/employee/employeeStats.tsx:756
+#: src/components/_economy/employee/employeeStats.tsx:842
 msgid "<0/> left"
 msgstr "<0/> saiu"
 
@@ -3073,35 +3085,35 @@ msgstr "O sorteio de <0/> terminou: <1>{0}</1> cada, ganho(s) por <2/>"
 msgid "<0/>Priority ends in <1/>"
 msgstr "Prioridade para <0/> termina em <1/>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:778
+#: src/components/_economy/employee/employee.frontConfig.tsx:797
 msgid "<0>-1%</0> per 1% of employee tax, up to <1>-30%</1>"
 msgstr "<0>-1%</0> por cada 1% de imposto sobre o salário, até <1>-30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:672
+#: src/components/_economy/employee/employee.frontConfig.tsx:691
 msgid "<0>-1</0> to all stats every 15 days at the same company, up to <1>-3</1>"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:458
+#: src/components/_economy/employee/employee.frontConfig.tsx:477
 msgid "<0>-15%</0> alongside their nemesis"
 msgstr "<0>-15%</0> ao trabalhar com o seu rival"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:525
+#: src/components/_economy/employee/employee.frontConfig.tsx:544
 msgid "<0>-15%</0> per female coworker, up to <1>-30%</1>"
 msgstr "<0>-15%</0> por cada colega mulher, até <1>-30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:511
+#: src/components/_economy/employee/employee.frontConfig.tsx:530
 msgid "<0>-15%</0> per male coworker, up to <1>-30%</1>"
 msgstr "<0>-15%</0> por cada colega homem, até <1>-30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:622
+#: src/components/_economy/employee/employee.frontConfig.tsx:641
 msgid "<0>-20%</0> until storage reaches level <1>3</1>"
 msgstr "<0>-20%</0> se armazém estiver abaixo do nível <1>3</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:648
+#: src/components/_economy/employee/employee.frontConfig.tsx:667
 msgid "<0>-30%</0> for 3 days after a transfer"
 msgstr "<0>-30%</0> durante 3 dias após ser transferido"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:869
+#: src/components/_economy/employee/employee.frontConfig.tsx:888
 msgid "<0>-50%</0> below {quitThreshold} happiness"
 msgstr "<0>-50%</0> com menos de {quitThreshold} de felicidade"
 
@@ -3113,25 +3125,25 @@ msgstr ""
 
 #. placeholder {0}: 2
 #. placeholder {1}: 10
-#: src/components/_economy/employee/employee.frontConfig.tsx:732
+#: src/components/_economy/employee/employee.frontConfig.tsx:751
 msgid "<0>{0}</0> and <1>{1}</1> in a homeland core region"
 msgstr "<0>{0}</0> e <1>{1}</1> se numa região principal do seu país"
 
 #. placeholder {0}: -2
 #. placeholder {1}: -5
-#: src/components/_economy/employee/employee.frontConfig.tsx:271
+#: src/components/_economy/employee/employee.frontConfig.tsx:290
 msgid "<0>{0}</0> and <1>{1}</1> when any coworker is foreign"
 msgstr "<0>{0}</0> e <1>{1}</1> se pelo menos um colega tem nacionalidade que não a sua"
 
 #. placeholder {0}: -2
 #. placeholder {1}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:750
+#: src/components/_economy/employee/employee.frontConfig.tsx:769
 msgid "<0>{0}</0> and <1>{1}</1> when working abroad"
 msgstr "<0>{0}</0> e <1>{1}</1> se empresa baseada num país que não o seu"
 
 #. placeholder {0}: 3
 #. placeholder {1}: 5
-#: src/components/_economy/employee/employee.frontConfig.tsx:541
+#: src/components/_economy/employee/employee.frontConfig.tsx:560
 msgid "<0>{0}</0> and <1>{1}</1> while producing their good"
 msgstr "<0>{0}</0> e <1>{1}</1> ao produzir a sua especialização"
 
@@ -3142,9 +3154,9 @@ msgstr "Valor de contracto de <0>{0}</0> devolvido à UM."
 
 #. placeholder {0}: -1
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:338
-#: src/components/_economy/employee/employee.frontConfig.tsx:356
-#: src/components/_economy/employee/employee.frontConfig.tsx:416
+#: src/components/_economy/employee/employee.frontConfig.tsx:357
+#: src/components/_economy/employee/employee.frontConfig.tsx:375
+#: src/components/_economy/employee/employee.frontConfig.tsx:435
 msgid "<0>{0}</0> for themselves"
 msgstr "<0>{0}</0> para si"
 
@@ -3154,43 +3166,43 @@ msgid "<0>{0}</0> ground are required to win a round, points are gained every ti
 msgstr "<0>{0}</0> pontos de terreno são necessários para vencer uma ronda, pontos são ganhos a cada tick"
 
 #. placeholder {0}: -1
-#: src/components/_economy/employee/employee.frontConfig.tsx:583
+#: src/components/_economy/employee/employee.frontConfig.tsx:602
 msgid "<0>{0}</0> on anything manufactured"
 msgstr "<0>{0}</0> ao produzir produtos manufaturados"
 
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:559
+#: src/components/_economy/employee/employee.frontConfig.tsx:578
 msgid "<0>{0}</0> on manufactured goods"
 msgstr "<0>{0}</0> ao produzir produtos manufaturados"
 
 #. placeholder {0}: -1
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:565
-#: src/components/_economy/employee/employee.frontConfig.tsx:577
+#: src/components/_economy/employee/employee.frontConfig.tsx:584
+#: src/components/_economy/employee/employee.frontConfig.tsx:596
 msgid "<0>{0}</0> on raw resources"
 msgstr "<0>{0}</0> ao produzir matérias-primas"
 
 #. placeholder {0}: 2
 #. placeholder {1}: 6
-#: src/components/_economy/employee/employee.frontConfig.tsx:700
+#: src/components/_economy/employee/employee.frontConfig.tsx:719
 msgid "<0>{0}</0> per 10 years past 25, up to <1>{1}</1>"
 msgstr ""
 
 #. placeholder {0}: -2
 #. placeholder {1}: -6
-#: src/components/_economy/employee/employee.frontConfig.tsx:717
+#: src/components/_economy/employee/employee.frontConfig.tsx:736
 msgid "<0>{0}</0> per 10 years past 40, up to <1>{1}</1>"
 msgstr "<0>{0}</0> por cada 10 anos acima dos 40, até <1>{1}</1>"
 
 #. placeholder {0}: -5
 #. placeholder {1}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:434
+#: src/components/_economy/employee/employee.frontConfig.tsx:453
 msgid "<0>{0}</0> per better-paid coworker, up to <1>{1}</1>"
 msgstr "<0>{0}</0> por cada colega que recebe mais, até <1>{1}</1>"
 
 #. placeholder {0}: 2
 #. placeholder {1}: 4
-#: src/components/_economy/employee/employee.frontConfig.tsx:284
+#: src/components/_economy/employee/employee.frontConfig.tsx:303
 msgid "<0>{0}</0> per foreign nationality among coworkers, up to <1>{1}</1>"
 msgstr "<0>{0}</0> por cada nacionalidade que não a sua entre os colegas, até <1>{1}</1>"
 
@@ -3218,15 +3230,15 @@ msgstr "<0>{0}</0> foi reembolsado a <1/>."
 #. placeholder {0}: -10
 #. placeholder {0}: -2
 #. placeholder {0}: 10
-#: src/components/_economy/employee/employee.frontConfig.tsx:332
-#: src/components/_economy/employee/employee.frontConfig.tsx:422
-#: src/components/_economy/employee/employee.frontConfig.tsx:923
-#: src/components/_economy/employee/employee.frontConfig.tsx:943
+#: src/components/_economy/employee/employee.frontConfig.tsx:351
+#: src/components/_economy/employee/employee.frontConfig.tsx:441
+#: src/components/_economy/employee/employee.frontConfig.tsx:942
+#: src/components/_economy/employee/employee.frontConfig.tsx:962
 msgid "<0>{0}</0> to every coworker"
 msgstr "<0>{0}</0> para cada colega"
 
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:350
+#: src/components/_economy/employee/employee.frontConfig.tsx:369
 msgid "<0>{0}</0> to every weaker coworker"
 msgstr "<0>{0}</0> para cada colega mais fraco"
 
@@ -3238,32 +3250,32 @@ msgstr "<0>{0}</0> até ao nível {1}"
 
 #. placeholder {0}: 6
 #. placeholder {1}: -2
-#: src/components/_economy/employee/employee.frontConfig.tsx:684
+#: src/components/_economy/employee/employee.frontConfig.tsx:703
 msgid "<0>{0}</0> until 40, then <1>{1}</1> per 10 years, down to none at 60"
 msgstr "<0>{0}</0> até aos 40 anos; depois, <1>{1}</1> por cada 10 anos, até deixar de ter efeito aos 60."
 
 #. placeholder {0}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:404
+#: src/components/_economy/employee/employee.frontConfig.tsx:423
 msgid "<0>{0}</0> when they are not"
 msgstr "<0>{0}</0> quando recebe menos"
 
 #. placeholder {0}: 2
-#: src/components/_economy/employee/employee.frontConfig.tsx:762
+#: src/components/_economy/employee/employee.frontConfig.tsx:781
 msgid "<0>{0}</0> when working abroad"
 msgstr "<0>{0}</0> quando trabalha num país que não o seu"
 
 #. placeholder {0}: -10
-#: src/components/_economy/employee/employee.frontConfig.tsx:321
+#: src/components/_economy/employee/employee.frontConfig.tsx:340
 msgid "<0>{0}</0> when working alone"
 msgstr "<0>{0}</0> quando trabalha sem outros trabalhadores"
 
 #. placeholder {0}: -1
-#: src/components/_economy/employee/employee.frontConfig.tsx:388
+#: src/components/_economy/employee/employee.frontConfig.tsx:407
 msgid "<0>{0}</0> while nobody out-produces them"
 msgstr "<0>{0}</0> se nenhum outro trabalhador produz mais"
 
 #. placeholder {0}: 3
-#: src/components/_economy/employee/employee.frontConfig.tsx:382
+#: src/components/_economy/employee/employee.frontConfig.tsx:401
 msgid "<0>{0}</0> while somebody out-produces them"
 msgstr "<0>{0}</0> se outro trabalhador produz mais"
 
@@ -3284,64 +3296,64 @@ msgstr ""
 msgid "<0>{bonus}</0> employee production, +{eventOdds}% event odds<1/>Card odds: <2/>"
 msgstr "<0>{bonus}</0> de Produção dos trabalhadores, +{eventOdds}% nas probabilidades dos eventos<1/>Probabilidades das cartas: <2/>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:368
+#: src/components/_economy/employee/employee.frontConfig.tsx:387
 msgid "<0>{foremanHappiness}</0> to every coworker"
 msgstr "<0>{foremanHappiness}</0> para todos os colegas"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:257
+#: src/components/_economy/employee/employee.frontConfig.tsx:276
 msgid "<0>{nationalistHappiness}</0> when half or more coworkers are compatriots"
 msgstr "<0>{nationalistHappiness}</0> quando metade ou mais dos colegas têm a mesma nacionalidade"
 
-#: src/components/_economy/employee/EmployeeSpecializations.tsx:41
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:60
 msgid "<0>{percentPerDay}</0> per day worked in a good, up to <1>{maxPercent}</1>. Each good keeps its own days, so a moved employee starts over in the new good and keeps the old bonus for later."
 msgstr "Ganha <0>{percentPerDay}</0> por cada dia trabalhado no mesmo produto, até <1>{maxPercent}</1>. Se mudar de produto, começa do zero, mas mantém o bónus dos anteriores caso volte a trabalhar neles."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:791
+#: src/components/_economy/employee/employee.frontConfig.tsx:810
 msgid "<0>{statistHappiness}</0> with employee tax at 20% or more"
 msgstr "<0>{statistHappiness}</0> com imposto sobre o salário de 20% ou mais"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:660
+#: src/components/_economy/employee/employee.frontConfig.tsx:679
 msgid "<0>+1</0> to one stat every 5 days at the same company, up to <1>+4</1>"
 msgstr ""
 
 #. placeholder {0}: 5
-#: src/components/_economy/employee/employee.frontConfig.tsx:301
+#: src/components/_economy/employee/employee.frontConfig.tsx:320
 msgid "<0>+125%</0> and <1>{0}</1> when working alone"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:446
+#: src/components/_economy/employee/employee.frontConfig.tsx:465
 msgid "<0>+15%</0> alongside their friend"
 msgstr "<0>+15%</0> ao trabalhar com um amigo"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:483
+#: src/components/_economy/employee/employee.frontConfig.tsx:502
 msgid "<0>+15%</0> per female coworker, up to <1>+30%</1>"
 msgstr "<0>+15%</0> por cada colega mulher, até <1>+30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:497
+#: src/components/_economy/employee/employee.frontConfig.tsx:516
 msgid "<0>+15%</0> per male coworker, up to <1>+30%</1>"
 msgstr "<0>+15%</0> por cada colega homem, até <1>+30%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:636
+#: src/components/_economy/employee/employee.frontConfig.tsx:655
 msgid "<0>+20%</0> after 7 days at the same company"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:470
+#: src/components/_economy/employee/employee.frontConfig.tsx:489
 msgid "<0>+20%</0> alongside their sweetheart"
 msgstr "<0>+20%</0> ao trabalhar com a sua cara-metade"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:400
+#: src/components/_economy/employee/employee.frontConfig.tsx:419
 msgid "<0>+20%</0> when paid more than every coworker"
 msgstr "<0>+20%</0> quando recebe mais do que todos os colegas"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:316
+#: src/components/_economy/employee/employee.frontConfig.tsx:335
 msgid "<0>+25%</0> per coworker, up to <1>+50%</1>"
 msgstr "<0>+25%</0> por cada colega, até <1>+50%</1>"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:243
+#: src/components/_economy/employee/employee.frontConfig.tsx:262
 msgid "<0>+25%</0> while holding no tool"
 msgstr "<0>+25%</0> sem ferramenta equipada"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:231
+#: src/components/_economy/employee/employee.frontConfig.tsx:250
 msgid "<0>+40%</0> while holding a tool"
 msgstr "<0>+40%</0> com ferramenta equipada"
 
@@ -3369,7 +3381,7 @@ msgstr "<0>Emotes</0> e GIFs no chat"
 msgid "<0>Energy</0> to work."
 msgstr "<0>Energia</0> para trabalhar."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:843
+#: src/components/_economy/employee/employee.frontConfig.tsx:862
 msgid "<0>Half</0> Happiness losses"
 msgstr "<0>Metade</0> da felicidade perdida"
 
@@ -3381,7 +3393,7 @@ msgstr "<0>Vida</0> para combater, <1>Fome</1> para comer."
 msgid "<0>Luck</0>: finds toolboxes."
 msgstr "<0>Sorte</0>: aumenta as hipóteses de encontrar caixas de ferramentas."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:866
+#: src/components/_economy/employee/employee.frontConfig.tsx:885
 msgid "<0>Never</0> quits"
 msgstr "<0>Nunca</0> se despede"
 
@@ -3397,11 +3409,11 @@ msgstr "<0>Produção</0> fica numa empresa até produzires: depois transforma-s
 msgid "<0>Production</0>: what they make."
 msgstr "<0>Produção</0>: determina quanto produz."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:595
+#: src/components/_economy/employee/employee.frontConfig.tsx:614
 msgid "<0>x2</0> specialization speed"
 msgstr "<0>x2</0> velocidade de especialização"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:900
+#: src/components/_economy/employee/employee.frontConfig.tsx:919
 msgid "<0>x2</0> toolbox chance"
 msgstr "<0>x2</0> de probabilidade de encontrar caixas de ferramentas"
 
@@ -4006,7 +4018,7 @@ msgstr "A raridade de cada carta distingue-se pela cor e pelos efeitos visuais. 
 msgid "A civil war has started by <0/> in <1/>"
 msgstr "Uma guerra civil foi iniciada por <0/> em <1/>"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:825
+#: src/components/_economy/employee/WorkforceReorganize.tsx:828
 msgid "A company is over its employee limit."
 msgstr "Uma das empresas tem mais trabalhadores do que o permitido."
 
@@ -4066,20 +4078,20 @@ msgstr "Valor diário da produção extra gerada pelo bónus do Gestor aos traba
 msgid "A day of the production this manager adds at market value, minus a day of their pay."
 msgstr "Valor diário da produção extra gerada pelo bónus deste Gestor, a preços de mercado, menos o seu salário diário."
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:261
+#: src/components/_economy/employee/EstimatedProfit.tsx:269
 msgid "A day of their production at market value, minus a day of their wage."
 msgstr "Valor diário da produção deste trabalhador, a preços de mercado, menos o seu salário diário."
 
 #: src/components/_economy/employee/TeamBuilder.tsx:293
-#: src/components/_economy/employee/WorkforceReorganize.tsx:524
+#: src/components/_economy/employee/WorkforceReorganize.tsx:532
 msgid "A day of this company's production at market value, minus a day of its wages and manager."
 msgstr "Um dia de produção desta empresa ao valor de mercado, menos um dia de salários e do gestor."
 
-#: src/components/_economy/employee/EmployeeList.tsx:206
+#: src/components/_economy/employee/EmployeeList.tsx:214
 msgid "A day of this company's production at market value, minus the day's payroll."
 msgstr "Valor diário da produção desta empresa, a preços de mercado, menos os salários pagos nesse dia."
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:99
+#: src/components/_economy/employee/EstimatedProfit.tsx:102
 msgid "A day of your employees' production at market value, minus the day's payroll."
 msgstr "Valor diário da produção dos teus funcionários, a preços de mercado, menos os salários pagos nesse dia."
 
@@ -4319,19 +4331,19 @@ msgstr "Um sabor a casa"
 msgid "A tempting offer"
 msgstr "Uma oferta tentadora"
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:57
+#: src/components/_economy/employee/EmployeeNameTags.tsx:62
 msgid "A training draw is ready."
 msgstr "Um sorteio de treino está pronto."
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:52
+#: src/components/_economy/employee/EmployeeNameTags.tsx:57
 msgid "A training draw is ready. Click to train."
 msgstr "Treino disponível. Clica para treinar."
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:55
+#: src/components/_economy/employee/EmployeeNameTags.tsx:60
 msgid "A training hand is waiting for your pick."
 msgstr "Uma mão de treino está à espera da tua escolha."
 
-#: src/components/_economy/employee/EmployeeNameTags.tsx:50
+#: src/components/_economy/employee/EmployeeNameTags.tsx:55
 msgid "A training hand is waiting. Click to pick a card."
 msgstr "Cartas por escolher. Clica para escolher."
 
@@ -4426,7 +4438,7 @@ msgstr "Aceitar fazer a paz com o outro país"
 msgid "Accepted"
 msgstr "Aceite"
 
-#: src/components/_military/battle/BattleHeader.tsx:183
+#: src/components/_military/battle/BattleHeader.tsx:185
 msgid "Access war"
 msgstr "Ver detalhes"
 
@@ -4649,7 +4661,7 @@ msgid "Affected employees"
 msgstr "Trabalhadores afetados"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:517
-#: src/components/_economy/employee/WorkforceReorganize.tsx:737
+#: src/components/_economy/employee/WorkforceReorganize.tsx:740
 msgid "After /day"
 msgstr "Depois /dia"
 
@@ -4661,7 +4673,7 @@ msgstr "Após uma revolta"
 msgid "After a revolution"
 msgstr "Após uma revolução"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:501
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:512
 msgid "After tax"
 msgstr "Após impostos"
 
@@ -4670,10 +4682,11 @@ msgid "Against the 7-day market average when it sold"
 msgstr "Em relação à média de mercado de 7 dias na altura da venda"
 
 #: src/components/_economy/company/RoomTraining.tsx:208
+#: src/components/_economy/employee/EmployeeProfile.tsx:76
 #: src/components/_economy/employee/EmployeeTooltip.tsx:109
 #: src/components/_economy/employee/TrainingCard.tsx:524
 #: src/components/_economy/employee/TrainingDraftModal.tsx:427
-#: src/components/_economy/employee/TrainingHistory.tsx:333
+#: src/components/_economy/employee/TrainingHistory.tsx:332
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:163
 msgid "Age"
 msgstr "Idade"
@@ -4698,7 +4711,7 @@ msgstr "Até aos 40 anos, com potencial de treino."
 msgid "Aged 45 to 55."
 msgstr "Entre 45 e 55 anos."
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:499
+#: src/components/_economy/employee/WorkforceReorganize.tsx:507
 msgid "Aging"
 msgstr "Envelhecimento"
 
@@ -4779,7 +4792,7 @@ msgstr ""
 msgid "All time"
 msgstr "Desde sempre"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:743
+#: src/components/_economy/employee/EmployeeMenu.tsx:113
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:167
 msgid "All traits"
 msgstr "Todas as características"
@@ -4929,7 +4942,7 @@ msgstr "Frigideira divina"
 #~ msgstr ""
 
 #: src/components/_user/user/SkillValue.tsx:167
-#: src/components/_user/UserEquipments.tsx:283
+#: src/components/_user/UserEquipments.tsx:289
 #: src/utils/translations.tsx:56
 msgid "Ammo"
 msgstr "Munição"
@@ -5046,7 +5059,7 @@ msgstr "Qualquer partido, por votação de moção"
 msgid "Any trait"
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:202
+#: src/components/_economy/employee/employeeTags.tsx:216
 msgid "Anywhere between x{spreadLow} and x{spreadHigh}."
 msgstr ""
 
@@ -5107,7 +5120,7 @@ msgstr "Candidaturas"
 msgid "Applied on save, cleared by a skill reset"
 msgstr "Aplicado ao guardar, limpo por um reinício de habilidades"
 
-#: src/components/_economy/employee/employeeTags.tsx:238
+#: src/components/_economy/employee/employeeTags.tsx:252
 msgid "Applied on top of the above."
 msgstr "Aplicado por cima do anterior."
 
@@ -5405,6 +5418,7 @@ msgstr "Bónus de ataque"
 msgid "Attack orders outside its core regions cost {0}"
 msgstr "Ordens de ataque fora das regiões principais custam {0}"
 
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:217
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:228
 #: src/components/_military/war/WarComparison.tsx:41
 msgid "Attacker"
@@ -5427,7 +5441,7 @@ msgstr "Licitação superada"
 msgid "Auction Won"
 msgstr "Leilão ganho"
 
-#: src/components/_military/battle/BattleHeader.tsx:368
+#: src/components/_military/battle/BattleHeader.tsx:386
 #: src/components/_military/battle/BattlesHeader.tsx:36
 #: src/components/_military/battle/BattleSideContractsModal.tsx:37
 msgid "Auctions"
@@ -5463,14 +5477,14 @@ msgstr "Comprar automaticamente quando o inventário ficar vazio"
 msgid "Autocracy"
 msgstr "Autocracia"
 
-#: src/components/_economy/company/CompanyProduce.tsx:119
+#: src/components/_economy/company/CompanyProduce.tsx:122
 #: src/components/_economy/company/CompanyTags.tsx:168
 #: src/components/_economy/work/WorkChart.tsx:307
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:185
 msgid "Automated engine"
 msgstr "Sistema de Produção Automática"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:613
+#: src/components/_economy/employee/employee.frontConfig.tsx:632
 msgid "Automated engine output x2 when working alone"
 msgstr "Sistema de produção automática produz x2 quando é o único trabalhador"
 
@@ -5509,7 +5523,7 @@ msgstr "Nível médio do grupo."
 msgid "Away"
 msgstr "Ausente"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:355
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:368
 msgid "Away for <0/>: no work, no wage."
 msgstr "Ausente durante <0/>: sem trabalho, sem salário."
 
@@ -5551,7 +5565,7 @@ msgstr "Emblema ganho"
 msgid "Badges"
 msgstr "Emblemas"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:340
+#: src/components/_economy/employee/WorkforceSummary.tsx:242
 msgid "Balance"
 msgstr "Equilibrar"
 
@@ -5626,7 +5640,7 @@ msgid "Bar loses {wonBarLoss}%, then fades"
 msgstr "A barra perde {wonBarLoss}% e depois esvazia"
 
 #: src/components/_economy/employee/employeeStats.tsx:164
-#: src/components/_economy/employee/employeeStats.tsx:725
+#: src/components/_economy/employee/employeeStats.tsx:744
 msgid "Base"
 msgstr "Base"
 
@@ -5780,7 +5794,7 @@ msgid "Become the manager of another player's company"
 msgstr "Tornar-se gestor da empresa de outro jogador"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:513
-#: src/components/_economy/employee/WorkforceReorganize.tsx:725
+#: src/components/_economy/employee/WorkforceReorganize.tsx:728
 msgid "Before /day"
 msgstr "Antes /dia"
 
@@ -5824,8 +5838,8 @@ msgid "Best of 5"
 msgstr ""
 
 #: src/components/_economy/manager/ManagerBestOfferLine.tsx:37
-msgid "Best position for you"
-msgstr "Melhor oferta disponível"
+#~ msgid "Best position for you"
+#~ msgstr "Melhor oferta disponível"
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:89
 #: src/components/_economy/caseBattle/CreateCaseBattleModal.tsx:159
@@ -5931,6 +5945,8 @@ msgstr "Capacete com Pompom"
 msgid "Bone Club"
 msgstr "Bastão de Osso"
 
+#: src/components/_economy/employee/EmployeeProfile.tsx:105
+#: src/components/_economy/employee/WorkforceTeam.tsx:61
 #: src/components/_user/user/SkillUpgrade.tsx:433
 msgid "Bonus"
 msgstr "Bónus"
@@ -5948,8 +5964,12 @@ msgstr "Dano bónus"
 msgid "Boost your Energy!"
 msgstr "Energiza-te!"
 
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:243
+msgid "Boosts <0>Production</0>. Found in <1>Toolboxes</1>"
+msgstr ""
+
 #: src/components/_economy/inventory/Inventory.tsx:590
-#: src/components/_user/UserEquipments.tsx:373
+#: src/components/_user/UserEquipments.tsx:379
 #: src/utils/translations.tsx:239
 msgid "Boots"
 msgstr "Botas"
@@ -6041,14 +6061,15 @@ msgid "broken"
 msgstr "partido"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:251
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:534
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:394
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:281
 #: src/components/_economy/inventory/Inventory.tsx:883
 msgid "Broken"
 msgstr "Partido"
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:259
-msgid "Broken: no longer boosts Production"
-msgstr "Partido: já não aumenta a Produção"
+#~ msgid "Broken: no longer boosts Production"
+#~ msgstr "Partido: já não aumenta a Produção"
 
 #: src/components/_user/badgeCollection/badgeCollection.frontConfig.tsx:265
 msgid "Bronze MU League Champion"
@@ -6203,8 +6224,8 @@ msgid "Buyers from your country see <0>{buyerTotal}</0>"
 msgstr "Compradores do teu país pagam <0>{buyerTotal}</0>"
 
 #: src/components/_economy/employee/WorkforceSummary.tsx:202
-msgid "By Company"
-msgstr "Por empresa"
+#~ msgid "By Company"
+#~ msgstr "Por empresa"
 
 #: src/components/_user/auth/ConnectFromModal.tsx:485
 msgid "By continuing, you agree to our <0>Terms of Service</0>."
@@ -6407,11 +6428,11 @@ msgstr "Capitão"
 msgid "Cards"
 msgstr "Cartas"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:67
+#: src/components/_economy/manager/ManagerCareButton.tsx:70
 msgid "Care"
 msgstr "Apoiar"
 
-#: src/components/_economy/employee/employeeStats.tsx:669
+#: src/components/_economy/employee/employeeStats.tsx:688
 msgid "Cared for by manager"
 msgstr "Apoio do gestor"
 
@@ -6490,7 +6511,7 @@ msgid "Challenge"
 msgstr ""
 
 #: src/components/_economy/company/RoomEvent.tsx:102
-#: src/components/_economy/employee/TrainingHistory.tsx:261
+#: src/components/_economy/employee/TrainingHistory.tsx:260
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:121
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:302
 msgid "Chance"
@@ -6514,7 +6535,7 @@ msgid "Chance to hit the target.<0/>Misses cannot crit, and deal half damage."
 msgstr "Probabilidade de acertar o alvo<0/>Golpes falhados não podem ser críticos e causam metade do dano"
 
 #: src/components/_economy/employee/employeeStats.tsx:460
-#: src/components/_economy/employee/employeeStats.tsx:774
+#: src/components/_economy/employee/employeeStats.tsx:793
 msgid "Chance to quit"
 msgstr "Probabilidade de se demitir"
 
@@ -6560,7 +6581,7 @@ msgstr "Alterar salário do gestor"
 msgid "Change nationality"
 msgstr "Alterar nacionalidade"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:276
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:280
 msgid "Change pay"
 msgstr "Alterar salário"
 
@@ -6661,7 +6682,7 @@ msgid "Chef's Skillet"
 msgstr "Frigideira do chefe"
 
 #: src/components/_economy/inventory/Inventory.tsx:587
-#: src/components/_user/UserEquipments.tsx:329
+#: src/components/_user/UserEquipments.tsx:335
 #: src/utils/translations.tsx:230
 msgid "Chest"
 msgstr "Colete"
@@ -6785,8 +6806,8 @@ msgstr "Resgata {amount} nas tuas mensagens"
 msgid "Claim +{0}"
 msgstr "Recolher +{0}"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:167
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:235
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:179
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:253
 msgid "Claim <0/>"
 msgstr "Resgatar <0/>"
 
@@ -6880,7 +6901,7 @@ msgstr "Clima"
 msgid "Climber"
 msgstr "Ambicioso"
 
-#: ../__ui/src/components/Modal/Modal.tsx:347
+#: ../__ui/src/components/Modal/Modal.tsx:351
 #: ../__ui/src/components/Window/WindowHeader.tsx:204
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_economy/employee/TeamBuilder.tsx:412
@@ -6942,7 +6963,7 @@ msgid "Cold af"
 msgstr "Um frio do caraças"
 
 #: src/components/_economy/manager/ManagerCollectButton.tsx:95
-#: src/components/_political/map/MapMenu.tsx:481
+#: src/components/_political/map/MapMenu.tsx:482
 msgid "Collect"
 msgstr "Recolher"
 
@@ -7045,7 +7066,7 @@ msgstr "Limite de empresas"
 msgid "Companies limit reached"
 msgstr "Limite de empresas atingido"
 
-#: src/components/_economy/company/CompanyModal.tsx:128
+#: src/components/_economy/company/CompanyModal.tsx:52
 #: src/components/_other/tour/tuto.frontConfig.tsx:616
 msgid "Company"
 msgstr ""
@@ -7055,8 +7076,8 @@ msgid "Company destroyed!"
 msgstr "Empresa destruída!"
 
 #: src/components/_economy/company/CompanyTags.tsx:63
-#: src/components/_economy/employee/EmployeeModal.tsx:396
-#: src/components/_economy/employee/WorkforceReorganize.tsx:483
+#: src/components/_economy/employee/EmployeeModal.tsx:251
+#: src/components/_economy/employee/WorkforceReorganize.tsx:491
 #: src/components/_economy/manager/ManagerOfferRow.tsx:175
 msgid "Company disabled"
 msgstr "Empresa desativada"
@@ -7320,7 +7341,7 @@ msgstr "Continuar"
 msgid "Continue with Apple"
 msgstr "Iniciar sessão com Apple"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:340
+#: src/components/_economy/employee/TrainingHistory.tsx:339
 #: src/components/_layout/layoutInfos.frontConfig.tsx:50
 #: src/components/_military/battle/BattleDamageBonuses.tsx:182
 #: src/components/_military/mercenaryContract/MercenaryContractTopInfoCard.tsx:88
@@ -7352,7 +7373,7 @@ msgstr "Contrato falhado"
 msgid "Contract rolled back"
 msgstr "Contrato revertido"
 
-#: src/components/_military/battle/BattleHeader.tsx:375
+#: src/components/_military/battle/BattleHeader.tsx:393
 #: src/components/_military/battle/BattlesHeader.tsx:42
 #: src/components/_military/battle/BattleSideContractsModal.tsx:47
 #: src/components/_military/battle/LootSummaryRow.tsx:108
@@ -7472,7 +7493,7 @@ msgstr "Custo"
 msgid "Cost per point"
 msgstr "Custo por ponto"
 
-#: src/components/_economy/company/CompanyRooms.tsx:859
+#: src/components/_economy/company/CompanyRooms.tsx:784
 #: src/components/_economy/employee/TeamBuilder.tsx:765
 msgid "Could not price the other seats"
 msgstr ""
@@ -7585,12 +7606,11 @@ msgstr "Vencedor do torneio de países"
 msgid "Counts when anyone in the event has it."
 msgstr "Conta quando alguém no evento a tem."
 
-#: src/components/_economy/employee/TrainingHistory.tsx:316
+#: src/components/_economy/employee/TrainingHistory.tsx:315
 msgid "Coworker"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:196
-#: src/components/_economy/employee/EmployeeModal.tsx:865
+#: src/components/_economy/employee/EmployeeCoworkers.tsx:33
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:47
 #: src/components/_economy/employee/TrainingCoworkers.tsx:89
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:142
@@ -7671,7 +7691,7 @@ msgstr "Criar aliança {0}"
 msgid "Create API Token"
 msgstr "Criar Token de API"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:167
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:157
 msgid "Create auction"
 msgstr "Criar leilão"
 
@@ -7699,7 +7719,7 @@ msgstr "Criado:"
 msgid "Creature of Habit"
 msgstr "Inflexível"
 
-#: src/components/_economy/employee/employeeTags.tsx:228
+#: src/components/_economy/employee/employeeTags.tsx:242
 msgid "Creeps up every week since hire."
 msgstr "Aumenta todas as semanas desde a contratação."
 
@@ -7717,7 +7737,7 @@ msgstr "Probabilidade de crítico"
 msgid "Crit. damages"
 msgstr "Dano crítico"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:889
+#: src/components/_economy/employee/employee.frontConfig.tsx:908
 msgid "Critical event outcomes, good or bad, twice as often"
 msgstr "Resultados extremos dos eventos, positivos ou negativos, têm o dobro da probabilidade de ocorrer"
 
@@ -7806,7 +7826,7 @@ msgstr "Fonte personalizada para o nome de utilizador"
 msgid "Customize"
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:218
+#: src/components/_economy/employee/employeeTags.tsx:232
 msgid "Cut by Negotiation training cards."
 msgstr "Redução obtida com Negociação."
 
@@ -7863,20 +7883,20 @@ msgid "Daily Missions Reset"
 msgstr "Novas Missões Diárias"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:818
-msgid "Daily output"
-msgstr "Produção diária"
+#~ msgid "Daily output"
+#~ msgstr "Produção diária"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:565
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:576
 msgid "Daily pay"
 msgstr "Salário diário"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:309
+#: src/components/_economy/employee/WorkforceSummary.tsx:211
 msgid "Daily payroll"
 msgstr "Salários diários"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:157
-msgid "Daily production"
-msgstr "Produção diária"
+#~ msgid "Daily production"
+#~ msgstr "Produção diária"
 
 #: src/components/_layout/map.frontConfig.tsx:51
 msgid "Daily revenue"
@@ -7888,7 +7908,6 @@ msgstr "Recompensa diária"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:369
 #: src/components/_economy/employee/CandidateCard.tsx:182
-#: src/components/_economy/employee/EmployeeModal.tsx:827
 msgid "Daily wage"
 msgstr "Salário diário"
 
@@ -8153,6 +8172,7 @@ msgstr "Defender"
 msgid "Defend and liberate"
 msgstr "Defender e libertar"
 
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:215
 #: src/components/_military/mercenaryContract/CreateAuctionModal.tsx:227
 #: src/components/_military/war/WarComparison.tsx:49
 msgid "Defender"
@@ -8419,7 +8439,7 @@ msgstr "Sniper Diesel"
 msgid "Diesel Sports Sedan"
 msgstr "Sedan Desportivo Diesel"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:759
+#: src/components/_economy/employee/WorkforceReorganize.tsx:762
 msgid "Difference"
 msgstr "Diferença"
 
@@ -8449,11 +8469,12 @@ msgstr "Desativar empresa"
 msgid "Disable Order"
 msgstr "Desativar Ordem"
 
-#: src/components/_economy/company/CompanyModal.tsx:57
-#: src/components/_economy/company/CompanyRooms.tsx:245
+#: src/components/_economy/company/CompanyModal.tsx:79
+#: src/components/_economy/company/CompanyQuietCard.tsx:90
+#: src/components/_economy/company/CompanyRooms.tsx:241
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/TeamBuilder.tsx:277
-#: src/components/_economy/employee/WorkforceReorganize.tsx:509
+#: src/components/_economy/employee/WorkforceReorganize.tsx:517
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
 #: src/components/_other/upgrade/Upgrade.tsx:125
 #: src/components/_other/upgrade/UpgradeStatus.tsx:33
@@ -8590,7 +8611,7 @@ msgstr "Concluído"
 msgid "Dormitories"
 msgstr "Instalações"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:105
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:106
 #: src/components/_economy/employee/training.frontConfig.tsx:211
 #: src/components/_economy/employee/TrainingDrawOdds.tsx:297
 msgid "Double down"
@@ -8836,7 +8857,7 @@ msgstr "Economia em primeiro lugar"
 msgid "Edit"
 msgstr "Editar"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:149
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:123
 msgid "Edit country order"
 msgstr "Editar ordem do país"
 
@@ -8860,7 +8881,7 @@ msgstr "Editar kits"
 msgid "Edit minister"
 msgstr "Editar ministro"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:158
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:127
 msgid "Edit MU order"
 msgstr "Editar ordem da UM"
 
@@ -8971,13 +8992,15 @@ msgstr "Abraçar a maldição"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:323
 #: src/components/_economy/employee/CandidateCard.tsx:144
-#: src/components/_economy/employee/EmployeeHeader.tsx:63
-#: src/components/_economy/employee/EmployeeModal.tsx:686
+#: src/components/_economy/employee/EmployeeHeader.tsx:55
+#: src/components/_economy/employee/EmployeeModal.tsx:437
 #: src/components/_economy/employee/EmployeeName.tsx:78
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:292
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:403
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:305
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:447
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:525
 #: src/components/_economy/employee/MoveEmployeeModal.tsx:71
 #: src/components/_economy/employee/TeamBuilder.tsx:110
+#: src/components/_economy/employee/WorkforceTeam.tsx:144
 msgid "Employee"
 msgstr "Trabalhador"
 
@@ -9017,19 +9040,17 @@ msgstr "Nome alterado!"
 #: src/components/_economy/company/CompanyTags.tsx:90
 #: src/components/_economy/company/CompanyTags.tsx:99
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:198
-#: src/components/_economy/employee/employeeStats.tsx:666
+#: src/components/_economy/employee/employeeStats.tsx:685
 #: src/components/_political/country/CountryTaxes.tsx:21
 #: src/components/_political/law/law.frontConfig.tsx:74
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:70
 msgid "Employee tax"
 msgstr "Imposto sobre trabalhadores"
 
-#: src/components/_economy/company/CompanyModal.tsx:68
-#: src/components/_economy/company/CompanyProduce.tsx:126
+#: src/components/_economy/company/CompanyProduce.tsx:129
 #: src/components/_economy/company/CompanyTags.tsx:72
-#: src/components/_economy/employee/WorkforceReorganize.tsx:472
-#: src/components/_economy/employee/WorkforceSummary.tsx:193
-#: src/components/_economy/employee/WorkforceSummary.tsx:318
+#: src/components/_economy/employee/WorkforceReorganize.tsx:480
+#: src/components/_economy/employee/WorkforceSummary.tsx:220
 #: src/components/_economy/work/WorkChart.tsx:286
 #: src/components/_layout/map.frontConfig.tsx:69
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:268
@@ -9062,7 +9083,7 @@ msgstr "Trabalhadores que comporta"
 msgid "Employees of active companies."
 msgstr "Trabalhadores de empresas ativas."
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:370
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:383
 msgid "Employees only age on days they work or train. Nothing yet today, so they stay the same age."
 msgstr "Os trabalhadores só envelhecem nos dias em que trabalham ou treinam. Sem atividade hoje, por isso mantêm a mesma idade."
 
@@ -9119,7 +9140,7 @@ msgstr "Terminar esta votação?"
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:131
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:514
-#: src/components/_military/battle/BattleSystem.tsx:468
+#: src/components/_military/battle/BattleSystem.tsx:469
 #: src/components/_military/tournament/TournamentHeader.tsx:77
 #: src/components/_military/war/WarHeader.tsx:63
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -9162,7 +9183,7 @@ msgstr "Oferta de energia recolhida!"
 msgid "Enlist it"
 msgstr "Alistá-la"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:345
+#: src/components/_economy/employee/WorkforceSummary.tsx:247
 msgid "Enough for"
 msgstr "Suficiente para"
 
@@ -9265,17 +9286,17 @@ msgstr "Rendimento diário estimado"
 msgid "Estimated from the upgrades, units, links and pacts running now"
 msgstr ""
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:549
+#: src/components/_economy/employee/WorkforceSummary.tsx:451
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "Estimado a partir da Sorte dos teus trabalhadores, nas horas que acumulam produção."
 
-#: src/components/_military/battle/BattleSystem.tsx:481
+#: src/components/_military/battle/BattleSystem.tsx:482
 msgid "Estimated minimum time for this side to win the current round if all ticks are won."
 msgstr "Tempo mínimo estimado para este lado vencer a ronda atual caso vença todos os ticks."
 
 #: src/components/_economy/employee/EmployeeTooltip.tsx:197
-#: src/components/_economy/employee/EstimatedProfit.tsx:94
-#: src/components/_economy/employee/EstimatedProfit.tsx:341
+#: src/components/_economy/employee/EstimatedProfit.tsx:97
+#: src/components/_economy/employee/EstimatedProfit.tsx:349
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:56
 #: src/components/_economy/manager/ManagerProfitEstimate.tsx:60
 #: src/components/_economy/work/WorkChart.tsx:248
@@ -9284,6 +9305,7 @@ msgid "Estimated profit"
 msgstr "Lucro estimado"
 
 #: src/components/_economy/company/CompanyHeader.tsx:36
+#: src/components/_economy/company/CompanyModal.tsx:113
 msgid "Estimated value"
 msgstr "Valor estimado"
 
@@ -9293,7 +9315,7 @@ msgstr "Eureko"
 
 #: src/components/_economy/employee/employeeStats.tsx:70
 #: src/components/_economy/employee/employeeStats.tsx:502
-#: src/components/_economy/employee/employeeStats.tsx:671
+#: src/components/_economy/employee/employeeStats.tsx:690
 msgid "Event"
 msgstr "Evento"
 
@@ -9325,7 +9347,7 @@ msgstr "A cada 2 minutos, o lado que causar mais <0>Dano</0> ganha <1>Terreno</1
 
 #. placeholder {0}: contract.productionBonusPercent
 #. placeholder {1}: employeeConfig.skills.managementBonusPercentPerLevel
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:575
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:586
 msgid "Every employee of this company produces <0>{0}</0> more: <1>{1}</1> per Management point, and they have <2/>."
 msgstr "Cada ponto de Gestão aumenta a produção dos trabalhadores em <1>{1}</1>. Com os atuais <2/> pontos de Gestão do gestor, cada trabalhador produz mais <0>{0}</0>."
 
@@ -9376,7 +9398,7 @@ msgstr "Todas as missões que já resgataste."
 msgid "Every nationality and alliance bonus"
 msgstr "Todos os bónus de nacionalidade e aliança"
 
-#: src/components/_economy/employee/employeeStats.tsx:613
+#: src/components/_economy/employee/employeeStats.tsx:619
 msgid "Every percent that scales what their Production banks, added together."
 msgstr "Cada percentagem que aumenta o que a Produção deles acumula, somadas."
 
@@ -9480,11 +9502,11 @@ msgstr "Salário esperado"
 msgid "Expects"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:807
+#: src/components/_economy/employee/employee.frontConfig.tsx:826
 msgid "Expects <0>x{greedyMultiplier}</0> the market pay"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:818
+#: src/components/_economy/employee/employee.frontConfig.tsx:837
 msgid "Expects <0>x{modestMultiplier}</0> the market pay"
 msgstr ""
 
@@ -9545,7 +9567,7 @@ msgstr "Contas usadas para exploração do sistema de jogo serão banidas perman
 msgid "Exploiting or ignoring bugs for personal gain is forbidden. All players are expected to report any discovered bugs and avoid taking advantage of them."
 msgstr "É proibido explorar bugs ou tirar partido deles em benefício próprio. Todos os jogadores devem reportar quaisquer bugs que encontrem e abster-se de os explorar."
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:187
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:191
 msgid "Extra production for every employee of this company."
 msgstr "Produção extra para cada trabalhador desta empresa."
 
@@ -9722,7 +9744,7 @@ msgstr "Lutar pelo teu próprio país dá +{patrioticBonusPercent}% de dano. Bat
 msgid "File it away"
 msgstr "Arquivar"
 
-#: src/components/_economy/company/CompanyProduce.tsx:109
+#: src/components/_economy/company/CompanyProduce.tsx:112
 msgid "Filled by work, employees and the automated engine. Only the owner spends it to produce items."
 msgstr "Preenchida pelo trabalho, pelos trabalhadores e pelo motor automatizado. Só o dono a gasta para produzir itens."
 
@@ -9766,7 +9788,7 @@ msgstr "Financiar a resistência em <0/>"
 msgid "Find a better horoscope"
 msgstr "Encontrar um horóscopo melhor"
 
-#: src/components/_economy/manager/MyJobSection.tsx:63
+#: src/components/_economy/manager/MyJobSection.tsx:83
 msgid "Find a job"
 msgstr "Encontrar emprego"
 
@@ -9826,8 +9848,8 @@ msgstr "As missões concluídas dão XP. Resgata todas as recompensas."
 msgid "Finished: your reward is waiting"
 msgstr "Concluído! A tua recompensa está à espera."
 
-#: src/components/_economy/employee/EmployeeModal.tsx:428
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:294
+#: src/components/_economy/employee/EmployeeMenu.tsx:131
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:298
 #: src/components/_political/government/Government.tsx:236
 #: src/components/_political/government/Ministers.tsx:147
 msgid "Fire"
@@ -9855,7 +9877,7 @@ msgstr "Demitir membro do governo"
 msgid "Fire minister"
 msgstr "Demitir ministro"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:299
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:303
 msgid "Fire your manager?"
 msgstr "Despedir o gestor?"
 
@@ -9937,7 +9959,7 @@ msgstr "Tipo de letra atualizado"
 msgid "for"
 msgstr "por"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:117
+#: src/components/_economy/manager/ManagerCareButton.tsx:120
 msgid "for {durationHours}h. One pick per day, boosts stack."
 msgstr "durante {durationHours}h. Uma escolha por dia, os bónus acumulam."
 
@@ -10056,7 +10078,7 @@ msgstr "Da parte da aliança no desenvolvimento mundial."
 msgid "From the development of the regions held"
 msgstr "Do desenvolvimento das regiões detidas"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:368
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:381
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:114
 msgid "Frozen"
 msgstr "Congelado"
@@ -10129,7 +10151,7 @@ msgstr "Ganho"
 msgid "Gain XP by finishing missions."
 msgstr "Ganha XP ao completar missões."
 
-#: src/components/_economy/employee/TrainingHistory.tsx:301
+#: src/components/_economy/employee/TrainingHistory.tsx:300
 msgid "Gained"
 msgstr "Ganho"
 
@@ -10380,11 +10402,11 @@ msgstr "Sorteios"
 msgid "Giveaways and polls"
 msgstr "Sorteios e sondagens"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:931
+#: src/components/_economy/employee/employee.frontConfig.tsx:950
 msgid "Given at 00:00 UTC to whoever works beside them then, and kept until the next reset, even if someone changes company."
 msgstr "É atribuído às 00:00 UTC aos seus colegas e mantém-se até à reposição seguinte, mesmo que entretanto alguém mude de empresa"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:970
+#: src/components/_economy/employee/employee.frontConfig.tsx:989
 msgid "Gives coworkers <0>{trainerSessions}</0> extra training sessions a day, shared between them"
 msgstr "Dá aos colegas <0>{trainerSessions}</0> sessões de treino extra por dia, partilhadas entre todos"
 
@@ -10397,7 +10419,7 @@ msgid "Globe view isn't supported on this device"
 msgstr "A vista de globo não é suportada neste dispositivo"
 
 #: src/components/_economy/inventory/Inventory.tsx:588
-#: src/components/_user/UserEquipments.tsx:395
+#: src/components/_user/UserEquipments.tsx:401
 #: src/utils/translations.tsx:248
 msgid "Gloves"
 msgstr "Luvas"
@@ -10448,7 +10470,7 @@ msgstr ""
 msgid "Gold MU League Champion"
 msgstr "Ouro na Liga de MU"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:196
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:202
 msgid "Gone"
 msgstr "Desaparecido"
 
@@ -10730,12 +10752,13 @@ msgstr "Aguenta firme"
 #: src/components/_economy/company/CompanyTags.tsx:105
 #: src/components/_economy/employee/CandidateCard.tsx:165
 #: src/components/_economy/employee/employee.frontConfig.tsx:142
+#: src/components/_economy/employee/EmployeeProfile.tsx:138
 #: src/components/_economy/employee/employeeStats.tsx:483
 #: src/components/_economy/employee/employeeStats.tsx:521
-#: src/components/_economy/employee/employeeStats.tsx:880
+#: src/components/_economy/employee/employeeStats.tsx:914
 #: src/components/_economy/employee/EmployeeTooltip.tsx:114
 #: src/components/_economy/employee/TrainingCard.tsx:89
-#: src/components/_economy/employee/WorkforceSummary.tsx:223
+#: src/components/_economy/employee/WorkforceTeam.tsx:73
 #: src/components/_economy/employeeEvent/EventOddsFactors.tsx:151
 msgid "Happiness"
 msgstr "Felicidade"
@@ -10883,7 +10906,7 @@ msgid "Heavy Ammo"
 msgstr "Munição Pesada"
 
 #: src/components/_economy/inventory/Inventory.tsx:586
-#: src/components/_user/UserEquipments.tsx:309
+#: src/components/_user/UserEquipments.tsx:315
 #: src/utils/translations.tsx:221
 msgid "Helmet"
 msgstr "Capacete"
@@ -10954,7 +10977,7 @@ msgid "Hire {name}"
 msgstr "Contratar {name}"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:345
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:158
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:162
 msgid "Hire a manager"
 msgstr "Contratar gestor"
 
@@ -10974,7 +10997,11 @@ msgstr "Contrata mais um trabalhador!"
 msgid "Hire your first employee!"
 msgstr "Contrata o teu primeiro trabalhador!"
 
-#: src/components/_economy/employee/employeeTags.tsx:288
+#: src/components/_economy/employee/EmployeeProfile.tsx:82
+msgid "Hired"
+msgstr ""
+
+#: src/components/_economy/employee/employeeTags.tsx:302
 msgid "hired {hiredDaysAgo}d ago"
 msgstr "contratado há {hiredDaysAgo} dias"
 
@@ -10998,12 +11025,12 @@ msgstr "Contratado há 7 dias ou mais, com felicidade {mood} ou mais."
 msgid "Hiring an employee costs <0>{hireEnergyCost}</0> and no money. New candidates show up every day."
 msgstr "Contratar um trabalhador custa <0>{hireEnergyCost}</0> e nenhum dinheiro. Novos candidatos aparecem todos os dias."
 
-#: src/components/_economy/employee/EmployeeModal.tsx:873
+#: src/components/_economy/employee/EmployeeModal.tsx:518
 #: src/components/_military/battle/BattlesHeader.tsx:30
 msgid "History"
 msgstr "Histórico"
 
-#: src/components/_military/battle/LastHits.tsx:298
+#: src/components/_military/battle/LastHits.tsx:302
 #: src/components/_user/mission/mission.frontConfig.tsx:168
 msgid "Hit"
 msgstr "Acerta"
@@ -11083,7 +11110,7 @@ msgstr "Botas de Casco"
 msgid "Hoof Gloves"
 msgstr "Luvas de Casco"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:559
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:570
 msgid "Hourly pay"
 msgstr "Salário por hora"
 
@@ -11111,7 +11138,7 @@ msgstr "Quantas vezes você já viu essa mensagem?"
 msgid "How many training sessions they can take."
 msgstr ""
 
-#: src/components/_economy/employee/employeeTags.tsx:193
+#: src/components/_economy/employee/employeeTags.tsx:207
 msgid "How much more or less than the market rate they ask for the same stats. It sets the wage they are paid."
 msgstr "Quanto pede acima ou abaixo do valor de mercado para os mesmos atributos. É este valor que determina o salário pago."
 
@@ -11242,6 +11269,10 @@ msgstr "Improvisador"
 msgid "In a Military Unit, ask your mates for help every {helpCooldownHours}h: each help gives you <0>{healthPerHelp}</0>."
 msgstr "Numa Unidade Militar, podes pedir ajuda aos teus companheiros a cada {helpCooldownHours}h. Cada ajuda recupera <0>{healthPerHelp}</0>."
 
+#: src/components/_economy/employee/WorkforceTeam.tsx:347
+msgid "In disabled companies"
+msgstr ""
+
 #: src/components/_military/battle/MyBattlesRecapCard.tsx:106
 msgid "In line for"
 msgstr "Em fila para"
@@ -11250,11 +11281,11 @@ msgstr "Em fila para"
 msgid "In progress"
 msgstr "Em curso"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:246
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:250
 msgid "inactive"
 msgstr "inativo"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:238
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:242
 #: src/components/_political/party/PartyCongressListModal.tsx:135
 #: src/components/_political/party/PartyMembers.tsx:227
 #: src/components/_user/apiToken/ApiTokenList.tsx:175
@@ -11599,7 +11630,7 @@ msgstr "O seu país paga o petróleo de QG"
 msgid "Its damage counts for no country"
 msgstr "O seu dano não conta para nenhum país"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:485
+#: src/components/_economy/employee/WorkforceReorganize.tsx:493
 msgid "Its employees are paused until it is enabled again."
 msgstr "Os seus trabalhadores ficam em pausa até ser reativada."
 
@@ -11624,8 +11655,8 @@ msgid "Jinx"
 msgstr "Azarado"
 
 #: src/components/_economy/manager/MyJobSection.tsx:47
-msgid "Job"
-msgstr "Emprego"
+#~ msgid "Job"
+#~ msgstr "Emprego"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:493
 msgid "Job market"
@@ -11972,7 +12003,7 @@ msgstr "Faca de Tricô"
 msgid "Knitted Long Johns"
 msgstr "Pijama de Tricô"
 
-#: src/components/_user/UserEquipments.tsx:293
+#: src/components/_user/UserEquipments.tsx:299
 msgid "Knives do not accept ammo"
 msgstr "Facas não aceitam munição"
 
@@ -12038,8 +12069,8 @@ msgid "Last used:"
 msgstr "Usado pela última vez:"
 
 #: src/components/_economy/employee/EmployeeModal.tsx:168
-msgid "Last works"
-msgstr "Últimos trabalhos"
+#~ msgid "Last works"
+#~ msgstr "Últimos trabalhos"
 
 #: src/components/_economy/employee/employee.traitMeta.ts:126
 msgid "Late Bloomer"
@@ -12220,7 +12251,7 @@ msgstr "Deixou a empresa"
 msgid "Left the MU"
 msgstr "Saiu da UM"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:95
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:93
 msgid "Left to decide: {picked}"
 msgstr "Falta decidir: {picked}"
 
@@ -12692,17 +12723,18 @@ msgstr "Ten. General"
 
 #: src/components/_economy/employee/CandidateCard.tsx:160
 #: src/components/_economy/employee/employee.frontConfig.tsx:148
+#: src/components/_economy/employee/EmployeeProfile.tsx:130
 #: src/components/_economy/employee/employeeStats.tsx:369
 #: src/components/_economy/employee/TrainingCard.tsx:88
 #: src/components/_economy/employee/TrainingCard.tsx:651
 msgid "Luck"
 msgstr "Sorte"
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:129
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:138
 msgid "Luck found {count} toolboxes. Click to claim them."
 msgstr "A Sorte encontrou {count} caixas de ferramentas. Clica para as recolher."
 
-#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:131
+#: src/components/_economy/employee/EmployeeFoundToolboxes.tsx:140
 msgid "Luck found a toolbox. Click to claim it."
 msgstr "A Sorte encontrou uma caixa de ferramentas. Clica para a recolher."
 
@@ -12769,15 +12801,14 @@ msgstr "Gerir subscrição"
 msgid "Management"
 msgstr "Gestão"
 
-#: src/components/_economy/company/CompanyModal.tsx:87
 #: src/components/_economy/employee/employeeStats.tsx:514
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:316
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:540
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:320
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:551
 #: src/pages/company/[companyId]/index.tsx:68
 msgid "Manager"
 msgstr "Gestor"
 
-#: src/components/_economy/employee/employeeStats.tsx:807
+#: src/components/_economy/employee/employeeStats.tsx:826
 msgid "Manager care"
 msgstr "Cuidado do gestor"
 
@@ -12804,7 +12835,7 @@ msgid "Manager resigned"
 msgstr "Gestor demitiu-se"
 
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:209
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:476
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:487
 #: src/components/_political/country/CountryTaxes.tsx:27
 #: src/components/_political/law/law.frontConfig.tsx:75
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:74
@@ -12815,15 +12846,15 @@ msgstr "Imposto sobre gestores"
 msgid "Manager Tax"
 msgstr "Imposto sobre gestores"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:417
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:428
 msgid "Manager wanted"
 msgstr "Procura-se gestor"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:323
+#: src/components/_economy/employee/WorkforceSummary.tsx:225
 msgid "Managers"
 msgstr "Gestores"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:107
+#: src/components/_economy/employee/EstimatedProfit.tsx:110
 msgid "Manufactured goods are valued minus the raws they use. Below zero, selling the raws would earn more."
 msgstr "Os bens manufaturados são avaliados menos as matérias-primas que usam. Abaixo de zero, vender as matérias-primas renderia mais."
 
@@ -12957,7 +12988,7 @@ msgstr "Nível máximo atingido"
 msgid "Max level reached!"
 msgstr "Nível máximo atingido!"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:323
+#: src/components/_economy/employee/TrainingHistory.tsx:322
 msgid "Max potential"
 msgstr "Potencial máximo"
 
@@ -12971,7 +13002,6 @@ msgid "Max rarity"
 msgstr "Raridade máxima"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:468
-#: src/components/_economy/employee/EmployeeModal.tsx:402
 msgid "Maxed"
 msgstr "No máximo"
 
@@ -13121,8 +13151,8 @@ msgstr "Membros inativos"
 msgid "Memorandum"
 msgstr "Memorandum"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:503
-#: src/components/_economy/employee/employee.frontConfig.tsx:531
+#: src/components/_economy/employee/employee.frontConfig.tsx:522
+#: src/components/_economy/employee/employee.frontConfig.tsx:550
 msgid "Men only."
 msgstr "Só homens"
 
@@ -13415,8 +13445,8 @@ msgstr "Sororidade"
 msgid "Misogynist"
 msgstr "Misógino"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:126
-#: src/components/_economy/employee/TrainingHistory.tsx:265
+#: src/components/_economy/employee/TrainingHistory.tsx:125
+#: src/components/_economy/employee/TrainingHistory.tsx:264
 msgid "Missed"
 msgstr ""
 
@@ -13425,7 +13455,7 @@ msgstr ""
 msgid "Missed, {chance}% chance"
 msgstr ""
 
-#: src/components/_economy/inventory/ItemRecipe.tsx:68
+#: src/components/_economy/inventory/ItemRecipe.tsx:78
 msgid "Missing <0>{missing}</0> to produce"
 msgstr "Faltam <0>{missing}</0> para produzir"
 
@@ -13525,7 +13555,7 @@ msgstr "Aumento de moral"
 msgid "Morale from 0 to 100, neutral at {neutral}."
 msgstr "Moral de 0 a 100, neutra em {neutral}."
 
-#: src/components/_economy/employee/employeeStats.tsx:881
+#: src/components/_economy/employee/employeeStats.tsx:915
 msgid "Morale is set live by traits and conditions."
 msgstr "A Moral varia em tempo real consoante as características e as condições atuais."
 
@@ -13594,8 +13624,8 @@ msgid "Motions"
 msgstr "Moções"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:414
-#: src/components/_economy/employee/EmployeeModal.tsx:421
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:285
+#: src/components/_economy/employee/EmployeeMenu.tsx:98
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:289
 msgid "Move"
 msgstr "Transferir"
 
@@ -13659,7 +13689,7 @@ msgstr "Transferir Gestor?"
 msgid "Moved"
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:667
+#: src/components/_economy/employee/employeeStats.tsx:686
 msgid "Moved recently"
 msgstr "Transferido recentemente"
 
@@ -13806,7 +13836,8 @@ msgstr "A lista do meu partido"
 msgid "My tier {0}"
 msgstr "O meu nível {0}"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:177
+#: src/components/_economy/company/CompaniesActions.tsx:119
+#: src/components/_economy/employee/WorkforceSummary.tsx:116
 msgid "My workforce"
 msgstr "Trabalhadores"
 
@@ -13916,7 +13947,7 @@ msgstr "Reputação mercenária negativa"
 msgid "Negotiate: mixed grapes"
 msgstr "Negociar: uvas misturadas"
 
-#: src/components/_economy/employee/employeeTags.tsx:217
+#: src/components/_economy/employee/employeeTags.tsx:231
 #: src/components/_economy/employee/training.frontConfig.tsx:166
 msgid "Negotiation"
 msgstr "Negociação"
@@ -13997,7 +14028,7 @@ msgstr "Tanque Neko"
 msgid "Nemesis"
 msgstr "Némesis"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:329
+#: src/components/_economy/employee/TrainingHistory.tsx:328
 msgid "Never Common"
 msgstr ""
 
@@ -14221,7 +14252,7 @@ msgstr "Seguinte"
 msgid "Next event ({nextCount} left)"
 msgstr "Próximo evento ({nextCount} restantes)"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:328
+#: src/components/_economy/employee/TrainingHistory.tsx:327
 msgid "Next hand"
 msgstr ""
 
@@ -14266,7 +14297,7 @@ msgstr "Próximo tick"
 msgid "Next tier {currentTier}"
 msgstr "Próximo nível {currentTier}"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:452
+#: src/components/_economy/employee/EmployeeModal.tsx:272
 msgid "Next to train"
 msgstr "Próximo a treinar"
 
@@ -14356,6 +14387,10 @@ msgstr ""
 msgid "No candidates"
 msgstr ""
 
+#: src/components/_economy/employee/TrainingHistory.tsx:434
+msgid "No cards recorded"
+msgstr ""
+
 #: src/components/_economy/employee/employeeStats.tsx:456
 msgid "No change"
 msgstr "Sem alteração"
@@ -14397,8 +14432,8 @@ msgid "No damages ranking yet."
 msgstr "Nenhum ranking de dano ainda"
 
 #: src/components/_economy/employee/EmployeeSpecializations.tsx:59
-msgid "No days worked yet"
-msgstr "Ainda sem dias trabalhados"
+#~ msgid "No days worked yet"
+#~ msgstr "Ainda sem dias trabalhados"
 
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:421
 msgid "No defensive pact"
@@ -14412,8 +14447,8 @@ msgstr "Ainda não há doações"
 msgid "No effect"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:774
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:296
+#: src/components/_economy/employee/EmployeeTraitList.tsx:76
 msgid "No effect now"
 msgstr "Sem efeito agora"
 
@@ -14425,8 +14460,8 @@ msgstr "Sem efeitos"
 msgid "No emotes found"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:459
-#: src/components/_economy/employee/WorkforceReorganize.tsx:556
+#: src/components/_economy/employee/EmployeeList.tsx:471
+#: src/components/_economy/employee/WorkforceReorganize.tsx:564
 msgid "No employees"
 msgstr "Sem trabalhadores"
 
@@ -14458,7 +14493,7 @@ msgstr "Sem uvas"
 msgid "No ground ranking yet."
 msgstr "Nenhum ranking de terreno ainda"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:605
+#: src/components/_economy/employee/employee.frontConfig.tsx:624
 msgid "No Happiness loss when storage is full"
 msgstr "Não perde Felicidade com o armazém cheio"
 
@@ -14501,7 +14536,7 @@ msgstr "Já não é <0/>"
 msgid "No longer on the roster."
 msgstr "Já não está na lista."
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:145
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:149
 msgid "No manager"
 msgstr ""
 
@@ -14699,6 +14734,10 @@ msgstr "Nenhuma skin disponível"
 msgid "No State Army expense yet"
 msgstr "Ainda sem despesa de Exército Estatal"
 
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:45
+msgid "No story yet"
+msgstr ""
+
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:355
 msgid "No sworn enemy"
 msgstr "Nenhum país inimigo"
@@ -14712,6 +14751,7 @@ msgid "No tier yet"
 msgstr "Ainda sem nível"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:246
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:233
 msgid "No tool"
 msgstr ""
 
@@ -14729,7 +14769,7 @@ msgid "No trading orders"
 msgstr "Sem ordens de troca"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:395
-#: src/components/_economy/employee/EmployeeModal.tsx:803
+#: src/components/_economy/employee/EmployeeTraitList.tsx:38
 msgid "No traits"
 msgstr "Sem características"
 
@@ -14894,7 +14934,7 @@ msgstr ""
 msgid "Not all forms of helping are treated as boosting or exploiting; the intent will be assessed in line with the list provided above."
 msgstr "Nem todas as formas de ajuda são consideradas boosting ou exploração. A intenção será avaliada tendo em conta os exemplos acima."
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:215
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:219
 msgid "Not applied while they are away"
 msgstr "Não aplicado enquanto estão fora"
 
@@ -14914,7 +14954,7 @@ msgstr "Nada mal!"
 msgid "Not built"
 msgstr ""
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:240
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:244
 msgid "Not connected for days: no bonus and no pay until they return."
 msgstr "Sem ligação há dias: sem bónus e sem salário até voltarem."
 
@@ -14977,13 +15017,17 @@ msgstr "Salário não pago"
 msgid "Not started"
 msgstr "Não iniciado"
 
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:286
+msgid "Not usable here"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeTooltip.tsx:250
 msgid "not usable in this company"
 msgstr "não utilizável nesta empresa"
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:261
-msgid "Not usable in this company"
-msgstr "Não utilizável nesta empresa"
+#~ msgid "Not usable in this company"
+#~ msgstr "Não utilizável nesta empresa"
 
 #: src/components/_economy/company/CompanyTags.tsx:75
 msgid "Not working"
@@ -15022,8 +15066,8 @@ msgstr ""
 msgid "Nothing to answer"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:408
-#: src/components/_economy/employee/employee.frontConfig.tsx:426
+#: src/components/_economy/employee/employee.frontConfig.tsx:427
+#: src/components/_economy/employee/employee.frontConfig.tsx:445
 msgid "Nothing while alone."
 msgstr "Sem efeito se não houver mais trabalhadores na empresa"
 
@@ -15173,12 +15217,12 @@ msgstr "Lubrificar a dobradiça"
 msgid "Oil upkeep"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:319
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:332
 #: src/components/_other/tour/TutorialStep.tsx:654
 msgid "OK"
 msgstr "OK"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:501
+#: src/components/_economy/employee/EmployeeModal.tsx:311
 msgid "OK, remove them"
 msgstr "OK, remover"
 
@@ -15319,7 +15363,7 @@ msgstr ""
 msgid "Only citizens of <0/> can vote."
 msgstr "Só podem votar cidadãos de <0/>."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:475
+#: src/components/_economy/employee/employee.frontConfig.tsx:494
 #: src/components/_economy/employee/EmployeeTraitArg.tsx:121
 msgid "Only ever from an office romance."
 msgstr "Só se aplica se ambos trabalharem na mesma empresa"
@@ -15337,7 +15381,7 @@ msgstr "Só itens em perfeito estado podem ser vendidos"
 msgid "Only MU owners and commanders can register the unit"
 msgstr "Apenas o proprietário e comandantes da unidade militar podem inscrever a unidade."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:962
+#: src/components/_economy/employee/employee.frontConfig.tsx:981
 msgid "Only on days they work. Refills at 00:00 UTC."
 msgstr ""
 
@@ -15564,11 +15608,11 @@ msgid "Order the tool put back together"
 msgstr "Mandar montar a ferramenta outra vez"
 
 #: src/components/_military/battle/ActiveBattlesList.tsx:87
-#: src/components/_military/battle/BattleCountrySide.tsx:133
+#: src/components/_military/battle/BattleCountrySide.tsx:129
 msgid "Orders"
 msgstr "Ordens"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:203
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:235
 msgid "Orders & actions"
 msgstr "Ordens e ações"
 
@@ -15585,6 +15629,10 @@ msgstr "Ordens de <0/>"
 #: src/components/_political/govType/govType.frontConfig.tsx:304
 msgid "Orders on allies' and pact partners' battles cost {0}"
 msgstr "Ordens de combate em batalhas de países aliados ou com pacto defensivo custam {0}"
+
+#: src/components/_economy/employee/WorkforceSummary.tsx:55
+msgid "Organize"
+msgstr ""
 
 #: src/components/_political/map/MapMenu.tsx:280
 msgid "Origin"
@@ -15618,6 +15666,14 @@ msgstr "Sem forças para continuar?"
 #: src/components/_political/partyMotion/PartyMotion.tsx:98
 msgid "Outcome"
 msgstr "Resultado"
+
+#: src/components/_economy/employee/WorkforceTeam.tsx:67
+msgid "Output"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:116
+msgid "Output /day"
+msgstr ""
 
 #: src/components/_military/damageRanking/DamageRankingSides.tsx:182
 msgid "Overall"
@@ -15728,7 +15784,7 @@ msgid "Paint whole kit"
 msgstr "Pintar o kit completo"
 
 #: src/components/_economy/inventory/Inventory.tsx:589
-#: src/components/_user/UserEquipments.tsx:351
+#: src/components/_user/UserEquipments.tsx:357
 #: src/utils/translations.tsx:257
 msgid "Pants"
 msgstr "Calças"
@@ -15920,9 +15976,9 @@ msgstr "Patriótico"
 msgid "Patriotic bonus {0} → {1}"
 msgstr "Bónus patriótico {0} → {1}"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:493
-#: src/components/_economy/employee/WorkforceReorganize.tsx:496
-#: src/components/_economy/employee/WorkforceReorganize.tsx:502
+#: src/components/_economy/employee/WorkforceReorganize.tsx:501
+#: src/components/_economy/employee/WorkforceReorganize.tsx:504
+#: src/components/_economy/employee/WorkforceReorganize.tsx:510
 #: src/components/_other/tour/TutorialGuidesList.tsx:52
 msgid "Paused"
 msgstr "Em pausa"
@@ -15941,7 +15997,7 @@ msgstr "Em pausa: ninguém gere aqui"
 msgid "Paused: nobody works, ages or trains here"
 msgstr "Em pausa: ninguém trabalha, envelhece nem treina aqui"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:485
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:496
 #: src/components/_economy/manager/ManagerOfferRow.tsx:147
 msgid "Pay"
 msgstr "Pagamento"
@@ -15952,7 +16008,7 @@ msgstr "Pagamento"
 msgid "Pay cut"
 msgstr "Corte salarial"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:258
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:262
 msgid "pay cut pending"
 msgstr "corte salarial pendente"
 
@@ -15984,8 +16040,8 @@ msgstr "Pagar o curso"
 msgid "Pay less to make a profit"
 msgstr "Pagar menos para ter lucro"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:311
-#: src/components/_economy/employee/TrainingHistory.tsx:337
+#: src/components/_economy/employee/TrainingHistory.tsx:310
+#: src/components/_economy/employee/TrainingHistory.tsx:336
 msgid "Pay multiplier"
 msgstr ""
 
@@ -16015,12 +16071,12 @@ msgstr "Pagamento bem-sucedido! Obrigado por apoiar o jogo <3"
 msgid "Payout"
 msgstr "Pagamento"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:157
-#: src/components/_economy/employee/EstimatedProfit.tsx:359
+#: src/components/_economy/employee/EstimatedProfit.tsx:160
+#: src/components/_economy/employee/EstimatedProfit.tsx:367
 msgid "Payroll"
 msgstr "Salários"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:510
+#: src/components/_economy/employee/WorkforceSummary.tsx:412
 msgid "Payroll of all your companies, employees and managers, divided by the production it banks."
 msgstr "O custo salarial de todas as tuas empresas, trabalhadores e gestores, dividida pela produção que acumula."
 
@@ -16075,7 +16131,7 @@ msgstr "Por dia"
 msgid "per day to <0/>."
 msgstr "por dia até <0/>."
 
-#: src/components/_economy/company/CompanyProduce.tsx:134
+#: src/components/_economy/company/CompanyProduce.tsx:137
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:128
 #: src/components/_political/region/ResistanceBar.tsx:78
 msgid "Per hour"
@@ -16097,7 +16153,7 @@ msgstr "Por missão"
 msgid "Per pact"
 msgstr "Por pacto"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:204
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:208
 msgid "Per point"
 msgstr "Por ponto"
 
@@ -16117,7 +16173,7 @@ msgstr ""
 msgid "Permanently dissolve the alliance."
 msgstr "Dissolver permanentemente a aliança."
 
-#: src/components/_economy/employee/employeeStats.tsx:674
+#: src/components/_economy/employee/employeeStats.tsx:693
 msgid "Personal morale"
 msgstr "Moral individual"
 
@@ -16157,7 +16213,7 @@ msgstr ""
 msgid "Pick {cardTitle}"
 msgstr "Escolher {cardTitle}"
 
-#: src/components/_economy/employee/EmployeeList.tsx:376
+#: src/components/_economy/employee/EmployeeList.tsx:384
 #: src/components/_economy/employee/RecruitModal.tsx:322
 msgid "Pick a candidate"
 msgstr "Escolhe um candidato"
@@ -16171,7 +16227,7 @@ msgstr "Escolhe um candidato!"
 #: src/components/_economy/company/CompanyRoom.tsx:267
 #: src/components/_economy/company/CompanyRoomPanels.tsx:464
 #: src/components/_economy/company/RoomTraining.tsx:538
-#: src/components/_economy/employee/EmployeeModal.tsx:398
+#: src/components/_economy/employee/EmployeeModal.tsx:253
 #: src/components/_economy/employee/TrainingDraftModal.tsx:788
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Pick a card"
@@ -16219,7 +16275,7 @@ msgstr "Escolhe uma. As restantes serão descartadas."
 msgid "Pick up to {maxItemsPerListing} weapons or equipment in perfect condition to put on sale."
 msgstr "Escolhe até {maxItemsPerListing} armas ou equipamentos em perfeito estado para colocar à venda."
 
-#: src/components/_economy/employee/TrainingHistory.tsx:372
+#: src/components/_economy/employee/TrainingHistory.tsx:371
 msgid "Picked"
 msgstr "Escolhido"
 
@@ -16308,7 +16364,7 @@ msgstr ""
 msgid "Players currently in this region."
 msgstr "Jogadores atualmente nesta região."
 
-#: src/components/_military/battle/BattleHeader.tsx:281
+#: src/components/_military/battle/BattleHeader.tsx:246
 msgid "Players watching this battle right now (refreshes every 30 seconds)."
 msgstr "Jogadores a ver esta batalha agora (atualiza a cada 30 segundos)."
 
@@ -16689,7 +16745,7 @@ msgstr "Privacidade"
 msgid "Private"
 msgstr "Soldado"
 
-#: src/components/_military/battle/LastHits.tsx:355
+#: src/components/_military/battle/LastHits.tsx:359
 #: src/components/_military/damageRanking/DamageRankingList.tsx:111
 #: src/components/_military/damageRanking/DamageRankingList.tsx:121
 msgid "Private Mercenaries"
@@ -16724,7 +16780,7 @@ msgstr "Apenas Pro"
 msgid "Probability of landing a critical hit"
 msgstr "Probabilidade de golpe crítico"
 
-#: src/components/_economy/company/ProduceButton.tsx:88
+#: src/components/_economy/company/ProduceButton.tsx:91
 #: src/components/_economy/company/StockButton.tsx:65
 #: src/components/_user/mission/mission.frontConfig.tsx:731
 msgid "Produce"
@@ -16753,13 +16809,13 @@ msgstr "Item produzido alterado!"
 #: src/components/_economy/company/CompanyTags.tsx:68
 #: src/components/_economy/employee/CandidateCard.tsx:155
 #: src/components/_economy/employee/employee.frontConfig.tsx:131
-#: src/components/_economy/employee/EmployeeModal.tsx:857
+#: src/components/_economy/employee/EmployeeHistory.tsx:22
+#: src/components/_economy/employee/EmployeeProfile.tsx:98
 #: src/components/_economy/employee/employeeStats.tsx:247
 #: src/components/_economy/employee/employeeStats.tsx:264
 #: src/components/_economy/employee/employeeStats.tsx:455
-#: src/components/_economy/employee/employeeStats.tsx:765
+#: src/components/_economy/employee/employeeStats.tsx:784
 #: src/components/_economy/employee/TrainingCard.tsx:87
-#: src/components/_economy/employee/WorkforceSummary.tsx:209
 #: src/components/_economy/strategicResource/StrategicResourceEffect.tsx:51
 #: src/components/_economy/work/WorkChart.tsx:266
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:193
@@ -16778,10 +16834,10 @@ msgid "Production at 100"
 msgstr "Produção a 100"
 
 #: src/components/_economy/company/CompanyProductionBonusTag.tsx:46
-#: src/components/_economy/employee/employeeStats.tsx:611
+#: src/components/_economy/employee/employeeStats.tsx:617
 #: src/components/_economy/employee/EmployeeTooltip.tsx:129
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:185
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:568
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:189
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:579
 msgid "Production bonus"
 msgstr "Bónus de produção"
 
@@ -16802,12 +16858,12 @@ msgstr "Pontos de Produção que comporta"
 msgid "Production points made per day at the current rate, bonuses included."
 msgstr "Pontos de Produção gerados por dia ao ritmo atual, incluindo todos os bónus."
 
-#: src/components/_economy/company/CompanyProduce.tsx:107
+#: src/components/_economy/company/CompanyProduce.tsx:110
 msgid "Production storage"
 msgstr "Armazém de produção"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:142
-#: src/components/_economy/employee/EstimatedProfit.tsx:354
+#: src/components/_economy/employee/EstimatedProfit.tsx:145
+#: src/components/_economy/employee/EstimatedProfit.tsx:362
 #: src/components/_economy/work/WorkList.tsx:49
 msgid "Production value"
 msgstr "Valor de produção"
@@ -16836,9 +16892,9 @@ msgstr "Apenas profissionais (5+ rep)"
 msgid "Profile"
 msgstr "Perfil"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:168
-#: src/components/_economy/employee/EstimatedProfit.tsx:369
-#: src/components/_economy/employee/WorkforceSummary.tsx:216
+#: src/components/_economy/employee/EstimatedProfit.tsx:171
+#: src/components/_economy/employee/EstimatedProfit.tsx:377
+#: src/components/_economy/employee/WorkforceTeam.tsx:86
 #: src/components/_economy/work/WorkList.tsx:75
 msgid "Profit"
 msgstr "Lucro"
@@ -17031,7 +17087,7 @@ msgstr "Alambique de Quintessência"
 msgid "Quit"
 msgstr "Sair"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:854
+#: src/components/_economy/employee/employee.frontConfig.tsx:873
 msgid "Quits below <0>{flightRiskQuitThreshold}</0> happiness instead of {quitThreshold}"
 msgstr "Demite-se se a Felicidade baixar de <0>{flightRiskQuitThreshold}</0>, em vez de {quitThreshold}"
 
@@ -17067,7 +17123,7 @@ msgstr "Traço aleatório, +2 num atributo aleatório"
 msgid "Rank"
 msgstr "Classificação"
 
-#: src/components/_military/battle/BattleHeader.tsx:362
+#: src/components/_military/battle/BattleHeader.tsx:380
 msgid "Ranking"
 msgstr "Ranking"
 
@@ -17120,7 +17176,7 @@ msgstr "Carta de treino Rara+"
 msgid "Rarities"
 msgstr ""
 
-#: src/components/_economy/employee/TrainingHistory.tsx:367
+#: src/components/_economy/employee/TrainingHistory.tsx:366
 msgid "Rarity"
 msgstr "Raridade"
 
@@ -17350,7 +17406,7 @@ msgstr "Recruta"
 
 #: src/components/_economy/company/CompanyRoom.tsx:422
 #: src/components/_economy/company/RoomRecruiting.tsx:134
-#: src/components/_economy/employee/EmployeeList.tsx:379
+#: src/components/_economy/employee/EmployeeList.tsx:387
 #: src/components/_economy/employee/RecruitModal.tsx:351
 #: src/components/_economy/employee/RecruitModal.tsx:500
 msgctxt "verb: hire employees"
@@ -17433,7 +17489,7 @@ msgstr "Indicador definido"
 msgid "Referrer username"
 msgstr "Nome de utilizador do indicador"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:975
+#: src/components/_economy/employee/employee.frontConfig.tsx:994
 msgid "Refills at 00:00 UTC."
 msgstr "Renova às 00:00 UTC."
 
@@ -17499,7 +17555,7 @@ msgstr "Região de"
 msgid "Region transfer"
 msgstr "Transferência de região"
 
-#: src/components/_economy/employee/employeeStats.tsx:668
+#: src/components/_economy/employee/employeeStats.tsx:687
 msgid "Region under attack"
 msgstr "Região sob ataque"
 
@@ -17690,7 +17746,7 @@ msgstr "Remover um membro inativo do congresso"
 msgid "Remove announcement"
 msgstr "Remover comunicado"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:177
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:171
 msgid "Remove bounty"
 msgstr "Remover recompensa"
 
@@ -17740,7 +17796,7 @@ msgstr ""
 msgid "Remove vote"
 msgstr "Remover voto"
 
-#: src/components/_economy/employee/TrainingHistory.tsx:306
+#: src/components/_economy/employee/TrainingHistory.tsx:305
 msgid "Removed"
 msgstr "Removido"
 
@@ -17758,7 +17814,7 @@ msgid "Removed from saved"
 msgstr "Removido da lista"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:358
-#: src/components/_economy/employee/EmployeeModal.tsx:414
+#: src/components/_economy/employee/EmployeeMenu.tsx:90
 #: src/components/_economy/employee/EmployeeRenameModal.tsx:83
 #: src/components/_political/government/Government.tsx:220
 #: src/components/_user/user/SkillPresetsModal.tsx:231
@@ -17881,7 +17937,7 @@ msgstr "Denunciar sorteio"
 msgid "Report message"
 msgstr "Denunciar mensagem"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:537
+#: src/components/_economy/employee/EmployeeMenu.tsx:106
 msgid "Report name"
 msgstr "Denunciar nome"
 
@@ -17951,17 +18007,17 @@ msgstr "Voltar a sortear tudo"
 msgid "Reroll Mission"
 msgstr "Trocar missão"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:703
+#: src/components/_economy/employee/WorkforceReorganize.tsx:706
 #: src/components/_user/user/UserSkills.tsx:289
 #: src/components/_user/user/UserSkillsLine.tsx:63
 msgid "Reset"
 msgstr "Redistribuir"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:544
+#: src/components/_economy/employee/EmployeeMenu.tsx:119
 msgid "Reset name"
 msgstr "Alterar nome"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:550
+#: src/components/_economy/employee/EmployeeMenu.tsx:125
 msgid "Reset Name"
 msgstr "Alternar Nome"
 
@@ -18233,7 +18289,7 @@ msgstr "Reverter dinheiro (recuperar todos as doações da UM/utilizador e devol
 msgid "Rolled {rolled}"
 msgstr "Resultado: {rolled}"
 
-#: src/components/_economy/employee/employeeTags.tsx:200
+#: src/components/_economy/employee/employeeTags.tsx:214
 msgid "Rolled at hire"
 msgstr "Ajuste inicial"
 
@@ -18413,7 +18469,7 @@ msgstr "Ronda prestes a terminar"
 msgid "Round ended"
 msgstr "Ronda terminada"
 
-#: src/components/_military/battle/BattleSystem.tsx:479
+#: src/components/_military/battle/BattleSystem.tsx:480
 msgid "Round ETA"
 msgstr "ETA da ronda"
 
@@ -18444,7 +18500,7 @@ msgstr "Regras"
 msgid "Run in elections"
 msgstr "Candidatar-se a eleições"
 
-#: src/components/_economy/employee/employeeStats.tsx:827
+#: src/components/_economy/employee/employeeStats.tsx:846
 msgid "Running"
 msgstr "Em execução"
 
@@ -18561,7 +18617,7 @@ msgstr "Calças do Pai Natal"
 #: src/components/_common/DiscordLinkModal.tsx:85
 #: src/components/_economy/company/CompanyReorderModal.tsx:135
 #: src/components/_economy/employee/TeamBuilder.tsx:573
-#: src/components/_economy/employee/WorkforceReorganize.tsx:712
+#: src/components/_economy/employee/WorkforceReorganize.tsx:715
 #: src/components/_economy/manager/ManagerOfferFormModal.tsx:199
 #: src/components/_economy/manager/ManagerRateFormModal.tsx:135
 #: src/components/_military/order/BattleOrderList.tsx:220
@@ -18587,9 +18643,9 @@ msgstr "Guardar perfil atual"
 msgid "Save poll"
 msgstr "Guardar sondagem"
 
-#: src/components/_economy/company/CompanyRooms.tsx:675
+#: src/components/_economy/company/CompanyRooms.tsx:600
 #: src/components/_economy/employee/TeamBuilder.tsx:691
-#: src/components/_economy/employee/WorkforceReorganize.tsx:357
+#: src/components/_economy/employee/WorkforceReorganize.tsx:363
 msgid "Save this setup?"
 msgstr "Guardar esta configuração?"
 
@@ -18656,7 +18712,7 @@ msgstr "A ciência confirma e acrescenta pickles. O turno inteiro anda mais depr
 msgid "Science confirms it: ham works. The whole shift runs faster."
 msgstr "A ciência confirma: o fiambre funciona. O turno inteiro anda mais depressa."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:956
+#: src/components/_economy/employee/employee.frontConfig.tsx:975
 msgid "Scouts <0>{recruiterScouts}</0> recruit hand a day for any of your companies: rarer candidates, as if you had <1>+{recruiterBoost}</1> Management"
 msgstr ""
 
@@ -18961,7 +19017,7 @@ msgstr "Define um artigo de boas-vindas para o teu país"
 msgid "Set a welcome article for your country<0/>"
 msgstr "Define um artigo de boas-vindas para o teu país<0/>"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:190
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:186
 msgid "Set bounty"
 msgstr "Definir recompensa"
 
@@ -18994,7 +19050,7 @@ msgstr "Prepara a nova empresa!"
 msgid "Set new party ethics (no longer in the game)"
 msgstr "Definir novas éticas de partido (já não está no jogo)"
 
-#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:140
+#: src/components/_military/battle/BattleOrderActionsDropdown.tsx:136
 msgid "Set order"
 msgstr "Definir ordem"
 
@@ -19427,11 +19483,12 @@ msgid "Specialist"
 msgstr "Especialista"
 
 #: src/components/_economy/employee/employee.traitMeta.ts:88
-#: src/components/_economy/employee/EmployeeSpecializations.tsx:54
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:52
+#: src/components/_economy/employee/EmployeeSpecializations.tsx:58
 msgid "Specialization"
 msgstr "Especialização"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:795
+#: src/components/_economy/employee/WorkforceReorganize.tsx:798
 msgid "Specialization maxed"
 msgstr "Especialização no máximo"
 
@@ -19581,6 +19638,7 @@ msgstr "Começar revolução"
 msgid "Start the liberation battle?"
 msgstr ""
 
+#: src/components/_military/battle/BattleHeader.tsx:236
 #: src/components/_military/tournament/TournamentHeader.tsx:71
 #: src/components/_military/war/WarHeader.tsx:58
 msgid "Started"
@@ -19591,8 +19649,8 @@ msgid "Started <0/>"
 msgstr "Iniciado <0/>"
 
 #: src/components/_military/battle/BattleHeader.tsx:267
-msgid "Started<0/><1/>"
-msgstr "Iniciado há<0/><1/>"
+#~ msgid "Started<0/><1/>"
+#~ msgstr "Iniciado há<0/><1/>"
 
 #: src/components/_user/mission/MissionsList.tsx:277
 msgid "Starting"
@@ -19659,9 +19717,9 @@ msgstr "Estatisticamente impossível ter tanta má sorte"
 msgid "Statistically rigged"
 msgstr "Estatisticamente manipulado"
 
-#: src/components/_economy/company/CompanyModal.tsx:99
-#: src/components/_economy/employee/EmployeeModal.tsx:815
+#: src/components/_economy/company/CompanyModal.tsx:118
 #: src/components/_economy/employee/EmployeeTooltip.tsx:120
+#: src/components/_economy/employee/WorkforceSummary.tsx:59
 #: src/pages/company/[companyId]/index.tsx:80
 #: src/pages/war/[warId]/index.tsx:64
 msgid "Stats"
@@ -19718,7 +19776,7 @@ msgstr "Recompensa de etapa"
 msgid "Steps to reproduce"
 msgstr ""
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:914
+#: src/components/_economy/employee/employee.frontConfig.tsx:933
 msgid "Still finds toolboxes when storage is full"
 msgstr "Continua a encontrar caixas de ferramentas mesmo com o armazém cheio"
 
@@ -19752,11 +19810,11 @@ msgstr "Armazém"
 msgid "Storage capacity"
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:664
+#: src/components/_economy/employee/employeeStats.tsx:683
 msgid "Storage full"
 msgstr "Armazém cheio"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:46
+#: src/components/_economy/employee/EmployeeHistory.tsx:27
 msgid "Story"
 msgstr "História"
 
@@ -19865,7 +19923,7 @@ msgstr "Apoie-nos"
 msgid "Supporter"
 msgstr "Apoiante"
 
-#: src/components/_economy/employee/EmployeeModal.tsx:416
+#: src/components/_economy/employee/EmployeeMenu.tsx:92
 #: src/components/_economy/inventoryAccount/InventoryAccount.tsx:57
 #: src/components/_user/user/UserDropdown.tsx:221
 #: src/components/_user/user/UserDropdown.tsx:230
@@ -20030,11 +20088,11 @@ msgid "Take Care"
 msgstr "Cuidar"
 
 #. placeholder {0}: employee.name
-#: src/components/_economy/manager/ManagerCareButton.tsx:140
+#: src/components/_economy/manager/ManagerCareButton.tsx:143
 msgid "Take care of {0}?"
 msgstr "Cuidar de {0}?"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:76
+#: src/components/_economy/manager/ManagerCareButton.tsx:79
 msgid "Take care of an employee"
 msgstr "Cuidar de um trabalhador"
 
@@ -20143,7 +20201,7 @@ msgstr "Guarda os pontos que acabaste de distribuir."
 msgid "Tap someone to move them"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:861
+#: src/components/_economy/company/CompanyRooms.tsx:786
 msgid "Tap someone to swap with, or a free seat"
 msgstr ""
 
@@ -20192,7 +20250,7 @@ msgstr "Região alvo"
 msgid "Target user"
 msgstr "Jogador alvo"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:493
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:504
 msgid "Tax"
 msgstr "Imposto"
 
@@ -20231,6 +20289,10 @@ msgstr "Ensina uma característica positiva, sem contrapartidas."
 
 #: src/components/_economy/employee/training.frontConfig.tsx:130
 msgid "Teaches two good traits at once."
+msgstr ""
+
+#: src/components/_economy/employee/WorkforceSummary.tsx:58
+msgid "Team"
 msgstr ""
 
 #. placeholder {0}: tournamentTeam.number
@@ -20484,7 +20546,7 @@ msgstr "A unidade predefinida, ligada à diplomacia do seu país."
 msgid "The demand"
 msgstr "A exigência"
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:797
+#: src/components/_economy/employee/WorkforceReorganize.tsx:800
 msgid "The difference once the moved employees have maxed specialization in their new company's good, against them maxed where they are now."
 msgstr "A diferença quando os empregados transferidos maximizarem a especialização no bem da nova empresa, em comparação com a especialização que têm maximizada na empresa atual."
 
@@ -20972,7 +21034,7 @@ msgstr "A oficina agora é uma selva. Toda a gente adora, e ninguém encontra o 
 msgid "Their coworkers"
 msgstr "Os seus colegas"
 
-#: src/components/_military/battle/LastHits.tsx:359
+#: src/components/_military/battle/LastHits.tsx:363
 #: src/components/_military/damageRanking/DamageRankingList.tsx:117
 msgid "Their damage counts for no country."
 msgstr "O seu dano não conta para nenhum país."
@@ -20993,11 +21055,11 @@ msgstr "Os respetivos pontos terrestres não contam para nenhum país."
 msgid "Their Luck"
 msgstr "A sua Sorte"
 
-#: src/components/_economy/employee/employeeStats.tsx:809
+#: src/components/_economy/employee/employeeStats.tsx:828
 msgid "Their manager's daily pick: +{happinessBoost} Happiness for {durationHours}h, boosts stack."
 msgstr "A escolha diária do seu gestor: +{happinessBoost} de Felicidade durante {durationHours}h, os bónus acumulam."
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:106
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:107
 msgid "Their next hand is never Common."
 msgstr ""
 
@@ -21009,7 +21071,7 @@ msgstr ""
 msgid "Their output: every {OUTPUT_DIVISOR} Production banks one production point per hour, before bonuses."
 msgstr "A sua produção: a cada {OUTPUT_DIVISOR} de Produção acumula um ponto de produção por hora, antes dos bónus."
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:829
+#: src/components/_economy/employee/employee.frontConfig.tsx:848
 msgid "Their pay multiplier rises by <0>{climberDrift}</0> every week hired"
 msgstr ""
 
@@ -21033,7 +21095,7 @@ msgstr "Recebem <0>{amount}</0> de ti e <1>{xp}</1> do jogo"
 msgid "They get through it somehow, and nobody mentions it again."
 msgstr "Eles safam-se de alguma forma, e ninguém volta a falar disso."
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:300
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:304
 msgid "They keep what they earned."
 msgstr "Ficam com o que ganharam."
 
@@ -21041,11 +21103,11 @@ msgstr "Ficam com o que ganharam."
 msgid "They laugh too. {name} and {partnerName} are old friends now, and share a barber."
 msgstr "Também se riem. {name} e {partnerName} ficam amigos de longa data e passam a ir ao mesmo barbeiro."
 
-#: src/components/_economy/employee/EmployeeModal.tsx:699
+#: src/components/_economy/employee/EmployeeModal.tsx:457
 msgid "They left the company"
 msgstr "Saíram da empresa"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:199
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:205
 msgid "They left the company."
 msgstr "Saíram da empresa."
 
@@ -21111,11 +21173,11 @@ msgstr "Esta recompensa está reservada para cidadãos."
 msgid "This can end with someone leaving your company for good."
 msgstr "Isto pode acabar com alguém a sair da tua empresa de vez."
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:121
+#: src/components/_economy/manager/ManagerCareButton.tsx:124
 msgid "This company has no employees"
 msgstr "Esta empresa não tem trabalhadores"
 
-#: src/components/_economy/employee/EmployeeList.tsx:272
+#: src/components/_economy/employee/EmployeeList.tsx:280
 msgid "This company is disabled and earns nothing. Once re-enabled, it would earn this much a day."
 msgstr "Esta empresa está desativada e não gera rendimento. Quando for reativada, ganhará este valor por dia."
 
@@ -21282,11 +21344,11 @@ msgid "This round only"
 msgstr "Apenas esta ronda"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:552
-#: src/components/_economy/employee/WorkforceReorganize.tsx:820
+#: src/components/_economy/employee/WorkforceReorganize.tsx:823
 msgid "This setup could not be simulated."
 msgstr "Esta configuração não pôde ser simulada."
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:745
+#: src/components/_economy/employee/WorkforceReorganize.tsx:748
 msgid "This setup right after the move, with every trait applied. Whoever changes company starts over on the time they have spent there."
 msgstr "Esta configuração logo após a mudança, com todos os traços aplicados. Quem muda de empresa recomeça o tempo que lá passou."
 
@@ -21302,7 +21364,7 @@ msgstr "Este torneio não tem limite de raridade de equipamento: qualquer equipa
 msgid "This user is not part of any family group"
 msgstr "Este utilizador não faz parte de nenhum grupo familiar"
 
-#: src/components/_economy/manager/ManagerCareButton.tsx:141
+#: src/components/_economy/manager/ManagerCareButton.tsx:144
 msgid "This uses your pick for today. The next one opens at 00:00 UTC."
 msgstr "Isto usa a tua escolha de hoje. A próxima abre às 00:00 UTC."
 
@@ -21374,7 +21436,7 @@ msgid "TikTok video"
 msgstr ""
 
 #: src/components/_economy/transaction/TransactionTableRow.tsx:52
-#: src/components/_military/battle/LastHits.tsx:386
+#: src/components/_military/battle/LastHits.tsx:390
 msgid "Time"
 msgstr "Tempo"
 
@@ -21542,7 +21604,6 @@ msgstr "Aceitou uma oferta de emprego de uma empresa rival."
 
 #: src/components/_economy/company/CompanyRoom.tsx:300
 #: src/components/_economy/employee/employee.traitMeta.ts:87
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:287
 #: src/components/_economy/employee/EmployeeTooltip.tsx:223
 #: src/components/_economy/employee/EmployeeTooltip.tsx:234
 #: src/components/_economy/employee/ToolSelectorModal.tsx:123
@@ -21562,7 +21623,7 @@ msgstr "Bónus de ferramenta"
 msgid "Tool crafted"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:74
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:76
 msgid "Tool given"
 msgstr "Ferramenta equipada"
 
@@ -21570,7 +21631,7 @@ msgstr "Ferramenta equipada"
 msgid "Tool Scraps"
 msgstr "Restos de Ferramentas"
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:96
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:98
 #: src/components/_economy/inventory/Inventory.tsx:778
 msgid "Tool taken back"
 msgstr "Ferramenta retirada"
@@ -21598,7 +21659,7 @@ msgid "Toolbox per hour"
 msgstr "Caixas de ferramentas por hora"
 
 #: src/components/_economy/employee/TeamBuilder.tsx:543
-#: src/components/_economy/employee/WorkforceSummary.tsx:547
+#: src/components/_economy/employee/WorkforceSummary.tsx:449
 msgid "Toolboxes per day"
 msgstr "Caixas de ferramentas por dia"
 
@@ -21614,8 +21675,8 @@ msgid "Tools crafted"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:247
-msgid "Tools give a boost to <0>Production</0>. They come out of <1>Toolboxes</1>, found by your employees' Luck."
-msgstr "As ferramentas melhoram a <0>Produção</0>. São obtidas através de <1>Caixas de Ferramentas</1>, que os teus trabalhadores podem encontrar graças à sua Sorte."
+#~ msgid "Tools give a boost to <0>Production</0>. They come out of <1>Toolboxes</1>, found by your employees' Luck."
+#~ msgstr "As ferramentas melhoram a <0>Produção</0>. São obtidas através de <1>Caixas de Ferramentas</1>, que os teus trabalhadores podem encontrar graças à sua Sorte."
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:261
 #: src/components/_social/ArticleList.tsx:220
@@ -21687,13 +21748,13 @@ msgstr ""
 
 #: src/components/_economy/employee/employeeStats.tsx:190
 #: src/components/_economy/employee/employeeStats.tsx:577
-#: src/components/_economy/employee/employeeStats.tsx:759
-#: src/components/_economy/employee/employeeTags.tsx:245
-#: src/components/_economy/employee/WorkforceSummary.tsx:330
+#: src/components/_economy/employee/employeeStats.tsx:778
+#: src/components/_economy/employee/employeeTags.tsx:259
+#: src/components/_economy/employee/WorkforceSummary.tsx:232
 #: src/components/_economy/inventoryAccount/InventoryAccount.tsx:128
 #: src/components/_economy/itemTrading/TradingOrders.tsx:55
 #: src/components/_economy/itemTrading/TradingOrders.tsx:86
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:212
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:216
 #: src/components/_economy/work/WorkChart.tsx:236
 #: src/components/_military/battle/BattleDamageBonuses.tsx:277
 #: src/components/_military/mu/MuMemberList.tsx:75
@@ -21846,11 +21907,16 @@ msgstr "Transação de mercado"
 
 #: src/components/_economy/company/CompanyRoom.tsx:267
 #: src/components/_economy/company/CompanyRoomPanels.tsx:466
-#: src/components/_economy/employee/EmployeeModal.tsx:400
+#: src/components/_economy/employee/EmployeeModal.tsx:255
 #: src/components/_economy/employee/TrainingDraftModal.tsx:649
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Train"
 msgstr "Treinar"
+
+#. placeholder {0}: trainable.length
+#: src/components/_economy/company/CompaniesActions.tsx:64
+msgid "Train {0}"
+msgstr ""
 
 #: src/components/_economy/company/RoomTraining.tsx:304
 #: src/components/_economy/company/RoomTraining.tsx:431
@@ -21873,6 +21939,10 @@ msgstr "Treinar o próximo"
 #: src/components/_other/tour/tuto.frontConfig.tsx:162
 msgid "Train your employee!"
 msgstr "Treina a tua nova contratação!"
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:141
+msgid "Trained"
+msgstr ""
 
 #: src/components/_user/user/militaryRankings.frontConfig.tsx:16
 msgid "Trainee"
@@ -21911,11 +21981,12 @@ msgid "Training deals a hand of {handSize} of these, all at the same rarity, and
 msgstr "Em cada treino, são apresentadas {handSize} opções da mesma raridade, das quais escolhes uma."
 
 #: src/components/_economy/employee/TrainingHistory.tsx:438
-msgid "Training history"
-msgstr "Histórico de treino"
+#~ msgid "Training history"
+#~ msgstr "Histórico de treino"
 
 #: src/components/_economy/company/RoomTraining.tsx:267
-#: src/components/_economy/employee/employeeTags.tsx:60
+#: src/components/_economy/employee/employeeTags.tsx:64
+#: src/components/_economy/employee/employeeTags.tsx:74
 #: src/components/_economy/employee/EmployeeTooltip.tsx:139
 #: src/components/_economy/employee/TrainingCard.tsx:477
 #: src/components/_economy/employee/TrainingDraftModal.tsx:488
@@ -21930,15 +22001,18 @@ msgstr "Potencial restante"
 msgid "Training raises them all."
 msgstr "Todos os atributos podem ser melhorados com treino."
 
-#: src/components/_economy/employee/WorkforceReorganize.tsx:500
+#: src/components/_economy/employee/WorkforceReorganize.tsx:508
 msgid "Training still ages them"
 msgstr "O treino continua a envelhecê-los"
+
+#: src/components/_economy/employee/EmployeeHistory.tsx:30
+msgid "Trainings"
+msgstr ""
 
 #: src/components/_economy/employee/training.frontConfig.tsx:280
 msgid "Trains them and a coworker together."
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeModal.tsx:746
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:185
 msgid "Traits"
 msgstr "Características"
@@ -22083,7 +22157,7 @@ msgstr "Desamaldiçoada, com certificado, e o exorcista também reparou o rangid
 msgid "Under contract for {days}d"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:125
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:126
 msgid "Under contract for <0/>: no move, no fire."
 msgstr ""
 
@@ -22179,7 +22253,7 @@ msgstr "Desilenciado <0/>"
 msgid "Unopened cases come back at the end."
 msgstr ""
 
-#: src/components/_economy/employee/employeeStats.tsx:665
+#: src/components/_economy/employee/employeeStats.tsx:684
 msgid "Unpaid"
 msgstr "Por pagar"
 
@@ -22273,7 +22347,6 @@ msgid "Upgrade your skills!"
 msgstr "Melhore as suas habilidades!"
 
 #: src/components/_economy/company/CompanyDropdown.tsx:391
-#: src/components/_economy/company/CompanyModal.tsx:79
 #: src/components/_economy/company/CompanyTags.tsx:189
 #: src/components/_economy/company/CompanyTooltip.tsx:79
 #: src/components/_military/mu/MuTooltip.tsx:139
@@ -22662,7 +22735,7 @@ msgstr "Vice-presidente <0/>"
 msgid "View details"
 msgstr "Ver detalhes"
 
-#: src/components/_military/battle/BattleHeader.tsx:190
+#: src/components/_military/battle/BattleHeader.tsx:192
 msgid "View on map"
 msgstr "Veja no mapa"
 
@@ -22670,7 +22743,7 @@ msgstr "Veja no mapa"
 msgid "View ranking"
 msgstr "Ver classificação"
 
-#: src/components/_military/battle/BattleHeader.tsx:280
+#: src/components/_military/battle/BattleHeader.tsx:245
 msgid "Viewers"
 msgstr "Espectadores"
 
@@ -22792,18 +22865,27 @@ msgid "VS"
 msgstr "VS"
 
 #: src/components/_economy/employee/EmployeeTooltip.tsx:135
+#: src/components/_economy/employee/WorkforceTeam.tsx:80
 #: src/components/_economy/transaction/TransactionList.tsx:82
 #: src/components/_economy/work/WorkChart.tsx:317
 #: src/components/_economy/work/WorkList.tsx:67
 msgid "Wage"
 msgstr "Salário"
 
+#: src/components/_economy/employee/EmployeeProfile.tsx:125
+msgid "Wage /day"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeProfile.tsx:148
+msgid "Wage ask"
+msgstr ""
+
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 #: src/components/_user/notification/notification.frontConfig.tsx:2565
 msgid "Wage changed"
 msgstr "Salário alterado"
 
-#: src/components/_economy/employee/employeeTags.tsx:189
+#: src/components/_economy/employee/employeeTags.tsx:203
 msgid "Wage expectation"
 msgstr "Expectativa salarial"
 
@@ -22813,11 +22895,11 @@ msgid "Wage reduction proposed"
 msgstr "Proposta de redução salarial"
 
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:63
-#: src/components/_economy/employee/WorkforceReorganize.tsx:495
+#: src/components/_economy/employee/WorkforceReorganize.tsx:503
 msgid "Wages"
 msgstr "Dinheiro"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:311
+#: src/components/_economy/employee/WorkforceSummary.tsx:213
 msgid "Wages and manager salaries of your active companies."
 msgstr "Salários dos trabalhadores e gestores das tuas empresas ativas."
 
@@ -22920,7 +23002,7 @@ msgstr "Economia"
 #: src/components/_economy/inventory/case/RarityChances.tsx:64
 #: src/components/_user/user/SkillBar.tsx:47
 #: src/components/_user/user/SkillValue.tsx:109
-#: src/components/_user/UserEquipments.tsx:271
+#: src/components/_user/UserEquipments.tsx:277
 msgid "Weapon"
 msgstr "Arma"
 
@@ -23051,7 +23133,7 @@ msgstr "Padrinho"
 msgid "Well done! Here is your reward."
 msgstr "Parabéns! Aqui tens a tua recompensa."
 
-#: src/components/_economy/employee/EmployeeToolSlot.tsx:272
+#: src/components/_economy/employee/EmployeeToolSlot.tsx:266
 msgid "What a day of the extra production this tool gives is worth at the market value of a point. An estimate: what you really earn depends on what you make and the price you sell it at."
 msgstr "O valor de um dia da produção adicional desta ferramenta, calculado com base no valor de mercado de um ponto. É uma estimativa: o que realmente ganhas depende do que produzes e do preço a que vendes."
 
@@ -23075,7 +23157,7 @@ msgstr ""
 msgid "What is wrong with it?"
 msgstr "Qual é o problema?"
 
-#: src/components/_economy/employee/EstimatedProfit.tsx:346
+#: src/components/_economy/employee/EstimatedProfit.tsx:354
 msgid "What this card changes in a day of their production at market value, minus a day of their wage. Higher production also raises the wage they ask."
 msgstr "O que esta carta altera num dia de produção a preços de mercado, descontando um dia de salário. Uma produção mais elevada também aumenta o salário pedido."
 
@@ -23215,7 +23297,7 @@ msgstr "Retirar a empresa"
 msgid "Withdraw this offer?"
 msgstr "Retirar esta oferta?"
 
-#: src/components/_economy/manager/CompanyManagerSlot.tsx:478
+#: src/components/_economy/manager/CompanyManagerSlot.tsx:489
 msgid "Withheld from this pay at collection, for the company's country."
 msgstr "Retido deste pagamento ao receber, para o país da empresa."
 
@@ -23227,8 +23309,8 @@ msgstr "Antes de passar uma hora, todos percebem o recado."
 msgid "Wizard Hat"
 msgstr "Chapéu de feiticeiro"
 
-#: src/components/_economy/employee/employee.frontConfig.tsx:489
-#: src/components/_economy/employee/employee.frontConfig.tsx:517
+#: src/components/_economy/employee/employee.frontConfig.tsx:508
+#: src/components/_economy/employee/employee.frontConfig.tsx:536
 msgid "Women only."
 msgstr "Só mulheres"
 
@@ -23264,9 +23346,9 @@ msgstr "Arco de Madeira"
 msgid "Woolly Mammoth"
 msgstr "Mamute"
 
-#: src/components/_economy/company/WorkButton.tsx:293
+#: src/components/_economy/company/WorkButton.tsx:301
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:50
-#: src/components/_economy/employee/WorkforceReorganize.tsx:492
+#: src/components/_economy/employee/WorkforceReorganize.tsx:500
 #: src/components/_user/mission/mission.frontConfig.tsx:134
 msgid "Work"
 msgstr "Trabalhar"
@@ -23287,7 +23369,7 @@ msgstr "Um trabalhador deixou a empresa"
 msgid "Workers"
 msgstr "Trabalhadores"
 
-#: src/components/_economy/employee/WorkforceSummary.tsx:383
+#: src/components/_economy/employee/WorkforceSummary.tsx:285
 msgid "Workforce"
 msgstr "Trabalhadores"
 
@@ -23296,7 +23378,7 @@ msgid "Workforce chart"
 msgstr "Gráfico de trabalhadores"
 
 #: src/components/_economy/employee/teamBuilder.hooks.ts:91
-#: src/components/_economy/employee/WorkforceReorganize.tsx:295
+#: src/components/_economy/employee/WorkforceReorganize.tsx:301
 msgid "Workforce reorganized"
 msgstr "Trabalhadores reorganizados"
 
@@ -23316,7 +23398,11 @@ msgstr "A trabalhar no estrangeiro, com felicidade até {mood}. Para um {homesic
 msgid "Working in your own company costs <0>{energyCostPerAction}</0> and adds your <1>Production</1> to its storage."
 msgstr "Trabalhar na própria empresa custa <0>{energyCostPerAction}</0> e adiciona a <1>Produção</1> ao armazenamento da empresa."
 
-#: src/components/_economy/employee/EmployeeModal.tsx:203
+#: src/components/_economy/employee/EmployeeHistory.tsx:25
+msgid "Works"
+msgstr ""
+
+#: src/components/_economy/employee/EmployeeCoworkers.tsx:41
 #: src/components/_economy/employee/TrainingCoworkers.tsx:101
 msgid "Works alone"
 msgstr "Único trabalhador"
@@ -23481,15 +23567,15 @@ msgstr "Já é presidente de outro país. Renuncie primeiro."
 msgid "You are already vice president of another country. Resign first."
 msgstr "Já é vice-presidente de outro país. Renuncie primeiro."
 
-#: src/components/_political/map/MapMenu.tsx:500
+#: src/components/_political/map/MapMenu.tsx:501
 #: src/components/_user/level/LevelTrack.tsx:203
 #: src/components/_user/milestone/MilestoneTiersModal.tsx:96
 msgid "You are here"
 msgstr "Estás aqui"
 
 #: src/components/_economy/manager/MyJobSection.tsx:59
-msgid "You are jobless"
-msgstr "Estás sem emprego"
+#~ msgid "You are jobless"
+#~ msgstr "Estás sem emprego"
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 msgid "You are no longer the manager of {company}."
@@ -23601,7 +23687,7 @@ msgstr "Não pode solicitar cidadania se tiver um cargo no governo/congresso"
 msgid "You cannot welcome yourself"
 msgstr "Não podes dar as boas-vindas a ti próprio"
 
-#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:97
+#: src/components/_economy/employeeEvent/EmployeeEventHistory.tsx:95
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:484
 msgid "You chose: {picked}"
 msgstr "Escolheste: {picked}"
@@ -23725,7 +23811,7 @@ msgid "You have enough Concrete for one."
 msgstr "Tens Betão suficiente para construir uma."
 
 #: src/components/_economy/employee/TeamBuilder.tsx:651
-#: src/components/_economy/employee/WorkforceSummary.tsx:188
+#: src/components/_economy/employee/WorkforceSummary.tsx:137
 msgid "You have no employees yet"
 msgstr "Ainda não tens trabalhadores"
 
@@ -23833,7 +23919,7 @@ msgstr "Tens de ser, pelo menos, nível {minLevel} para vender equipamento"
 msgid "You need to be level {minLevel} to vote."
 msgstr "Precisas de estar no nível {minLevel} para votar."
 
-#: src/components/_user/UserEquipments.tsx:295
+#: src/components/_user/UserEquipments.tsx:301
 msgid "You need to equip a weapon first"
 msgstr "Tens de equipar uma arma primeiro"
 
