@@ -99,7 +99,7 @@ msgid "{0, plural, one {# day} other {# days}}"
 msgstr ""
 
 #. placeholder {0}: moves.length
-#: src/components/_economy/company/CompanyRooms.tsx:579
+#: src/components/_economy/company/CompanyRooms.tsx:638
 #: src/components/_economy/employee/TeamBuilder.tsx:692
 #: src/components/_economy/employee/WorkforceReorganize.tsx:359
 msgid "{0, plural, one {# employee changes company.} other {# employees change company.}} Their time in the company starts over."
@@ -341,7 +341,7 @@ msgstr ""
 
 #. placeholder {0}: activeCompaniesCount.data ?? 0
 #. placeholder {1}: companiesLimit ?? 1
-#: src/components/_economy/company/CompanyDropdown.tsx:394
+#: src/components/_economy/company/CompanyDropdown.tsx:369
 msgid "{0}/{1} active"
 msgstr "{0}/{1} active"
 
@@ -352,17 +352,17 @@ msgid "{0}/{1} left today"
 msgstr ""
 
 #. placeholder {0}: upkeepScale * 100
-#: src/components/_other/upgrade/UpgradeModal.tsx:356
+#: src/components/_other/upgrade/UpgradeModal.tsx:383
 msgid "{0}% of country development"
 msgstr ""
 
 #. placeholder {0}: gameConfig.company.destructionValuePercent
-#: src/components/_economy/company/CompanyDropdown.tsx:565
+#: src/components/_economy/company/CompanyDropdown.tsx:540
 msgid "{0}% of invested"
 msgstr "{0}% din investiție"
 
 #. placeholder {0}: upkeepScale * 100
-#: src/components/_other/upgrade/UpgradeModal.tsx:360
+#: src/components/_other/upgrade/UpgradeModal.tsx:387
 msgid "{0}% of region development"
 msgstr ""
 
@@ -639,6 +639,10 @@ msgstr ""
 msgid "{equippedCount, plural, one {# of them is equipped} other {# of them are equipped}}"
 msgstr ""
 
+#: src/components/_military/battle/BattleSystem.tsx:506
+msgid "{eta} to win"
+msgstr ""
+
 #: src/components/_user/notification/notification.frontConfig.tsx:625
 msgid "{finder} and others found {toolboxes} for you to claim."
 msgstr ""
@@ -655,7 +659,7 @@ msgstr ""
 msgid "{freeDesks, plural, one {# free desk} other {# free desks}}"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:361
+#: src/components/_economy/company/CompanyDropdown.tsx:336
 #: src/components/_economy/company/MoveCompanyForm.tsx:107
 msgid "{freeMoves} free"
 msgstr ""
@@ -1827,7 +1831,7 @@ msgstr ""
 msgid "{grainPerBread} <0>{0}</0> make one <1>{1}</1>, {ironPerSteel} <2>{2}</2> one <3>{3}</3> and {limestonePerConcrete} <4>{4}</4> one <5>{5}</5>."
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:436
+#: src/components/_economy/company/RoomTraining.tsx:440
 #: src/components/_economy/employee/TrainingDraftModal.tsx:681
 msgid "{handRarityName} hand."
 msgstr ""
@@ -2079,6 +2083,14 @@ msgstr ""
 msgid "{regionLootCount, plural, =1 {Collect the wooden case lying on this region} one {Collect the # wooden case lying on this region} other {Collect the # wooden cases lying on this region}}"
 msgstr ""
 
+#: src/components/_military/battle/RoundIcons.tsx:56
+msgid "{rounds}/{roundsToWin} Rounds"
+msgstr ""
+
+#: src/components/_military/battle/RoundIcons.tsx:61
+msgid "{roundsToWin} rounds are needed to win the battle."
+msgstr ""
+
 #: src/components/_military/battle/BattleTimeline.tsx:77
 msgid "{roundsToWin} Rounds to win "
 msgstr "{roundsToWin} Runde pentru victorie"
@@ -2116,7 +2128,7 @@ msgstr ""
 msgid "{statMin}-{statMax} stat points, {potentialMin}-{potentialMax} trainings"
 msgstr ""
 
-#: src/components/_user/modals/DailyRewardModal.tsx:348
+#: src/components/_user/modals/DailyRewardModal.tsx:362
 msgid "{streak} day streak"
 msgstr ""
 
@@ -2399,8 +2411,8 @@ msgid "/{max, plural, one {# slot} other {# slots}}"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeImpact.tsx:74
-#: src/components/_economy/employee/EmployeeList.tsx:299
-#: src/components/_economy/employee/EmployeeList.tsx:305
+#: src/components/_economy/employee/EmployeeList.tsx:298
+#: src/components/_economy/employee/EmployeeList.tsx:304
 #: src/components/_economy/employee/EstimatedProfit.tsx:204
 #: src/components/_economy/employee/EstimatedProfit.tsx:397
 #: src/components/_economy/employee/EstimatedProfit.tsx:427
@@ -2771,7 +2783,7 @@ msgstr "<0/> atacă la <1/>"
 msgid "<0/> is attacking your country in <1/>"
 msgstr "<0/> atacă țara ta în <1/>"
 
-#: src/components/_economy/company/RoomTraining.tsx:243
+#: src/components/_economy/company/RoomTraining.tsx:245
 #: src/components/_economy/employee/TrainingDraftModal.tsx:467
 msgid "<0/> is gone"
 msgstr ""
@@ -3091,6 +3103,12 @@ msgstr ""
 msgid "<0>-50%</0> below {quitThreshold} happiness"
 msgstr ""
 
+#. placeholder {0}: limit.active
+#. placeholder {1}: limit.limit
+#: src/components/_economy/company/CompanyList.tsx:82
+msgid "<0>{0}/{1}</0> Companies"
+msgstr ""
+
 #. placeholder {0}: 2
 #. placeholder {1}: 10
 #: src/components/_economy/employee/employee.frontConfig.tsx:732
@@ -3256,10 +3274,9 @@ msgstr "<0>{0}</0>/zi"
 msgid "<0>{active}/{limit}</0> Companies"
 msgstr ""
 
-#. placeholder {0}: companiesLimit ?? 99
 #: src/components/_economy/company/CompanyList.tsx:199
-msgid "<0>{activeCompaniesCount}/{0}</0> Companies"
-msgstr ""
+#~ msgid "<0>{activeCompaniesCount}/{0}</0> Companies"
+#~ msgstr ""
 
 #: src/components/_user/user/EcoSkillEffects.tsx:104
 msgid "<0>{bonus}</0> employee production, +{eventOdds}% event odds<1/>Card odds: <2/>"
@@ -4056,7 +4073,7 @@ msgstr ""
 msgid "A day of this company's production at market value, minus a day of its wages and manager."
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:207
+#: src/components/_economy/employee/EmployeeList.tsx:206
 msgid "A day of this company's production at market value, minus the day's payroll."
 msgstr ""
 
@@ -4226,6 +4243,10 @@ msgstr ""
 
 #: src/components/_economy/employee/training.frontConfig.tsx:144
 msgid "A random trait, good or bad, revealed only once picked, and +2 to a random stat."
+msgstr ""
+
+#: src/components/_political/region/RegionHeader.tsx:94
+msgid "A region can't be sold or released right after it changes owner."
 msgstr ""
 
 #: src/components/_layout/loadingTips.tsx:366
@@ -4408,9 +4429,9 @@ msgid "Access war"
 msgstr "Vezi război"
 
 #: src/components/_economy/inventoryAccount/InventoryAccountPanel.tsx:29
-#: src/components/_military/mu/MuHeader.tsx:186
+#: src/components/_military/mu/MuHeader.tsx:192
 #: src/components/_political/country/CountryHeader.tsx:100
-#: src/components/_political/party/PartyHeader.tsx:113
+#: src/components/_political/party/PartyHeader.tsx:114
 #: src/components/_user/user/UserHeader.tsx:180
 #: src/pages/country/[countryId]/index.tsx:242
 #: src/pages/user/[userId]/index.tsx:185
@@ -4433,7 +4454,7 @@ msgstr ""
 msgid "Actions"
 msgstr "Acțiuni"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:186
+#: src/components/_other/upgrade/UpgradeModal.tsx:195
 msgid "Activate"
 msgstr ""
 
@@ -4442,7 +4463,7 @@ msgstr ""
 #: src/components/_military/mercenaryContract/MercenaryContractList.tsx:85
 #: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:45
-#: src/components/_other/upgrade/UpgradeModal.tsx:279
+#: src/components/_other/upgrade/UpgradeModal.tsx:317
 #: src/pages/banned.tsx:96
 #: src/utils/translations.tsx:313
 msgid "Active"
@@ -4470,7 +4491,7 @@ msgstr ""
 #~ msgstr "Cetățeni activi"
 
 #: src/components/_political/map/MapMenu.tsx:370
-#: src/components/_political/region/RegionHeader.tsx:121
+#: src/components/_political/region/RegionHeader.tsx:149
 msgid "Active companies, disabled ones left out."
 msgstr ""
 
@@ -4478,7 +4499,7 @@ msgstr ""
 msgid "Active construction"
 msgstr "Construcție activă"
 
-#: src/components/_other/upgrade/Upgrade.tsx:111
+#: src/components/_other/upgrade/Upgrade.tsx:120
 msgid "Active in"
 msgstr ""
 
@@ -4504,16 +4525,16 @@ msgid "Activity"
 msgstr "Activitate"
 
 #: src/components/_political/chat/ConversationDropdown.tsx:234
-#: src/components/_social/Tiptap.tsx:1112
+#: src/components/_social/Tiptap.tsx:1058
 msgctxt "menu section: polls, games"
 msgid "Activity"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:1127
+#: src/components/_social/Tiptap.tsx:1073
 msgid "Add a giveaway"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:1120
+#: src/components/_social/Tiptap.tsx:1066
 msgid "Add a poll"
 msgstr ""
 
@@ -4560,13 +4581,13 @@ msgid "Add User"
 msgstr "Adaugă utilizator"
 
 #: src/components/_political/law/Law.tsx:110
-#: src/components/_political/law/LawFormModal.tsx:463
+#: src/components/_political/law/LawFormModal.tsx:488
 #: src/components/_political/partyMotion/PartyMotion.tsx:116
 #: src/components/_political/partyMotion/PartyMotionFormModal.tsx:191
 msgid "Additional cost"
 msgstr "Cost adițional"
 
-#: src/components/_layout/LayoutMoreMenu.tsx:263
+#: src/components/_layout/LayoutMoreMenu.tsx:244
 #: src/components/_layout/LayoutRightIcons.tsx:94
 #: src/components/_layout/MoreButtonNav.tsx:62
 #: src/components/_user/user/UserBadges.tsx:115
@@ -4613,7 +4634,7 @@ msgstr "Cască avansată"
 msgid "Advanced Pants"
 msgstr "Pantaloni avansați"
 
-#: src/components/_economy/company/CompanyList.tsx:211
+#: src/components/_economy/company/CompanyList.tsx:94
 msgid "Advanced view"
 msgstr ""
 
@@ -4646,7 +4667,7 @@ msgstr ""
 msgid "Against the 7-day market average when it sold"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:206
+#: src/components/_economy/company/RoomTraining.tsx:208
 #: src/components/_economy/employee/EmployeeTooltip.tsx:109
 #: src/components/_economy/employee/TrainingCard.tsx:524
 #: src/components/_economy/employee/TrainingDraftModal.tsx:427
@@ -4679,6 +4700,7 @@ msgstr ""
 msgid "Aging"
 msgstr ""
 
+#: src/components/_social/ArticleTags.tsx:105
 #: src/components/_user/premium/BannerItem.tsx:58
 msgid "AI"
 msgstr ""
@@ -4776,11 +4798,11 @@ msgstr ""
 msgid "All-rounder"
 msgstr ""
 
-#: src/components/_layout/LayoutMoreMenu.tsx:190
+#: src/components/_layout/LayoutMoreMenu.tsx:205
 #: src/components/_layout/LayoutRightIcons.tsx:307
 #: src/components/_layout/map.frontConfig.tsx:39
 #: src/components/_military/battle/BattleDamageBonuses.tsx:92
-#: src/components/_political/alliance/AllianceHeader.tsx:65
+#: src/components/_political/alliance/AllianceHeader.tsx:74
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:213
 #: src/components/_political/country/CountryHeader.tsx:220
 #: src/components/_political/country/CountryTooltip.tsx:140
@@ -4827,8 +4849,8 @@ msgstr ""
 msgid "Alliance maintenance"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:264
-#: src/components/_political/law/LawFormModal.tsx:265
+#: src/components/_political/law/LawFormModal.tsx:283
+#: src/components/_political/law/LawFormModal.tsx:284
 msgid "Alliance name"
 msgstr ""
 
@@ -4910,8 +4932,8 @@ msgstr ""
 msgid "Ammo"
 msgstr "Muniție"
 
-#: src/components/_political/law/LawFormModal.tsx:328
-#: src/components/_political/law/LawFormModal.tsx:329
+#: src/components/_political/law/LawFormModal.tsx:353
+#: src/components/_political/law/LawFormModal.tsx:354
 #: src/components/_user/welcomeGift/WelcomeGiftModal.tsx:144
 msgid "Amount"
 msgstr "Sumă"
@@ -5010,6 +5032,10 @@ msgstr ""
 msgid "Any attempts to bypass these rules can result in the removal of sharing status, fines and temporary or permanent bans."
 msgstr ""
 
+#: src/components/_military/mu/MuOfferFormModal.tsx:158
+msgid "Any country"
+msgstr ""
+
 #: src/components/_political/unrest/UnrestBar.tsx:61
 msgid "Any party, by a motion vote"
 msgstr ""
@@ -5062,12 +5088,16 @@ msgstr ""
 msgid "Appearance"
 msgstr ""
 
+#: src/components/_military/mu/MuOfferItem.tsx:218
+msgid "Applicants must be citizens of this country"
+msgstr ""
+
 #: src/components/_economy/transaction/TransactionList.tsx:85
 msgid "Application fee"
 msgstr "Taxă aplicare"
 
-#: src/components/_military/mu/MuHeader.tsx:180
-#: src/components/_political/party/PartyHeader.tsx:133
+#: src/components/_military/mu/MuHeader.tsx:186
+#: src/components/_political/party/PartyHeader.tsx:134
 msgid "Applications"
 msgstr ""
 
@@ -5215,7 +5245,7 @@ msgstr "Armură"
 msgid "Article"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:305
+#: src/components/_political/law/LawFormModal.tsx:330
 msgid "Article ID"
 msgstr "ID articol"
 
@@ -5447,7 +5477,7 @@ msgstr ""
 msgid "Available again on {0}"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:936
+#: src/components/_military/battle/BountySideIndicators.tsx:121
 msgid "Available in"
 msgstr ""
 
@@ -5463,7 +5493,7 @@ msgstr ""
 msgid "Average"
 msgstr ""
 
-#: src/components/_political/alliance/AllianceHeader.tsx:80
+#: src/components/_political/alliance/AllianceHeader.tsx:89
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:190
 #: src/components/_political/law/LawCostExplanation.tsx:44
 msgid "Average development"
@@ -5704,7 +5734,7 @@ msgstr ""
 #: src/components/_military/battle/BattlesHeader.tsx:20
 #: src/components/_military/war/WarHeader.tsx:48
 #: src/components/_military/war/WarHeader.tsx:77
-#: src/components/_political/region/RegionHeader.tsx:66
+#: src/components/_political/region/RegionHeader.tsx:76
 #: src/pages/region/[regionId]/index.tsx:126
 #: src/pages/war/[warId]/index.tsx:74
 msgid "Battles"
@@ -5797,7 +5827,7 @@ msgid "Best stats"
 msgstr ""
 
 #. placeholder {0}: best.name
-#: src/components/_economy/company/CompanyRoomPanels.tsx:373
+#: src/components/_economy/company/CompanyRoomPanels.tsx:453
 msgid "Best swap: {0}"
 msgstr ""
 
@@ -5839,7 +5869,7 @@ msgstr ""
 msgid "Billing history"
 msgstr ""
 
-#: src/components/_political/region/RegionHeader.tsx:166
+#: src/components/_political/region/RegionHeader.tsx:194
 msgid "Biome"
 msgstr ""
 
@@ -5864,7 +5894,7 @@ msgstr "Blochează (ascunde conținut)"
 msgid "Blocked user"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:984
+#: src/components/_social/Tiptap.tsx:930
 msgid "Blocks"
 msgstr ""
 
@@ -5959,8 +5989,8 @@ msgstr ""
 msgid "Bounty"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:946
-#: src/components/_military/battle/BattleSystem.tsx:956
+#: src/components/_military/battle/BountySideIndicators.tsx:131
+#: src/components/_military/battle/BountySideIndicators.tsx:141
 msgid "Bounty cooldown"
 msgstr "Timp de așteptare recompensă"
 
@@ -6044,6 +6074,10 @@ msgstr "Bufful expiră în curând"
 msgid "Buff started"
 msgstr "Buff început"
 
+#: src/components/_military/mu/MuHelpList.tsx:90
+msgid "Buffed only"
+msgstr ""
+
 #: src/components/_user/user/SkillValue.tsx:177
 msgid "Buffs"
 msgstr ""
@@ -6056,8 +6090,8 @@ msgstr "Bug finder"
 msgid "build {build}"
 msgstr ""
 
+#: src/components/_economy/company/BuildCompanyButton.tsx:136
 #: src/components/_economy/company/CompanyCompactList.tsx:146
-#: src/components/_economy/company/CompanyList.tsx:273
 msgid "Build a company"
 msgstr "Construiește o companie"
 
@@ -6144,6 +6178,10 @@ msgstr "Cumpără obiecte"
 msgid "Buy more chairs"
 msgstr ""
 
+#: src/components/_political/region/RegionHandover.tsx:53
+msgid "Buy offers"
+msgstr ""
+
 #: src/components/_economy/itemTrading/TradingOrders.tsx:51
 #: src/pages/market/index.tsx:151
 msgid "Buy orders"
@@ -6213,13 +6251,23 @@ msgstr ""
 msgid "Call the firefighters"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:1023
+#: src/components/_social/Tiptap.tsx:969
 msgid "Callout"
 msgstr ""
 
 #: src/components/_political/election/CandidateFormModal.tsx:67
 msgid "Campaign Article Link (optional)"
 msgstr "Link către articolul de campanie (opțional)"
+
+#. placeholder {0}: formatDay(dates.releaseAt)
+#: src/components/_political/region/RegionHandover.tsx:106
+msgid "Can be released in <0/> ({0})"
+msgstr ""
+
+#. placeholder {0}: formatDay(dates.saleAt)
+#: src/components/_political/region/RegionHandover.tsx:130
+msgid "Can be sold in <0/> ({0}). The law fails if it passes sooner."
+msgstr ""
 
 #: src/components/_economy/employeeEvent/EmployeeEventCatalog.tsx:159
 #: src/components/_economy/employeeEvent/EmployeeEventCatalog.tsx:491
@@ -6321,7 +6369,7 @@ msgstr ""
 msgid "Candidate registration open in {party}"
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:185
+#: src/components/_economy/company/RoomRecruiting.tsx:194
 #: src/components/_economy/employee/RecruitModal.tsx:385
 #: src/components/_political/election/Election.tsx:151
 #: src/components/_political/election/Election.tsx:223
@@ -6332,11 +6380,11 @@ msgstr ""
 msgid "Candy Cane Club"
 msgstr ""
 
-#: src/components/_political/region/RegionTooltip.tsx:84
+#: src/components/_political/region/RegionTooltip.tsx:86
 msgid "Capital"
 msgstr ""
 
-#: src/components/_political/region/RegionHeader.tsx:158
+#: src/components/_political/region/RegionHeader.tsx:186
 msgid "Capital of"
 msgstr ""
 
@@ -6504,12 +6552,12 @@ msgstr ""
 msgid "Change pay"
 msgstr ""
 
-#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:70
-#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:93
+#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:71
+#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:94
 msgid "Change produced item"
 msgstr "Schimbă obiectul produs"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:351
+#: src/components/_economy/company/CompanyDropdown.tsx:326
 msgid "Change production"
 msgstr "Schimbă producție"
 
@@ -6634,7 +6682,7 @@ msgstr ""
 msgid "Choose one. The others are discarded."
 msgstr ""
 
-#: src/components/_economy/inventory/CraftModal.tsx:610
+#: src/components/_economy/inventory/CraftModal.tsx:636
 msgid "Choosing a specific item costs ×2 steel:"
 msgstr ""
 
@@ -6679,6 +6727,10 @@ msgstr "Cetățeni"
 msgid "Citizens get a bonus when fighting for allies, or against the sworn enemy"
 msgstr "Cetățenii primesc un bonus când luptă pentru aliați, sau împotriva inamicului principal"
 
+#: src/components/_military/mu/MuOfferItem.tsx:217
+msgid "Citizens only"
+msgstr ""
+
 #: src/components/_political/election/CongressListElection.tsx:193
 msgid "Citizens vote for a party. Seats are split between the parties in proportion to their votes, and go to the members of each list in order. If a list is too short, its extra seats go to the other lists."
 msgstr ""
@@ -6697,7 +6749,7 @@ msgstr "Aplicații pentru cetățenie"
 msgid "Citizenship of this country, active and level {0}+"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:406
+#: src/components/_military/battle/BattleSystem.tsx:266
 #: src/components/_political/unrest/UnrestBar.tsx:58
 msgid "Civil war"
 msgstr "Război civil"
@@ -6708,7 +6760,7 @@ msgstr "Război civil"
 #: src/components/_user/milestone/MilestoneItem.tsx:337
 #: src/components/_user/mission/MissionItem.tsx:288
 #: src/components/_user/mission/MissionsFinishedProgress.tsx:181
-#: src/components/_user/modals/DailyRewardModal.tsx:489
+#: src/components/_user/modals/DailyRewardModal.tsx:510
 msgid "Claim"
 msgstr "Obține răsplata"
 
@@ -6747,7 +6799,7 @@ msgstr ""
 #: src/components/_user/mission/MissionItem.tsx:243
 #: src/components/_user/mission/MissionItem.tsx:288
 #: src/components/_user/mission/MissionsFinishedProgress.tsx:154
-#: src/components/_user/modals/DailyRewardModal.tsx:495
+#: src/components/_user/modals/DailyRewardModal.tsx:516
 #: src/components/_user/welcomeGift/WelcomeGiftCard.tsx:150
 msgid "Claimed"
 msgstr "Răsplătit"
@@ -6833,7 +6885,7 @@ msgstr ""
 msgid "Close ticket"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoom.tsx:397
+#: src/components/_economy/company/CompanyRoom.tsx:405
 #: src/components/_other/ticket/ticket.hooks.ts:137
 #: src/components/_other/ticket/ticket.hooks.ts:168
 #: src/components/_other/ticket/ticket.hooks.ts:169
@@ -6927,7 +6979,7 @@ msgstr ""
 msgid "Commander"
 msgstr "Comandant"
 
-#: src/components/_military/mu/MuHeader.tsx:102
+#: src/components/_military/mu/MuHeader.tsx:103
 #: src/components/_military/mu/MuTooltip.tsx:103
 msgid "Commanders"
 msgstr ""
@@ -6961,13 +7013,12 @@ msgstr "Community"
 
 #: src/components/_layout/LayoutMenu.tsx:222
 #: src/components/_political/map/MapMenu.tsx:368
-#: src/components/_political/region/RegionHeader.tsx:116
-#: src/components/_political/region/RegionHeader.tsx:119
-#: src/components/_political/region/RegionTooltip.tsx:123
+#: src/components/_political/region/RegionHeader.tsx:144
+#: src/components/_political/region/RegionHeader.tsx:147
+#: src/components/_political/region/RegionTooltip.tsx:125
 #: src/components/_user/user/MyAvatar.tsx:47
 #: src/components/_user/user/UserHeader.tsx:245
 #: src/components/_user/user/WealthPanel.tsx:42
-#: src/pages/companies.tsx:174
 #: src/pages/dev/companies.tsx:83
 #: src/pages/dev/companies.tsx:94
 msgid "Companies"
@@ -6978,7 +7029,7 @@ msgstr "Companii"
 msgid "Companies limit"
 msgstr "Limită companii"
 
-#: src/components/_economy/company/CompanyList.tsx:177
+#: src/components/_economy/company/BuildCompanyButton.tsx:53
 msgid "Companies limit reached"
 msgstr "Limită companii atinsă"
 
@@ -6987,7 +7038,7 @@ msgstr "Limită companii atinsă"
 msgid "Company"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:138
+#: src/components/_economy/company/CompanyDropdown.tsx:143
 msgid "Company destroyed!"
 msgstr "Companie demolată!"
 
@@ -6998,11 +7049,11 @@ msgstr "Companie demolată!"
 msgid "Company disabled"
 msgstr "Companie dezactivată"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:165
+#: src/components/_economy/company/CompanyDropdown.tsx:170
 msgid "Company disabled!"
 msgstr "Companie dezactivată!"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:164
+#: src/components/_economy/company/CompanyDropdown.tsx:169
 msgid "Company enabled!"
 msgstr "Companie activată!"
 
@@ -7014,7 +7065,7 @@ msgstr "Companie mutată"
 msgid "Company renamed!"
 msgstr "Companie redenumită!"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:210
+#: src/components/_economy/company/CompanyDropdown.tsx:216
 msgid "Company upgraded!"
 msgstr ""
 
@@ -7247,7 +7298,7 @@ msgid "Continents"
 msgstr ""
 
 #: src/components/_economy/company/RoomEvent.tsx:483
-#: src/components/_economy/company/RoomTraining.tsx:504
+#: src/components/_economy/company/RoomTraining.tsx:517
 #: src/components/_economy/employee/TrainingDraftModal.tsx:763
 #: src/components/_economy/employeeEvent/EmployeeEventModal.tsx:685
 msgid "Continue"
@@ -7293,7 +7344,7 @@ msgstr "Contract inversat"
 #: src/components/_military/battle/BattlesHeader.tsx:42
 #: src/components/_military/battle/BattleSideContractsModal.tsx:47
 #: src/components/_military/battle/LootSummaryRow.tsx:108
-#: src/components/_military/mu/MuHeader.tsx:206
+#: src/components/_military/mu/MuHeader.tsx:212
 #: src/components/_political/country/CountryHeader.tsx:164
 #: src/components/_political/stateArmy/stateArmy.frontConfig.tsx:23
 msgid "Contracts"
@@ -7366,7 +7417,7 @@ msgstr "Copiază acest token acum. Nu îl vei mai putea vedea! Folosește-l în 
 msgid "Core"
 msgstr ""
 
-#: src/components/_political/alliance/AllianceHeader.tsx:75
+#: src/components/_political/alliance/AllianceHeader.tsx:84
 #: src/components/_political/government/Government.tsx:199
 msgid "Core development"
 msgstr ""
@@ -7380,7 +7431,7 @@ msgstr ""
 msgid "Core region"
 msgstr ""
 
-#: src/components/_political/region/RegionHeader.tsx:158
+#: src/components/_political/region/RegionHeader.tsx:186
 msgid "Core region of"
 msgstr ""
 
@@ -7409,7 +7460,7 @@ msgstr ""
 msgid "Cost per point"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:721
+#: src/components/_economy/company/CompanyRooms.tsx:801
 #: src/components/_economy/employee/TeamBuilder.tsx:765
 msgid "Could not price the other seats"
 msgstr ""
@@ -7439,7 +7490,7 @@ msgstr "Țări"
 #: src/components/_political/country/CountryHeader.tsx:81
 #: src/components/_political/map/MapMenu.tsx:270
 #: src/components/_political/message/entityLink.frontConfig.tsx:37
-#: src/components/_political/party/PartyHeader.tsx:81
+#: src/components/_political/party/PartyHeader.tsx:82
 #: src/pages/market/jobs.tsx:31
 msgid "Country"
 msgstr "Țară"
@@ -7542,8 +7593,8 @@ msgstr ""
 msgid "Cracked Hammer"
 msgstr ""
 
-#: src/components/_economy/inventory/CraftModal.tsx:91
-#: src/components/_economy/inventory/CraftModal.tsx:259
+#: src/components/_economy/inventory/CraftModal.tsx:122
+#: src/components/_economy/inventory/CraftModal.tsx:291
 #: src/components/_economy/inventory/Inventory.tsx:390
 #: src/components/_user/mission/mission.frontConfig.tsx:308
 #: src/pages/user/[userId]/inventory.tsx:64
@@ -7570,7 +7621,7 @@ msgstr ""
 msgid "Crayons in the corner"
 msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:414
+#: src/components/_other/upgrade/UpgradeModal.tsx:287
 #: src/components/_political/chat/ChatConversationsMenu.tsx:183
 #: src/components/_user/apiToken/ApiTokenList.tsx:269
 msgid "Create"
@@ -7687,7 +7738,7 @@ msgstr ""
 msgid "Current bonus"
 msgstr ""
 
-#: src/components/_political/alliance/AllianceHeader.tsx:85
+#: src/components/_political/alliance/AllianceHeader.tsx:94
 msgid "Current development"
 msgstr ""
 
@@ -7695,7 +7746,7 @@ msgstr ""
 msgid "Current Military Unit"
 msgstr "Unitate Militară Actuală"
 
-#: src/components/_military/battle/BattleSystem.tsx:701
+#: src/components/_military/battle/BattleSystem.tsx:396
 msgid "Current tick"
 msgstr ""
 
@@ -7703,7 +7754,7 @@ msgstr ""
 msgid "Current tier"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:710
+#: src/components/_military/battle/BattleSystem.tsx:405
 msgid "Current total"
 msgstr ""
 
@@ -7782,7 +7833,7 @@ msgstr ""
 
 #: src/components/_political/country/CountryHeader.tsx:195
 #: src/components/_political/country/CountryHeader.tsx:314
-#: src/components/_political/region/RegionHeader.tsx:78
+#: src/components/_political/region/RegionHeader.tsx:106
 msgid "Daily income"
 msgstr ""
 
@@ -7819,11 +7870,11 @@ msgstr ""
 msgid "Daily revenue"
 msgstr ""
 
-#: src/components/_user/modals/DailyRewardModal.tsx:341
+#: src/components/_user/modals/DailyRewardModal.tsx:355
 msgid "Daily reward"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:261
+#: src/components/_economy/company/CompanyRoomPanels.tsx:309
 #: src/components/_economy/employee/CandidateCard.tsx:182
 #: src/components/_economy/employee/EmployeeModal.tsx:827
 msgid "Daily wage"
@@ -7875,7 +7926,7 @@ msgstr "Arată bine, ce să zic"
 msgid "Damn you lucky"
 msgstr "Cât noroc să ai?!"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:527
+#: src/components/_economy/company/CompanyDropdown.tsx:502
 msgid "Danger"
 msgstr ""
 
@@ -7883,8 +7934,8 @@ msgstr ""
 msgid "Danger zone"
 msgstr "Zona periculoasă"
 
-#: src/components/_political/law/LawFormModal.tsx:280
-#: src/components/_political/law/LawFormModal.tsx:362
+#: src/components/_political/law/LawFormModal.tsx:299
+#: src/components/_political/law/LawFormModal.tsx:387
 msgid "Dark"
 msgstr "Întunecată"
 
@@ -7904,7 +7955,7 @@ msgstr "Hartă întunecată"
 msgid "Day {day}"
 msgstr ""
 
-#: src/components/_user/modals/DailyRewardModal.tsx:457
+#: src/components/_user/modals/DailyRewardModal.tsx:478
 msgid "Day {day} of {dayCount}"
 msgstr ""
 
@@ -7936,7 +7987,7 @@ msgstr ""
 msgid "Deal <0/> on country/mu orders"
 msgstr ""
 
-#: src/components/_user/user/MilitaryRanksInfoModal.tsx:114
+#: src/components/_user/user/MilitaryRanksInfoModal.tsx:117
 msgid "Deal damage in battles to increase your military rank and unlock attack bonuses."
 msgstr "Provoacă daune în bătălii pentru a-ți crește rangul militar și a debloca bonusuri de atac."
 
@@ -8006,8 +8057,8 @@ msgstr ""
 msgid "Debuffs"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoom.tsx:230
-#: src/components/_economy/company/CompanyRoomPanels.tsx:297
+#: src/components/_economy/company/CompanyRoom.tsx:237
+#: src/components/_economy/company/CompanyRoomPanels.tsx:363
 msgid "Decide"
 msgstr ""
 
@@ -8251,11 +8302,11 @@ msgstr ""
 msgid "Description updated!"
 msgstr "Descriere actualizată!"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:555
+#: src/components/_economy/company/CompanyDropdown.tsx:530
 msgid "Destruct"
 msgstr "Demolează"
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:237
+#: src/components/_economy/company/CompanyRoomPanels.tsx:276
 #: src/components/_economy/employee/TeamBuilder.tsx:404
 #: src/components/_other/ticket/ticket.hooks.ts:102
 #: src/components/_other/ticket/ticket.hooks.ts:108
@@ -8266,8 +8317,8 @@ msgstr ""
 #: src/components/_layout/map.frontConfig.tsx:45
 #: src/components/_political/country/CountryHeader.tsx:256
 #: src/components/_political/country/CountryHeader.tsx:266
-#: src/components/_political/region/RegionHeader.tsx:89
-#: src/components/_political/region/RegionTooltip.tsx:94
+#: src/components/_political/region/RegionHeader.tsx:117
+#: src/components/_political/region/RegionTooltip.tsx:96
 #: src/components/_user/user/Development.tsx:11
 msgid "Development"
 msgstr "Dezvoltare"
@@ -8374,11 +8425,11 @@ msgstr "Diplomație"
 
 #: src/components/_military/battle/SetOrderFormModal.tsx:526
 #: src/components/_military/order/BattleOrderActions.tsx:71
-#: src/components/_other/upgrade/UpgradeModal.tsx:200
+#: src/components/_other/upgrade/UpgradeModal.tsx:209
 msgid "Disable"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:401
+#: src/components/_economy/company/CompanyDropdown.tsx:376
 msgid "Disable company"
 msgstr "Dezactivează companie"
 
@@ -8387,12 +8438,12 @@ msgid "Disable Order"
 msgstr ""
 
 #: src/components/_economy/company/CompanyModal.tsx:57
-#: src/components/_economy/company/CompanyRooms.tsx:194
+#: src/components/_economy/company/CompanyRooms.tsx:224
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/TeamBuilder.tsx:277
 #: src/components/_economy/employee/WorkforceReorganize.tsx:509
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
-#: src/components/_other/upgrade/Upgrade.tsx:116
+#: src/components/_other/upgrade/Upgrade.tsx:125
 #: src/components/_other/upgrade/UpgradeStatus.tsx:33
 msgid "Disabled"
 msgstr "Dezactivată"
@@ -8405,9 +8456,20 @@ msgstr ""
 msgid "Disabled upgrades"
 msgstr ""
 
-#: src/components/_political/alliance/AllianceHeader.tsx:90
+#: src/components/_political/alliance/AllianceHeader.tsx:99
 #: src/components/_political/alliance/AllianceTooltip.tsx:89
 msgid "Disbanded"
+msgstr ""
+
+#: src/components/_common/DiscordLinkModal.tsx:66
+#: src/components/_military/mu/MuDropdown.tsx:161
+#: src/components/_political/alliance/AllianceHeader.tsx:122
+#: src/components/_political/party/PartyDropdown.tsx:237
+msgid "Discord link"
+msgstr ""
+
+#: src/components/_common/DiscordLinkModal.tsx:34
+msgid "Discord link saved"
 msgstr ""
 
 #: src/components/_common/contentRendering/linkPreview/DiscordInviteCard.tsx:69
@@ -8501,9 +8563,9 @@ msgstr "Donație"
 msgid "Donation Summary"
 msgstr "Sumar Donații"
 
-#: src/components/_military/mu/MuHeader.tsx:198
+#: src/components/_military/mu/MuHeader.tsx:204
 #: src/components/_political/country/CountryHeader.tsx:112
-#: src/components/_political/party/PartyHeader.tsx:119
+#: src/components/_political/party/PartyHeader.tsx:120
 msgid "Donations"
 msgstr "Donații"
 
@@ -8526,7 +8588,7 @@ msgstr ""
 msgid "Double or nothing: flip a coin with them"
 msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:218
+#: src/components/_other/upgrade/UpgradeModal.tsx:227
 msgid "Downgrade"
 msgstr ""
 
@@ -8546,7 +8608,7 @@ msgstr ""
 msgid "Dragon"
 msgstr "Dragon"
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:611
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:621
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:741
 #: src/components/_economy/caseBattle/CaseBattleRoundNote.tsx:32
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:143
@@ -8895,7 +8957,7 @@ msgstr "Pantaloni de elită"
 msgid "Embrace the curse"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:223
+#: src/components/_economy/company/CompanyRoomPanels.tsx:262
 #: src/components/_economy/employee/CandidateCard.tsx:144
 #: src/components/_economy/employee/EmployeeHeader.tsx:63
 #: src/components/_economy/employee/EmployeeModal.tsx:686
@@ -8960,9 +9022,9 @@ msgstr ""
 #: src/components/_layout/map.frontConfig.tsx:69
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:268
 #: src/components/_political/map/MapMenu.tsx:381
-#: src/components/_political/region/RegionHeader.tsx:130
-#: src/components/_political/region/RegionHeader.tsx:133
-#: src/components/_political/region/RegionTooltip.tsx:138
+#: src/components/_political/region/RegionHeader.tsx:158
+#: src/components/_political/region/RegionHeader.tsx:161
+#: src/components/_political/region/RegionTooltip.tsx:140
 #: src/pages/company/[companyId]/index.tsx:57
 msgid "Employees"
 msgstr ""
@@ -8984,7 +9046,7 @@ msgid "Employees it can hold"
 msgstr ""
 
 #: src/components/_political/map/MapMenu.tsx:382
-#: src/components/_political/region/RegionHeader.tsx:134
+#: src/components/_political/region/RegionHeader.tsx:162
 msgid "Employees of active companies."
 msgstr ""
 
@@ -9000,7 +9062,7 @@ msgstr "Gol"
 msgid "Empty build"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:391
+#: src/components/_economy/company/CompanyDropdown.tsx:366
 msgid "Enable company"
 msgstr "Activează companie"
 
@@ -9045,7 +9107,7 @@ msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:131
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:514
-#: src/components/_military/battle/BattleSystem.tsx:809
+#: src/components/_military/battle/BattleSystem.tsx:484
 #: src/components/_military/tournament/TournamentHeader.tsx:77
 #: src/components/_military/war/WarHeader.tsx:63
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -9100,7 +9162,7 @@ msgstr "Sublocotenent"
 msgid "Enter a price"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:306
+#: src/components/_political/law/LawFormModal.tsx:331
 msgid "Enter article ID"
 msgstr "Introdu ID articol"
 
@@ -9176,13 +9238,13 @@ msgstr ""
 msgid "Error"
 msgstr "Eroare"
 
-#: src/components/_political/region/RegionTooltip.tsx:104
+#: src/components/_political/region/RegionTooltip.tsx:106
 msgid "Est. daily income"
 msgstr ""
 
 #: src/components/_political/country/CountryHeader.tsx:199
 #: src/components/_political/map/MapMenu.tsx:353
-#: src/components/_political/region/RegionHeader.tsx:82
+#: src/components/_political/region/RegionHeader.tsx:110
 msgid "Estimated daily income"
 msgstr ""
 
@@ -9195,7 +9257,7 @@ msgstr ""
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:822
+#: src/components/_military/battle/BattleSystem.tsx:497
 msgid "Estimated minimum time for this side to win the current round if all ticks are won."
 msgstr "Timp minim estimat ca această parte să câștige runda, dacă păstrează dominanța câștigând tot terenul."
 
@@ -9229,7 +9291,7 @@ msgid "Event Luck checks"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:195
-#: src/components/_layout/LayoutMoreMenu.tsx:163
+#: src/components/_layout/LayoutMoreMenu.tsx:190
 #: src/components/_layout/LayoutRightIcons.tsx:359
 #: src/components/_layout/MoreButtonNav.tsx:92
 #: src/pages/country/[countryId]/index.tsx:256
@@ -9315,6 +9377,10 @@ msgstr ""
 msgid "Every stat"
 msgstr ""
 
+#: src/components/_military/mu/MuHelpList.tsx:83
+msgid "Everyone"
+msgstr ""
+
 #: src/components/_social/poll/PollEditorModal.tsx:273
 msgid "Everyone can vote"
 msgstr ""
@@ -9371,7 +9437,7 @@ msgstr ""
 msgid "Everyone who changes company can resign straight afterwards"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:539
+#: src/components/_economy/company/CompanyDropdown.tsx:514
 #: src/components/_economy/manager/ManagerRateReductionAlert.tsx:73
 msgid "Everything you earned is paid out now."
 msgstr ""
@@ -9392,7 +9458,7 @@ msgstr ""
 msgid "Expected loot"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:251
+#: src/components/_economy/company/RoomTraining.tsx:253
 #: src/components/_economy/employee/TrainingCard.tsx:463
 #: src/components/_economy/employee/TrainingDraftModal.tsx:476
 msgid "Expected wage"
@@ -9593,7 +9659,7 @@ msgstr ""
 msgid "Fee"
 msgstr "Taxă"
 
-#: src/components/_layout/LayoutMoreMenu.tsx:204
+#: src/components/_layout/LayoutMoreMenu.tsx:180
 #: src/components/_layout/LayoutRightIcons.tsx:370
 #: src/components/_layout/MoreButtonNav.tsx:83
 msgid "Feed"
@@ -9688,7 +9754,7 @@ msgstr ""
 msgid "Find a better horoscope"
 msgstr ""
 
-#: src/pages/companies.tsx:94
+#: src/components/_economy/manager/MyJobSection.tsx:63
 msgid "Find a job"
 msgstr "Găsește loc de muncă"
 
@@ -9935,7 +10001,7 @@ msgstr ""
 msgid "Free paper, blank on the back. The coworkers are delighted."
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoom.tsx:319
+#: src/components/_economy/company/CompanyRoom.tsx:327
 msgid "Free seat"
 msgstr ""
 
@@ -10076,7 +10142,7 @@ msgstr "Susținător al jocului"
 msgid "Gate {gate}"
 msgstr ""
 
-#: src/components/_economy/inventory/CraftModal.tsx:105
+#: src/components/_economy/inventory/CraftModal.tsx:136
 #: src/components/_other/tour/tuto.frontConfig.tsx:590
 msgid "Gear"
 msgstr ""
@@ -10331,7 +10397,7 @@ msgstr "Du-te repede și joacă la loto"
 msgid "Go to ordered battle"
 msgstr ""
 
-#: src/components/_economy/company/CompanyList.tsx:191
+#: src/components/_economy/company/BuildCompanyButton.tsx:64
 msgid "Go to skills"
 msgstr "Către Competențe"
 
@@ -10399,12 +10465,12 @@ msgstr ""
 msgid "Government nomination"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:912
+#: src/components/_military/battle/BountySideIndicators.tsx:97
 msgid "Government penalty"
 msgstr "Penalizare guvern"
 
 #: src/components/_political/country/CountryDiplomacyGrid.tsx:398
-#: src/components/_political/law/LawFormModal.tsx:378
+#: src/components/_political/law/LawFormModal.tsx:403
 #: src/components/_political/partyMotion/PartyMotionFormModal.tsx:165
 #: src/components/_political/region/IncomeEstimateBreakdown.tsx:81
 msgid "Government type"
@@ -10524,7 +10590,7 @@ msgstr ""
 msgid "Ground"
 msgstr "Teren"
 
-#: src/components/_military/battle/BattleSystem.tsx:718
+#: src/components/_military/battle/BattleSystem.tsx:413
 msgid "Ground per tick"
 msgstr ""
 
@@ -10600,7 +10666,7 @@ msgstr ""
 msgid "Guide replayed"
 msgstr ""
 
-#: src/components/_other/tour/TutorialStep.tsx:524
+#: src/components/_other/tour/TutorialStep.tsx:545
 msgid "Guide reward"
 msgstr ""
 
@@ -10805,6 +10871,10 @@ msgstr "Muniție grea"
 msgid "Helmet"
 msgstr "Cască"
 
+#: src/components/_military/mu/MuHelpList.tsx:466
+msgid "Help buffed"
+msgstr ""
+
 #: src/components/_economy/employeeEvent/employeeEvent.frontConfig.tsx:2793
 msgid "Help decipher it"
 msgstr ""
@@ -10820,6 +10890,10 @@ msgstr "Ajută membrii UM"
 #: src/components/_user/premium/PremiumFeatureList.tsx:69
 msgid "Help the game to grow"
 msgstr "Ajută jocul să crească"
+
+#: src/components/_military/mu/MuHelpList.tsx:417
+msgid "Helped all buffed players"
+msgstr ""
 
 #: src/components/_political/chat/ChatTutoGreeting.tsx:21
 msgid "Hi everyone!"
@@ -10854,7 +10928,7 @@ msgstr ""
 msgid "Highest or lowest stats per tier"
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:267
+#: src/components/_economy/company/RoomRecruiting.tsx:294
 msgid "Hire"
 msgstr ""
 
@@ -10862,7 +10936,7 @@ msgstr ""
 msgid "Hire {name}"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:370
+#: src/components/_economy/company/CompanyDropdown.tsx:345
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:158
 msgid "Hire a manager"
 msgstr ""
@@ -10929,7 +11003,7 @@ msgstr ""
 msgid "Hit until your <0>Health</0> runs out again."
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:914
+#: src/components/_military/battle/BountySideIndicators.tsx:99
 msgid "Hitting for your own country while in government pays {govRewardPercent}% of the bounty, but at least <0>{govMinRate}</0>/M up to the full bounty."
 msgstr ""
 
@@ -11036,7 +11110,7 @@ msgstr ""
 msgid "HQ oil costs x{multiplier}"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:850
+#: src/components/_social/Tiptap.tsx:796
 msgid "Huge"
 msgstr ""
 
@@ -11289,12 +11363,11 @@ msgstr ""
 msgid "Invasion"
 msgstr ""
 
-#: src/components/_economy/inventory/InventoryLine.tsx:77
+#: src/components/_economy/inventory/InventoryLine.tsx:83
 #: src/components/_layout/LayoutMenu.tsx:144
 #: src/components/_layout/LayoutUserMenu.tsx:166
 #: src/components/_user/user/MyAvatar.tsx:35
 #: src/components/_user/user/UserHeader.tsx:172
-#: src/pages/companies.tsx:159
 #: src/pages/country/[countryId]/account.tsx:24
 #: src/pages/market/index.tsx:55
 #: src/pages/user/[userId]/account.tsx:18
@@ -11321,6 +11394,10 @@ msgstr ""
 
 #: src/components/_political/allianceLaw/allianceLaw.frontConfig.tsx:41
 msgid "Invite country"
+msgstr ""
+
+#: src/components/_common/DiscordLinkModal.tsx:70
+msgid "Invite link"
 msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:568
@@ -11465,6 +11542,10 @@ msgstr ""
 msgid "Item bought"
 msgstr "Obiect cumpărat"
 
+#: src/components/_economy/inventory/CraftModal.tsx:364
+msgid "Item crafted"
+msgstr ""
+
 #: src/components/_economy/inventory/Inventory.tsx:139
 msgid "Item dismantled"
 msgstr ""
@@ -11488,6 +11569,10 @@ msgstr ""
 #: src/components/_user/user/WealthPanel.tsx:49
 msgid "Items"
 msgstr "Obiecte"
+
+#: src/components/_economy/inventory/CraftModal.tsx:364
+msgid "Items crafted"
+msgstr ""
 
 #: src/components/_military/mu/muType.frontConfig.tsx:92
 msgid "Its country pays the HQ oil"
@@ -11513,7 +11598,7 @@ msgstr ""
 msgid "Jack-in-the-Box Tank"
 msgstr ""
 
-#: src/components/_user/modals/DailyRewardModal.tsx:455
+#: src/components/_user/modals/DailyRewardModal.tsx:476
 msgid "Jackpot day"
 msgstr ""
 
@@ -11521,11 +11606,11 @@ msgstr ""
 msgid "Jinx"
 msgstr ""
 
-#: src/pages/companies.tsx:75
+#: src/components/_economy/manager/MyJobSection.tsx:47
 msgid "Job"
 msgstr "Loc de muncă"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:518
+#: src/components/_economy/company/CompanyDropdown.tsx:493
 msgid "Job market"
 msgstr "Piața muncii"
 
@@ -11570,6 +11655,7 @@ msgstr ""
 msgid "Join chat"
 msgstr ""
 
+#: src/components/_common/DiscordButton.tsx:22
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:367
 msgid "Join Discord"
 msgstr ""
@@ -11883,11 +11969,11 @@ msgstr ""
 msgid "Language"
 msgstr "Limbă"
 
-#: src/components/_social/Tiptap.tsx:848
+#: src/components/_social/Tiptap.tsx:794
 msgid "Large"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:849
+#: src/components/_social/Tiptap.tsx:795
 msgid "Larger"
 msgstr ""
 
@@ -11989,12 +12075,12 @@ msgid "Law failed"
 msgstr "Lege eșuată"
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
-#: src/components/_political/law/LawFormModal.tsx:106
+#: src/components/_political/law/LawFormModal.tsx:111
 #: src/components/_user/notification/notification.frontConfig.tsx:2586
 msgid "Law proposed"
 msgstr "Lege propusă"
 
-#: src/components/_political/alliance/AllianceHeader.tsx:110
+#: src/components/_political/alliance/AllianceHeader.tsx:139
 #: src/components/_political/country/CountryHeader.tsx:93
 #: src/pages/alliance/[allianceId]/index.tsx:118
 #: src/pages/country/[countryId]/index.tsx:186
@@ -12005,7 +12091,7 @@ msgstr "Legi"
 msgid "Lead"
 msgstr "Plumb"
 
-#: src/components/_political/alliance/AllianceHeader.tsx:97
+#: src/components/_political/alliance/AllianceHeader.tsx:106
 #: src/components/_political/alliance/AllianceTooltip.tsx:101
 #: src/components/_political/party/PartyTooltip.tsx:75
 msgid "Leader"
@@ -12016,8 +12102,8 @@ msgid "Leaflets from the sky"
 msgstr ""
 
 #: src/components/_layout/layoutInfos.frontConfig.tsx:55
-#: src/components/_military/mu/MuHeader.tsx:109
-#: src/components/_military/mu/MuHeader.tsx:174
+#: src/components/_military/mu/MuHeader.tsx:110
+#: src/components/_military/mu/MuHeader.tsx:180
 #: src/components/_military/mu/MuTooltip.tsx:93
 #: src/components/_other/events/EventLeague.tsx:42
 #: src/components/_user/league/LeagueTopInfoCard.tsx:69
@@ -12038,7 +12124,7 @@ msgstr ""
 msgid "Leather Sling"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:532
+#: src/components/_economy/company/CompanyDropdown.tsx:507
 msgid "Leave"
 msgstr "Demisionează"
 
@@ -12071,6 +12157,14 @@ msgstr ""
 msgid "Leave empty for no requirement"
 msgstr ""
 
+#: src/components/_common/DiscordLinkModal.tsx:72
+msgid "Leave empty to remove it"
+msgstr ""
+
+#: src/components/_military/mu/MuOfferFormModal.tsx:159
+msgid "Leave empty to take anyone"
+msgstr ""
+
 #: src/pages/country/[countryId]/government.tsx:97
 #: src/pages/country/[countryId]/government.tsx:102
 msgid "Leave government"
@@ -12080,7 +12174,7 @@ msgstr "Demisionează din guvern"
 msgid "Leave it"
 msgstr ""
 
-#: src/components/_military/mu/MuDropdown.tsx:168
+#: src/components/_military/mu/MuDropdown.tsx:182
 msgid "Leave military unit?"
 msgstr ""
 
@@ -12100,7 +12194,7 @@ msgstr ""
 msgid "Ledger"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoom.tsx:268
+#: src/components/_economy/company/CompanyRoom.tsx:276
 #: src/components/_economy/employee/EmployeeImpact.tsx:276
 msgid "Left"
 msgstr ""
@@ -12222,7 +12316,7 @@ msgstr ""
 msgid "Let them volunteer"
 msgstr ""
 
-#: src/components/_other/upgrade/Upgrade.tsx:100
+#: src/components/_other/upgrade/Upgrade.tsx:109
 #: src/components/_user/welcomeGift/WelcomeNewcomerList.tsx:207
 msgid "Level"
 msgstr ""
@@ -12237,7 +12331,7 @@ msgstr ""
 msgid "Level {0} reward"
 msgstr ""
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:272
+#: src/components/_other/upgrade/UpgradeModal.tsx:310
 msgid "Level {currentLevel}"
 msgstr ""
 
@@ -12245,7 +12339,7 @@ msgstr ""
 #: src/components/_layout/LoadingWelcome.tsx:92
 #: src/components/_military/mu/MuLevel.tsx:64
 #: src/components/_military/mu/MuLevelsInfoModal.tsx:89
-#: src/components/_other/upgrade/UpgradeModal.tsx:299
+#: src/components/_other/upgrade/UpgradeLevelBar.tsx:63
 #: src/components/_user/league/LeagueBoard.tsx:77
 #: src/components/_user/level/LevelTrack.tsx:199
 #: src/components/_user/user/SkillUpgrade.tsx:508
@@ -12310,8 +12404,8 @@ msgstr ""
 msgid "Lifetime goals. Reach a tier, claim its XP, and the next one unlocks right away."
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:278
-#: src/components/_political/law/LawFormModal.tsx:360
+#: src/components/_political/law/LawFormModal.tsx:297
+#: src/components/_political/law/LawFormModal.tsx:385
 msgid "Light"
 msgstr "Luminoasă"
 
@@ -12340,7 +12434,7 @@ msgstr "Calcar"
 msgid "Limit of food consumption"
 msgstr "Limită pentru consum alimentar"
 
-#: src/components/_economy/company/CompanyList.tsx:276
+#: src/components/_economy/company/BuildCompanyButton.tsx:139
 msgid "Limit reached"
 msgstr ""
 
@@ -12444,11 +12538,16 @@ msgstr "Locație"
 msgid "Locked"
 msgstr ""
 
+#: src/components/_political/region/RegionHeader.tsx:89
+#: src/components/_political/region/RegionTooltip.tsx:195
+msgid "Locked for"
+msgstr ""
+
 #: src/components/_economy/employee/TrainingCard.tsx:633
 msgid "Locked in for {days} days"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:214
+#: src/components/_economy/company/RoomTraining.tsx:216
 #: src/components/_economy/employee/TrainingDraftModal.tsx:438
 msgid "Locked in for {lockDays} days"
 msgstr ""
@@ -12527,7 +12626,7 @@ msgstr "Șansă pradă"
 msgid "Loot reward"
 msgstr "Pradă"
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:613
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:623
 #: src/components/_economy/caseBattle/CaseBattleStats.tsx:38
 #: src/components/_political/region/ResistanceBar.tsx:125
 msgid "Lost"
@@ -12633,7 +12732,7 @@ msgstr ""
 msgid "Make room for more staff!"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:345
+#: src/components/_economy/company/CompanyDropdown.tsx:320
 #: src/components/_political/chat/ConversationDropdown.tsx:288
 msgid "Manage"
 msgstr ""
@@ -12721,8 +12820,8 @@ msgstr "harta"
 msgid "Map"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:275
-#: src/components/_political/law/LawFormModal.tsx:357
+#: src/components/_political/law/LawFormModal.tsx:294
+#: src/components/_political/law/LawFormModal.tsx:382
 msgid "Map Accent"
 msgstr "Tentă"
 
@@ -12758,6 +12857,10 @@ msgstr ""
 msgid "Mark as read"
 msgstr ""
 
+#: src/components/_social/ArticleTags.tsx:102
+msgid "Marked by the author"
+msgstr ""
+
 #: src/components/_economy/market/MarketHeader.tsx:35
 #: src/components/_layout/LayoutMenu.tsx:211
 #: src/components/_user/level/levelTrack.frontConfig.tsx:70
@@ -12771,7 +12874,7 @@ msgstr "Piață"
 msgid "Market average"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:255
+#: src/components/_economy/company/RoomTraining.tsx:257
 #: src/components/_economy/employee/TrainingDraftModal.tsx:364
 msgid "Market rate"
 msgstr ""
@@ -12816,8 +12919,8 @@ msgstr ""
 msgid "Match the offer"
 msgstr ""
 
-#: src/components/_other/upgrade/Upgrade.tsx:205
-#: src/components/_other/upgrade/UpgradeModal.tsx:285
+#: src/components/_other/upgrade/Upgrade.tsx:210
+#: src/components/_other/upgrade/UpgradeModal.tsx:323
 msgid "Max"
 msgstr ""
 
@@ -12850,14 +12953,14 @@ msgstr ""
 msgid "Max rarity"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:328
+#: src/components/_economy/company/CompanyRoomPanels.tsx:407
 #: src/components/_economy/employee/EmployeeModal.tsx:402
 msgid "Maxed"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:440
-#: src/components/_economy/company/CompanyDropdown.tsx:462
-#: src/components/_economy/company/CompanyDropdown.tsx:513
+#: src/components/_economy/company/CompanyDropdown.tsx:415
+#: src/components/_economy/company/CompanyDropdown.tsx:437
+#: src/components/_economy/company/CompanyDropdown.tsx:488
 msgid "Maxed!"
 msgstr ""
 
@@ -12869,7 +12972,7 @@ msgstr "Poate muzica epică ar ajuta?"
 msgid "Maybe next time ^^"
 msgstr "Poate data viitoare ^^"
 
-#: src/components/_social/Tiptap.tsx:1068
+#: src/components/_social/Tiptap.tsx:1014
 msgid "Media"
 msgstr ""
 
@@ -12972,14 +13075,14 @@ msgstr "Membru promovat la comandant"
 msgid "Member shares"
 msgstr ""
 
-#: src/components/_military/mu/MuHeader.tsx:96
+#: src/components/_military/mu/MuHeader.tsx:97
 #: src/components/_military/mu/MuTooltip.tsx:97
 #: src/components/_military/tournament/TournamentTeamTooltip.tsx:99
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:247
-#: src/components/_political/alliance/AllianceHeader.tsx:69
+#: src/components/_political/alliance/AllianceHeader.tsx:78
 #: src/components/_political/alliance/AllianceTooltip.tsx:112
-#: src/components/_political/party/PartyHeader.tsx:75
-#: src/components/_political/party/PartyHeader.tsx:101
+#: src/components/_political/party/PartyHeader.tsx:76
+#: src/components/_political/party/PartyHeader.tsx:102
 #: src/components/_political/party/PartyTooltip.tsx:71
 #: src/pages/party/[partyId]/index.tsx:66
 msgid "Members"
@@ -13018,8 +13121,8 @@ msgstr "Menționat în mesaj"
 msgid "Mentor"
 msgstr ""
 
-#: src/components/_layout/LayoutMoreMenu.tsx:111
-#: src/components/_layout/LayoutMoreMenu.tsx:118
+#: src/components/_layout/LayoutMoreMenu.tsx:113
+#: src/components/_layout/LayoutMoreMenu.tsx:120
 msgid "Menu"
 msgstr ""
 
@@ -13049,7 +13152,7 @@ msgstr "Contractele pentru mercenari sunt dezactivate momentan."
 msgid "Mercenary earnings"
 msgstr ""
 
-#: src/components/_military/mu/MuHeader.tsx:137
+#: src/components/_military/mu/MuHeader.tsx:138
 #: src/components/_military/mu/MuTooltip.tsx:121
 msgid "Mercenary reputation"
 msgstr ""
@@ -13197,16 +13300,16 @@ msgstr "Rang Militar"
 msgid "Military Rank Up!"
 msgstr "Avansare în rang militar!"
 
-#: src/components/_user/user/MilitaryRanksInfoModal.tsx:108
+#: src/components/_user/user/MilitaryRanksInfoModal.tsx:111
 msgid "Military Ranks"
 msgstr "Grade Militare"
 
-#: src/components/_political/law/LawFormModal.tsx:412
+#: src/components/_political/law/LawFormModal.tsx:437
 msgid "Military unit"
 msgstr ""
 
 #: src/components/_layout/MoreButtonNav.tsx:148
-#: src/components/_military/mu/MuHeader.tsx:92
+#: src/components/_military/mu/MuHeader.tsx:93
 #: src/components/_user/notification/notificationPrefs.categories.ts:186
 msgid "Military Unit"
 msgstr "Unitate Militară"
@@ -13300,7 +13403,7 @@ msgstr ""
 msgid "Missed"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:177
+#: src/components/_economy/company/RoomTraining.tsx:179
 #: src/components/_economy/employee/TrainingDraftModal.tsx:396
 msgid "Missed, {chance}% chance"
 msgstr ""
@@ -13468,18 +13571,18 @@ msgstr "Moțiune eșuată"
 msgid "Motion proposed"
 msgstr "Moțiune propusă"
 
-#: src/components/_political/party/PartyHeader.tsx:107
+#: src/components/_political/party/PartyHeader.tsx:108
 #: src/pages/party/[partyId]/index.tsx:84
 msgid "Motions"
 msgstr "Moțiuni"
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:287
+#: src/components/_economy/company/CompanyRoomPanels.tsx:353
 #: src/components/_economy/employee/EmployeeModal.tsx:421
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:285
 msgid "Move"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:357
+#: src/components/_economy/company/CompanyRoomPanels.tsx:437
 msgid "Move {name}"
 msgstr ""
 
@@ -13497,7 +13600,7 @@ msgstr ""
 msgid "Move a company to another region"
 msgstr "Mută o companie în altă regiune"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:357
+#: src/components/_economy/company/CompanyDropdown.tsx:332
 #: src/components/_economy/company/MoveCompanyForm.tsx:70
 msgid "Move company"
 msgstr "Mută companie"
@@ -13653,6 +13756,10 @@ msgstr ""
 msgid "Must be a whole number of hours"
 msgstr ""
 
+#: src/components/_common/DiscordLinkModal.tsx:53
+msgid "Must look like https://discord.gg/xxxxx"
+msgstr ""
+
 #: src/components/_political/chat/ChatMutedNotice.tsx:13
 msgid "Muted, ends <0/>"
 msgstr ""
@@ -13723,8 +13830,8 @@ msgstr "Nume"
 msgid "Name reset"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:880
-#: src/components/_military/battle/BattleSystem.tsx:898
+#: src/components/_military/battle/BountySideIndicators.tsx:65
+#: src/components/_military/battle/BountySideIndicators.tsx:83
 msgid "National bounty"
 msgstr "Răsplată națională"
 
@@ -13747,7 +13854,7 @@ msgstr ""
 msgid "Nationalist"
 msgstr ""
 
-#: src/components/_military/mu/MuHeader.tsx:125
+#: src/components/_military/mu/MuHeader.tsx:126
 #: src/components/_user/auth/WelcomeModal.tsx:196
 #: src/pages/index.tsx:258
 #: src/pages/mu/[muId]/settings.tsx:41
@@ -13995,6 +14102,10 @@ msgstr ""
 msgid "New order"
 msgstr ""
 
+#: src/components/_political/region/RegionHeader.tsx:92
+msgid "New owner"
+msgstr ""
+
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 #: src/components/_user/notification/notification.frontConfig.tsx:2623
 msgid "New Party Application"
@@ -14083,7 +14194,7 @@ msgstr "Noi"
 msgid "News"
 msgstr "Știri"
 
-#: src/components/_other/tour/TutorialStep.tsx:613
+#: src/components/_other/tour/TutorialStep.tsx:634
 #: src/components/_user/milestone/MilestoneTiersModal.tsx:102
 msgid "Next"
 msgstr ""
@@ -14097,13 +14208,13 @@ msgstr ""
 msgid "Next hand"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:199
+#: src/components/_economy/company/RoomTraining.tsx:201
 #: src/components/_economy/employee/TrainingCard.tsx:494
 #: src/components/_economy/employee/TrainingDraftModal.tsx:419
 msgid "Next hand never Common"
 msgstr ""
 
-#: src/components/_user/modals/DailyRewardModal.tsx:491
+#: src/components/_user/modals/DailyRewardModal.tsx:512
 msgid "Next in <0/>"
 msgstr ""
 
@@ -14129,7 +14240,7 @@ msgstr ""
 msgid "Next reward"
 msgstr "Următorul premiu"
 
-#: src/components/_military/battle/BattleSystem.tsx:691
+#: src/components/_military/battle/BattleSystem.tsx:386
 msgid "Next tick"
 msgstr "Următorul tic"
 
@@ -14142,7 +14253,7 @@ msgstr ""
 msgid "Next to train"
 msgstr ""
 
-#: src/components/_other/upgrade/Upgrade.tsx:121
+#: src/components/_other/upgrade/Upgrade.tsx:130
 msgid "Next upgrade in"
 msgstr ""
 
@@ -14219,7 +14330,11 @@ msgstr "Fără oferte"
 msgid "No boots"
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:237
+#: src/components/_military/mu/MuHelpList.tsx:239
+msgid "No buffed player needs help"
+msgstr ""
+
+#: src/components/_economy/company/RoomRecruiting.tsx:255
 #: src/components/_economy/employee/RecruitModal.tsx:445
 msgid "No candidates"
 msgstr ""
@@ -14293,7 +14408,7 @@ msgstr ""
 msgid "No emotes found"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:479
+#: src/components/_economy/employee/EmployeeList.tsx:459
 #: src/components/_economy/employee/WorkforceReorganize.tsx:556
 msgid "No employees"
 msgstr ""
@@ -14535,6 +14650,10 @@ msgstr ""
 msgid "No running port"
 msgstr ""
 
+#: src/components/_political/region/RegionTooltip.tsx:196
+msgid "No sale or release yet"
+msgstr ""
+
 #: src/components/_economy/employee/EmployeeTraitBadge.tsx:124
 msgid "No scout left: <0/>"
 msgstr ""
@@ -14588,6 +14707,7 @@ msgstr ""
 msgid "No trading orders"
 msgstr "Fără comenzi de tranzacționare"
 
+#: src/components/_economy/company/CompanyRoomPanels.tsx:334
 #: src/components/_economy/employee/EmployeeModal.tsx:803
 msgid "No traits"
 msgstr ""
@@ -14735,9 +14855,9 @@ msgstr ""
 msgid "None of your ports reaches it by sea"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:279
-#: src/components/_political/law/LawFormModal.tsx:361
-#: src/components/_social/Tiptap.tsx:847
+#: src/components/_political/law/LawFormModal.tsx:298
+#: src/components/_political/law/LawFormModal.tsx:386
+#: src/components/_social/Tiptap.tsx:793
 msgid "Normal"
 msgstr "Neutră"
 
@@ -14769,7 +14889,7 @@ msgstr ""
 msgid "Not bad!"
 msgstr "Nu-i rău!"
 
-#: src/components/_other/upgrade/Upgrade.tsx:160
+#: src/components/_other/upgrade/Upgrade.tsx:165
 msgid "Not built"
 msgstr ""
 
@@ -14907,6 +15027,7 @@ msgstr ""
 msgid "Now it is spelled wrong differently."
 msgstr ""
 
+#: src/components/_economy/company/RoomRecruiting.tsx:278
 #: src/components/_economy/employee/RecruitModal.tsx:308
 msgid "Now tap Hire!"
 msgstr ""
@@ -14939,7 +15060,7 @@ msgstr ""
 msgid "Occupied"
 msgstr ""
 
-#: src/components/_political/region/RegionHeader.tsx:151
+#: src/components/_political/region/RegionHeader.tsx:179
 msgid "Occupied by"
 msgstr ""
 
@@ -14961,6 +15082,10 @@ msgstr ""
 #: src/components/_user/user/MilitaryRankIcon.tsx:53
 msgid "of"
 msgstr "al"
+
+#: src/components/_military/round/RoundStrip.tsx:122
+#~ msgid "of {goal}"
+#~ msgstr ""
 
 #: src/components/_military/mercenaryContract/MercenaryReputationTooltip.tsx:41
 msgid "Of budget"
@@ -15028,7 +15153,7 @@ msgid "Oil upkeep"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeResumeRow.tsx:319
-#: src/components/_other/tour/TutorialStep.tsx:633
+#: src/components/_other/tour/TutorialStep.tsx:654
 msgid "OK"
 msgstr ""
 
@@ -15165,6 +15290,10 @@ msgstr ""
 msgid "Only citizens can fight"
 msgstr ""
 
+#: src/components/_military/mu/MuOfferFormModal.tsx:153
+msgid "Only citizens of"
+msgstr ""
+
 #: src/components/_social/poll/PollCard.tsx:350
 msgid "Only citizens of <0/> can vote."
 msgstr ""
@@ -15192,7 +15321,7 @@ msgid "Only on days they work. Refills at 00:00 UTC."
 msgstr ""
 
 #. placeholder {0}: muTypesConfig.sponsorshipRevokeLockDays
-#: src/components/_political/law/LawFormModal.tsx:425
+#: src/components/_political/law/LawFormModal.tsx:450
 msgid "Only Paramilitary units of your nationality can be sponsored. Members who are not citizens will be kicked if the owner accepts. The sponsorship can’t be revoked for {0} days after it is accepted."
 msgstr ""
 
@@ -15230,12 +15359,15 @@ msgstr ""
 
 #: src/components/_common/contentRendering/linkPreview/TiktokCard.tsx:73
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:329
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:104
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:510
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:107
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:520
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
-#: src/components/_economy/inventory/case/OpenCaseModal.tsx:187
-#: src/components/_economy/inventory/case/OpenCaseModal.tsx:660
+#: src/components/_economy/inventory/case/OpenCaseModal.tsx:191
+#: src/components/_economy/inventory/case/OpenCaseModal.tsx:652
 #: src/components/_other/ticket/ticket.hooks.ts:134
+#: src/components/_political/region/RegionHandover.tsx:59
+#: src/components/_political/region/RegionHandover.tsx:69
+#: src/components/_political/region/RegionHandover.tsx:80
 msgid "Open"
 msgstr "Deschide"
 
@@ -15247,7 +15379,7 @@ msgstr ""
 msgid "Open a toolbox"
 msgstr ""
 
-#: src/components/_economy/inventory/case/OpenCaseModal.tsx:632
+#: src/components/_economy/inventory/case/OpenCaseModal.tsx:624
 msgid "Open all"
 msgstr ""
 
@@ -15305,7 +15437,7 @@ msgid "Open multiple <0>Cases</0> at same time"
 msgstr "Deschide mai multe <0>Cutii</0> în același timp"
 
 #. placeholder {0}: data.currentRound + 1
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:508
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:518
 msgid "Open round {0}"
 msgstr ""
 
@@ -15346,13 +15478,13 @@ msgstr "Deschide cutia!"
 msgid "Open your company's menu."
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:443
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:453
 msgid "Opened"
 msgstr ""
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:322
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:445
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:503
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:455
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:513
 msgid "Opening"
 msgstr ""
 
@@ -15390,7 +15522,7 @@ msgctxt "avatar ring color"
 msgid "Orange"
 msgstr ""
 
-#: src/components/_military/order/BattleOrderTags.tsx:30
+#: src/components/_military/order/BattleItemTags.tsx:161
 msgid "Order"
 msgstr "Ordin"
 
@@ -15502,7 +15634,7 @@ msgstr "Unități Militare Deținute"
 
 #: src/components/_economy/company/CompanyHeader.tsx:46
 #: src/components/_economy/company/CompanyTooltip.tsx:64
-#: src/components/_military/mu/MuHeader.tsx:159
+#: src/components/_military/mu/MuHeader.tsx:160
 #: src/components/_military/mu/MuMemberList.tsx:361
 #: src/components/_military/mu/MuTooltip.tsx:129
 msgid "Owner"
@@ -15625,11 +15757,11 @@ msgstr "Partide"
 msgid "Parties can no longer start resistance"
 msgstr ""
 
-#: src/components/_layout/LayoutMoreMenu.tsx:181
+#: src/components/_layout/LayoutMoreMenu.tsx:169
 #: src/components/_layout/LayoutRightIcons.tsx:324
 #: src/components/_layout/MoreButtonNav.tsx:138
 #: src/components/_political/message/entityLink.frontConfig.tsx:40
-#: src/components/_political/party/PartyHeader.tsx:71
+#: src/components/_political/party/PartyHeader.tsx:72
 #: src/components/_user/notification/notificationPrefs.categories.ts:184
 #: src/pages/user/[userId]/index.tsx:215
 msgid "Party"
@@ -15995,16 +16127,16 @@ msgstr "Verificare număr de telefon cerută"
 msgid "Phone verification required"
 msgstr "Verificare număr de telefon necesară"
 
-#: src/components/_economy/company/CompanyRoom.tsx:364
+#: src/components/_economy/company/CompanyRoom.tsx:372
 msgid "Pick"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:524
+#: src/components/_economy/company/RoomTraining.tsx:537
 #: src/components/_economy/employee/TrainingDraftModal.tsx:786
 msgid "Pick {cardTitle}"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:377
+#: src/components/_economy/employee/EmployeeList.tsx:376
 #: src/components/_economy/employee/RecruitModal.tsx:322
 msgid "Pick a candidate"
 msgstr ""
@@ -16015,9 +16147,9 @@ msgstr ""
 msgid "Pick a candidate!"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoom.tsx:244
-#: src/components/_economy/company/CompanyRoomPanels.tsx:324
-#: src/components/_economy/company/RoomTraining.tsx:526
+#: src/components/_economy/company/CompanyRoom.tsx:252
+#: src/components/_economy/company/CompanyRoomPanels.tsx:403
+#: src/components/_economy/company/RoomTraining.tsx:539
 #: src/components/_economy/employee/EmployeeModal.tsx:398
 #: src/components/_economy/employee/TrainingDraftModal.tsx:788
 #: src/components/_economy/employee/TrainingTiles.tsx:109
@@ -16053,11 +16185,11 @@ msgstr ""
 msgid "Pick any article"
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:267
+#: src/components/_economy/company/RoomRecruiting.tsx:294
 msgid "Pick one"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:438
+#: src/components/_economy/company/RoomTraining.tsx:442
 #: src/components/_economy/employee/TrainingDraftModal.tsx:683
 msgid "Pick one, the others are lost."
 msgstr ""
@@ -16151,7 +16283,7 @@ msgstr ""
 msgid "Players can share an IP address if they have been registered as a \"Family Group\". This status must be requested in advance with a \"Family group\" ticket, confirmed by every player named in it. Group members are prohibited from:"
 msgstr ""
 
-#: src/components/_political/region/RegionHeader.tsx:109
+#: src/components/_political/region/RegionHeader.tsx:137
 msgid "Players currently in this region."
 msgstr ""
 
@@ -16159,7 +16291,7 @@ msgstr ""
 msgid "Players watching this battle right now (refreshes every 30 seconds)."
 msgstr ""
 
-#: src/components/_political/region/RegionHeader.tsx:98
+#: src/components/_political/region/RegionHeader.tsx:126
 msgid "Players whose home is this region."
 msgstr ""
 
@@ -16258,9 +16390,9 @@ msgid "Popular Article"
 msgstr "Articol Popular"
 
 #: src/components/_layout/map.frontConfig.tsx:57
-#: src/components/_political/region/RegionHeader.tsx:105
-#: src/components/_political/region/RegionHeader.tsx:108
-#: src/components/_political/region/RegionTooltip.tsx:112
+#: src/components/_political/region/RegionHeader.tsx:133
+#: src/components/_political/region/RegionHeader.tsx:136
+#: src/components/_political/region/RegionTooltip.tsx:114
 msgid "Population"
 msgstr ""
 
@@ -16571,7 +16703,7 @@ msgstr "Doar profesioniști"
 msgid "Probability of landing a critical hit"
 msgstr "Șansa de a nimeri o lovitură critică"
 
-#: src/components/_economy/company/ProduceButton.tsx:98
+#: src/components/_economy/company/ProduceButton.tsx:88
 #: src/components/_economy/company/StockButton.tsx:65
 #: src/components/_user/mission/mission.frontConfig.tsx:731
 msgid "Produce"
@@ -16589,11 +16721,11 @@ msgstr "Produ la toate"
 msgid "Produced from Wood"
 msgstr ""
 
-#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:75
+#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:76
 msgid "Produced item"
 msgstr "Obiectul produs"
 
-#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:62
+#: src/components/_economy/company/CompanyChangeItemFormModal.tsx:63
 msgid "Produced item changed!"
 msgstr "Obiectul produs a fost schimbat!"
 
@@ -16671,13 +16803,13 @@ msgstr "Doar profesioniști"
 msgid "Professionals only (5+ rep)"
 msgstr "Doar profesioniști (reputație peste 5)"
 
-#: src/components/_military/mu/MuHeader.tsx:168
+#: src/components/_military/mu/MuHeader.tsx:174
 #: src/components/_military/tournament/TournamentHeader.tsx:141
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:88
-#: src/components/_political/alliance/AllianceHeader.tsx:104
+#: src/components/_political/alliance/AllianceHeader.tsx:133
 #: src/components/_political/country/CountryHeader.tsx:87
-#: src/components/_political/party/PartyHeader.tsx:95
-#: src/components/_political/region/RegionHeader.tsx:60
+#: src/components/_political/party/PartyHeader.tsx:96
+#: src/components/_political/region/RegionHeader.tsx:70
 #: src/components/_user/user/MyAvatar.tsx:29
 #: src/components/_user/user/UserHeader.tsx:166
 msgid "Profile"
@@ -16749,7 +16881,7 @@ msgid "Propose defensive pact"
 msgstr ""
 
 #: src/components/_political/allianceLaw/AllianceLawFormModal.tsx:198
-#: src/components/_political/law/LawFormModal.tsx:483
+#: src/components/_political/law/LawFormModal.tsx:509
 msgid "Propose law"
 msgstr "Propune lege"
 
@@ -16853,8 +16985,8 @@ msgstr ""
 msgid "Question"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:474
-#: src/components/_economy/inventory/case/OpenCaseModal.tsx:580
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:484
+#: src/components/_economy/inventory/case/OpenCaseModal.tsx:572
 msgid "Quick animation"
 msgstr ""
 
@@ -16930,7 +17062,7 @@ msgstr "Recompense clasament"
 msgid "Rankings"
 msgstr "Clasamente"
 
-#: src/components/_layout/LayoutMoreMenu.tsx:157
+#: src/components/_layout/LayoutMoreMenu.tsx:197
 #: src/components/_layout/LayoutRightIcons.tsx:335
 msgid "Ranks"
 msgstr "Clasament"
@@ -17149,7 +17281,7 @@ msgstr "Contraamiral"
 #: src/components/_political/allianceLaw/AllianceLaw.tsx:79
 #: src/components/_political/allianceLaw/AllianceLawFormModal.tsx:134
 #: src/components/_political/law/Law.tsx:84
-#: src/components/_political/law/LawFormModal.tsx:242
+#: src/components/_political/law/LawFormModal.tsx:261
 msgid "Reason"
 msgstr "Motiv"
 
@@ -17195,9 +17327,9 @@ msgstr "Regiuni recomandate"
 msgid "Recruit"
 msgstr "Recrut"
 
-#: src/components/_economy/company/CompanyRoom.tsx:366
-#: src/components/_economy/company/RoomRecruiting.tsx:128
-#: src/components/_economy/employee/EmployeeList.tsx:380
+#: src/components/_economy/company/CompanyRoom.tsx:374
+#: src/components/_economy/company/RoomRecruiting.tsx:134
+#: src/components/_economy/employee/EmployeeList.tsx:379
 #: src/components/_economy/employee/RecruitModal.tsx:351
 #: src/components/_economy/employee/RecruitModal.tsx:500
 msgctxt "verb: hire employees"
@@ -17216,7 +17348,7 @@ msgstr ""
 msgid "Recruiting costs <0>Energy</0>."
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:195
+#: src/components/_economy/company/RoomRecruiting.tsx:204
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:165
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:200
 #: src/components/_economy/employee/RecruitModal.tsx:394
@@ -17316,12 +17448,12 @@ msgstr "Regenerează <0>{0}</0> la consum"
 
 #: src/components/_economy/company/CompanyHeader.tsx:41
 #: src/components/_economy/employee/employeeStats.tsx:506
-#: src/components/_military/mu/MuHeader.tsx:131
+#: src/components/_military/mu/MuHeader.tsx:132
 #: src/components/_military/mu/MuTooltip.tsx:109
 #: src/components/_political/map/MapMenu.tsx:264
 #: src/components/_political/message/entityLink.frontConfig.tsx:38
 #: src/components/_political/party/PartyFormModal.tsx:107
-#: src/components/_political/party/PartyHeader.tsx:87
+#: src/components/_political/party/PartyHeader.tsx:88
 #: src/components/_political/party/PartyTooltip.tsx:93
 msgid "Region"
 msgstr "Regiune"
@@ -17338,7 +17470,7 @@ msgstr "Regiunea se revoltă!"
 msgid "Region liberated"
 msgstr "Regiune eliberată"
 
-#: src/components/_political/region/RegionHeader.tsx:54
+#: src/components/_political/region/RegionHeader.tsx:64
 msgid "Region of"
 msgstr ""
 
@@ -17455,6 +17587,10 @@ msgstr "Respinsă"
 
 #: src/components/_other/ticket/ticket.hooks.ts:94
 msgid "Relationship"
+msgstr ""
+
+#: src/components/_political/region/RegionHandover.tsx:74
+msgid "Release"
 msgstr ""
 
 #: src/components/_military/muLeague/MuLeagueBoard.tsx:113
@@ -17600,7 +17736,7 @@ msgstr "Eliminat din Unitatea Militară"
 msgid "Removed from saved"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:383
+#: src/components/_economy/company/CompanyDropdown.tsx:358
 #: src/components/_economy/employee/EmployeeModal.tsx:414
 #: src/components/_economy/employee/EmployeeRenameModal.tsx:83
 #: src/components/_political/government/Government.tsx:220
@@ -17644,7 +17780,7 @@ msgstr ""
 msgid "Reopened"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:338
+#: src/components/_economy/company/CompanyDropdown.tsx:313
 msgid "Reorder"
 msgstr ""
 
@@ -17781,7 +17917,7 @@ msgstr ""
 msgid "Requirements"
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:254
+#: src/components/_economy/company/RoomRecruiting.tsx:272
 #: src/components/_economy/employee/training.frontConfig.tsx:153
 msgid "Reroll"
 msgstr ""
@@ -17837,12 +17973,12 @@ msgid "Reshuffle in"
 msgstr "Redistribuire în"
 
 #: src/components/_layout/map.frontConfig.tsx:63
-#: src/components/_political/region/RegionHeader.tsx:94
-#: src/components/_political/region/RegionHeader.tsx:97
+#: src/components/_political/region/RegionHeader.tsx:122
+#: src/components/_political/region/RegionHeader.tsx:125
 msgid "Residents"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:538
+#: src/components/_economy/company/CompanyDropdown.tsx:513
 msgid "Resign from this position?"
 msgstr ""
 
@@ -17886,7 +18022,7 @@ msgstr ""
 msgid "Resolved"
 msgstr ""
 
-#: src/components/_political/region/RegionTooltip.tsx:153
+#: src/components/_political/region/RegionTooltip.tsx:155
 msgid "Resource"
 msgstr ""
 
@@ -18009,7 +18145,7 @@ msgstr "Răsplată"
 
 #: src/components/_other/seasonalEvent/EventShop.tsx:65
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:281
-#: src/components/_other/tour/TutorialStep.tsx:543
+#: src/components/_other/tour/TutorialStep.tsx:564
 msgid "Reward claimed"
 msgstr ""
 
@@ -18197,7 +18333,7 @@ msgctxt "avatar ring color"
 msgid "Rose"
 msgstr ""
 
-#: src/components/_economy/company/RoomRecruiting.tsx:191
+#: src/components/_economy/company/RoomRecruiting.tsx:200
 #: src/components/_economy/employee/RecruitModal.tsx:391
 msgid "Roster"
 msgstr ""
@@ -18252,7 +18388,7 @@ msgstr "Runda pe cale să se termine"
 msgid "Round ended"
 msgstr "Runda s-a încheiat"
 
-#: src/components/_military/battle/BattleSystem.tsx:820
+#: src/components/_military/battle/BattleSystem.tsx:495
 msgid "Round ETA"
 msgstr "Timp rămas estimat"
 
@@ -18274,7 +18410,7 @@ msgid "Rounds Won"
 msgstr "Runde câștigate"
 
 #: src/components/_layout/LayoutLeftIcons.tsx:204
-#: src/components/_layout/LayoutMoreMenu.tsx:243
+#: src/components/_layout/LayoutMoreMenu.tsx:265
 #: src/components/_user/auth/WelcomeModal.tsx:234
 msgid "Rules"
 msgstr "Reguli"
@@ -18297,6 +18433,10 @@ msgstr ""
 #: src/components/_user/avatarRing/avatarRing.frontConfig.tsx:72
 msgctxt "avatar ring"
 msgid "Sakura"
+msgstr ""
+
+#: src/components/_political/region/RegionHandover.tsx:63
+msgid "Sale"
 msgstr ""
 
 #: src/components/_economy/employee/employee.traitMeta.ts:146
@@ -18393,6 +18533,7 @@ msgstr ""
 msgid "Santa Trousers"
 msgstr ""
 
+#: src/components/_common/DiscordLinkModal.tsx:85
 #: src/components/_economy/company/CompanyReorderModal.tsx:135
 #: src/components/_economy/employee/TeamBuilder.tsx:573
 #: src/components/_economy/employee/WorkforceReorganize.tsx:712
@@ -18421,7 +18562,7 @@ msgstr ""
 msgid "Save poll"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:578
+#: src/components/_economy/company/CompanyRooms.tsx:637
 #: src/components/_economy/employee/TeamBuilder.tsx:691
 #: src/components/_economy/employee/WorkforceReorganize.tsx:357
 msgid "Save this setup?"
@@ -18536,7 +18677,7 @@ msgid "Sealed Flask"
 msgstr ""
 
 #: src/components/_other/rankingSnapshot/RankingHistoryContent.tsx:346
-#: src/components/_political/law/LawFormModal.tsx:413
+#: src/components/_political/law/LawFormModal.tsx:438
 msgid "Search a military unit..."
 msgstr ""
 
@@ -18615,7 +18756,7 @@ msgstr ""
 msgid "Select a country"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:379
+#: src/components/_political/law/LawFormModal.tsx:404
 #: src/components/_political/partyMotion/PartyMotionFormModal.tsx:166
 msgid "Select a government type"
 msgstr ""
@@ -18628,7 +18769,7 @@ msgstr "Selectează o locație"
 msgid "Select a region"
 msgstr "Selectați o regiune"
 
-#: src/components/_political/law/LawFormModal.tsx:438
+#: src/components/_political/law/LawFormModal.tsx:463
 msgid "Select a State Army"
 msgstr ""
 
@@ -18654,8 +18795,8 @@ msgstr "Selectează copertă"
 msgid "Select law type"
 msgstr "Selectează tip lege"
 
-#: src/components/_political/law/LawFormModal.tsx:276
-#: src/components/_political/law/LawFormModal.tsx:358
+#: src/components/_political/law/LawFormModal.tsx:295
+#: src/components/_political/law/LawFormModal.tsx:383
 msgid "Select map accent"
 msgstr "Selectează tentă"
 
@@ -18686,7 +18827,7 @@ msgstr "Antreprenoriat"
 msgid "Sell an item"
 msgstr ""
 
-#: src/components/_economy/company/CompanyDropdown.tsx:575
+#: src/components/_economy/company/CompanyDropdown.tsx:550
 msgid "Sell company? Its employees will be let go and their tools returned to your inventory."
 msgstr ""
 
@@ -18874,9 +19015,9 @@ msgid "Setting up"
 msgstr ""
 
 #: src/components/_layout/LayoutLeftIcons.tsx:191
-#: src/components/_layout/LayoutMoreMenu.tsx:227
+#: src/components/_layout/LayoutMoreMenu.tsx:280
 #: src/components/_layout/SettingsModal.tsx:13
-#: src/components/_military/mu/MuHeader.tsx:216
+#: src/components/_military/mu/MuHeader.tsx:222
 #: src/components/_user/user/MyAvatar.tsx:53
 #: src/components/_user/user/UserHeader.tsx:265
 msgid "Settings"
@@ -19120,11 +19261,11 @@ msgstr ""
 msgid "Skip"
 msgstr ""
 
-#: src/components/_other/tour/TutorialStep.tsx:606
+#: src/components/_other/tour/TutorialStep.tsx:627
 msgid "Skip guide"
 msgstr ""
 
-#: src/components/_other/tour/TutorialStep.tsx:459
+#: src/components/_other/tour/TutorialStep.tsx:480
 msgid "Skip this guide?"
 msgstr ""
 
@@ -19145,7 +19286,7 @@ msgstr ""
 msgid "Slots"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:846
+#: src/components/_social/Tiptap.tsx:792
 msgid "Small"
 msgstr ""
 
@@ -19190,7 +19331,7 @@ msgstr ""
 msgid "Social & Messages"
 msgstr "Social & Mesaje"
 
-#: src/components/_layout/LayoutMoreMenu.tsx:255
+#: src/components/_layout/LayoutMoreMenu.tsx:258
 msgid "Socials"
 msgstr ""
 
@@ -19206,7 +19347,7 @@ msgstr ""
 msgid "Some need your attention to get the best out of them."
 msgstr ""
 
-#: src/components/_economy/company/CompanyList.tsx:182
+#: src/components/_economy/company/BuildCompanyButton.tsx:55
 msgid "Some of your companies are disabled."
 msgstr "Ai companii dezactivate."
 
@@ -19302,7 +19443,7 @@ msgstr ""
 msgid "Spent when moving on the map: 10 points per region crossed. The regions your stamina can't cover are paid in oil. It refills 10 points an hour and cannot be raised with skill points."
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:1015
+#: src/components/_social/Tiptap.tsx:961
 msgid "Spoiler"
 msgstr ""
 
@@ -19462,7 +19603,7 @@ msgid "State Armies"
 msgstr ""
 
 #: src/components/_military/mu/muType.frontConfig.tsx:33
-#: src/components/_political/law/LawFormModal.tsx:437
+#: src/components/_political/law/LawFormModal.tsx:462
 msgid "State Army"
 msgstr ""
 
@@ -19544,7 +19685,7 @@ msgstr "Friptură"
 msgid "Steel"
 msgstr "Oțel"
 
-#: src/components/_other/tour/TutorialStep.tsx:591
+#: src/components/_other/tour/TutorialStep.tsx:612
 msgid "Step reward"
 msgstr ""
 
@@ -19673,7 +19814,7 @@ msgid "Support"
 msgstr ""
 
 #: src/components/_layout/LayoutLeftIcons.tsx:81
-#: src/components/_layout/LayoutMoreMenu.tsx:235
+#: src/components/_layout/LayoutMoreMenu.tsx:272
 #: src/pages/banned.tsx:330
 #: src/pages/support/index.tsx:40
 msgctxt "help desk"
@@ -19842,7 +19983,7 @@ msgstr ""
 msgid "System revolt"
 msgstr "Revoltă de sistem"
 
-#: src/components/_social/Tiptap.tsx:1048
+#: src/components/_social/Tiptap.tsx:994
 msgid "Table"
 msgstr ""
 
@@ -19850,7 +19991,7 @@ msgstr ""
 msgid "Take a free desk"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoomPanels.tsx:375
+#: src/components/_economy/company/CompanyRoomPanels.tsx:455
 msgid "Take a free seat"
 msgstr ""
 
@@ -19911,6 +20052,11 @@ msgstr ""
 msgid "Taken: a swap is the only way in"
 msgstr ""
 
+#. placeholder {0}: formatDay(dates.offersAt)
+#: src/components/_political/region/RegionHandover.tsx:118
+msgid "Takes offers in <0/> ({0})"
+msgstr ""
+
 #: src/components/_economy/manager/ManagerOfferList.tsx:111
 msgid "Taking another position will make you leave this one!"
 msgstr ""
@@ -19931,7 +20077,7 @@ msgstr "Tanc"
 msgid "Tap a battle to join it."
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:487
+#: src/components/_economy/company/RoomTraining.tsx:500
 #: src/components/_economy/employee/TrainingDraftModal.tsx:743
 msgid "Tap a card to look at it."
 msgstr ""
@@ -19972,7 +20118,7 @@ msgstr ""
 msgid "Tap someone to move them"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:723
+#: src/components/_economy/company/CompanyRooms.tsx:803
 msgid "Tap someone to swap with, or a free seat"
 msgstr ""
 
@@ -20001,19 +20147,23 @@ msgstr ""
 msgid "Tap Work. It costs <0>Energy</0>."
 msgstr ""
 
+#: src/components/_economy/company/companyTutoSteps.tsx:75
+msgid "Tap your company to open it."
+msgstr ""
+
 #: src/components/_other/tour/tuto.frontConfig.tsx:415
 msgid "Tap your country's conversation."
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:255
+#: src/components/_political/law/LawFormModal.tsx:274
 msgid "Target country"
 msgstr "Țară target"
 
-#: src/components/_political/law/LawFormModal.tsx:293
+#: src/components/_political/law/LawFormModal.tsx:312
 msgid "Target region"
 msgstr "Regiune target"
 
-#: src/components/_political/law/LawFormModal.tsx:371
+#: src/components/_political/law/LawFormModal.tsx:396
 msgid "Target user"
 msgstr "Jucător target"
 
@@ -20030,7 +20180,7 @@ msgstr ""
 msgid "Tax included: {0} goes to the seller and {tax} of market tax ({taxRate}%) to your country."
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:313
+#: src/components/_political/law/LawFormModal.tsx:338
 msgid "Tax type"
 msgstr "Tip taxă"
 
@@ -20373,7 +20523,7 @@ msgstr ""
 msgid "The golden hour"
 msgstr ""
 
-#: src/components/_political/law/LawFormModal.tsx:399
+#: src/components/_political/law/LawFormModal.tsx:424
 msgid "The government type changed less than {GOV_TYPE_CHANGE_COOLDOWN_DAYS} days ago. It can change again <0/>."
 msgstr ""
 
@@ -20926,8 +21076,8 @@ msgstr ""
 msgid "This action will submit your MU bid for this contract."
 msgstr "Această acțiune trimite oferta UM tale pentru acest contract."
 
-#: src/components/_military/battle/BattleSystem.tsx:882
-#: src/components/_military/battle/BattleSystem.tsx:900
+#: src/components/_military/battle/BountySideIndicators.tsx:67
+#: src/components/_military/battle/BountySideIndicators.tsx:85
 msgid "This bounty is reserved for nationals only."
 msgstr "Răsplată doar pentru cetățenii țării."
 
@@ -20940,7 +21090,7 @@ msgstr ""
 msgid "This company has no employees"
 msgstr ""
 
-#: src/components/_economy/employee/EmployeeList.tsx:273
+#: src/components/_economy/employee/EmployeeList.tsx:272
 msgid "This company is disabled and earns nothing. Once re-enabled, it would earn this much a day."
 msgstr ""
 
@@ -21224,7 +21374,7 @@ msgstr "Timpul să produci!"
 msgid "Time to retire"
 msgstr ""
 
-#: src/components/_social/Tiptap.tsx:845
+#: src/components/_social/Tiptap.tsx:791
 msgid "Tiny"
 msgstr ""
 
@@ -21317,7 +21467,7 @@ msgstr ""
 msgid "To confirm"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:447
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:457
 msgid "To open"
 msgstr ""
 
@@ -21353,7 +21503,7 @@ msgstr ""
 msgid "Tome of Tides"
 msgstr ""
 
-#: src/components/_user/modals/DailyRewardModal.tsx:469
+#: src/components/_user/modals/DailyRewardModal.tsx:490
 msgid "Tomorrow"
 msgstr ""
 
@@ -21382,7 +21532,7 @@ msgstr ""
 msgid "Tool bonus"
 msgstr ""
 
-#: src/components/_economy/inventory/CraftModal.tsx:167
+#: src/components/_economy/inventory/CraftModal.tsx:199
 msgid "Tool crafted"
 msgstr ""
 
@@ -21427,10 +21577,14 @@ msgid "Toolboxes per day"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:45
-#: src/components/_economy/inventory/CraftModal.tsx:110
+#: src/components/_economy/inventory/CraftModal.tsx:141
 #: src/components/_economy/inventory/Inventory.tsx:803
 #: src/components/_economy/inventory/ItemGridFilters.tsx:243
 msgid "Tools"
+msgstr ""
+
+#: src/components/_economy/inventory/CraftModal.tsx:199
+msgid "Tools crafted"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeToolSlot.tsx:247
@@ -21529,11 +21683,11 @@ msgstr ""
 msgid "Total"
 msgstr "Total"
 
-#: src/components/_military/battle/BattleSystem.tsx:732
+#: src/components/_military/battle/BattleSystem.tsx:427
 msgid "Total {threshold}+"
 msgstr ""
 
-#: src/components/_economy/inventory/case/OpenCaseModal.tsx:597
+#: src/components/_economy/inventory/case/OpenCaseModal.tsx:589
 msgid "Total cases opened"
 msgstr "Total cutii deschise"
 
@@ -21663,16 +21817,16 @@ msgstr "Tranzacționare"
 msgid "Trading transaction"
 msgstr "Tranzacție"
 
-#: src/components/_economy/company/CompanyRoom.tsx:244
-#: src/components/_economy/company/CompanyRoomPanels.tsx:326
+#: src/components/_economy/company/CompanyRoom.tsx:252
+#: src/components/_economy/company/CompanyRoomPanels.tsx:405
 #: src/components/_economy/employee/EmployeeModal.tsx:400
 #: src/components/_economy/employee/TrainingDraftModal.tsx:649
 #: src/components/_economy/employee/TrainingTiles.tsx:109
 msgid "Train"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:302
-#: src/components/_economy/company/RoomTraining.tsx:427
+#: src/components/_economy/company/RoomTraining.tsx:304
+#: src/components/_economy/company/RoomTraining.tsx:431
 msgid "Train {name}"
 msgstr ""
 
@@ -21684,7 +21838,7 @@ msgstr ""
 msgid "Train Employees"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:302
+#: src/components/_economy/company/RoomTraining.tsx:304
 #: src/components/_economy/employee/TrainingDraftModal.tsx:325
 msgid "Train next"
 msgstr ""
@@ -21710,13 +21864,13 @@ msgstr ""
 msgid "Training can teach them new traits."
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:442
+#: src/components/_economy/company/RoomTraining.tsx:446
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:161
 #: src/components/_economy/employee/TrainingDraftModal.tsx:689
 msgid "Training cards"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:432
+#: src/components/_economy/company/RoomTraining.tsx:436
 #: src/components/_economy/employee/TrainingDraftModal.tsx:677
 msgid "Training complete."
 msgstr ""
@@ -21733,7 +21887,7 @@ msgstr ""
 msgid "Training history"
 msgstr ""
 
-#: src/components/_economy/company/RoomTraining.tsx:265
+#: src/components/_economy/company/RoomTraining.tsx:267
 #: src/components/_economy/employee/employeeTags.tsx:60
 #: src/components/_economy/employee/EmployeeTooltip.tsx:139
 #: src/components/_economy/employee/TrainingCard.tsx:477
@@ -21766,9 +21920,9 @@ msgstr ""
 msgid "Transac."
 msgstr "Transac."
 
-#: src/components/_military/mu/MuHeader.tsx:192
+#: src/components/_military/mu/MuHeader.tsx:198
 #: src/components/_political/country/CountryHeader.tsx:106
-#: src/components/_political/party/PartyHeader.tsx:125
+#: src/components/_political/party/PartyHeader.tsx:126
 #: src/pages/market/index.tsx:86
 #: src/pages/user/[userId]/index.tsx:260
 msgid "Transactions"
@@ -21863,7 +22017,7 @@ msgstr ""
 msgid "Two new habits"
 msgstr ""
 
-#: src/components/_military/mu/MuHeader.tsx:120
+#: src/components/_military/mu/MuHeader.tsx:121
 #: src/components/_military/mu/MuTooltip.tsx:89
 #: src/components/_military/tournament/TournamentHeader.tsx:45
 msgid "Type"
@@ -22069,8 +22223,8 @@ msgstr "Îmbunătățește o companie"
 msgid "Upgrade Company"
 msgstr "Îmbunătățește compania"
 
-#: src/components/_other/upgrade/Upgrade.tsx:128
-#: src/components/_other/upgrade/UpgradeModal.tsx:312
+#: src/components/_other/upgrade/Upgrade.tsx:137
+#: src/components/_other/upgrade/UpgradeModal.tsx:348
 msgid "Upgrade cost"
 msgstr ""
 
@@ -22083,7 +22237,7 @@ msgid "Upgrade the break room"
 msgstr ""
 
 #. placeholder {0}: currentLevel + 1
-#: src/components/_other/upgrade/UpgradeModal.tsx:412
+#: src/components/_other/upgrade/UpgradeModal.tsx:285
 msgid "Upgrade to {0}"
 msgstr ""
 
@@ -22091,18 +22245,18 @@ msgstr ""
 msgid "Upgrade your skills!"
 msgstr "Crește competențele!"
 
-#: src/components/_economy/company/CompanyDropdown.tsx:416
+#: src/components/_economy/company/CompanyDropdown.tsx:391
 #: src/components/_economy/company/CompanyModal.tsx:79
 #: src/components/_economy/company/CompanyTags.tsx:189
 #: src/components/_economy/company/CompanyTooltip.tsx:79
 #: src/components/_military/mu/MuTooltip.tsx:139
-#: src/components/_political/region/RegionTooltip.tsx:178
+#: src/components/_political/region/RegionTooltip.tsx:180
 #: src/pages/company/[companyId]/index.tsx:43
 #: src/pages/region/[regionId]/index.tsx:53
 msgid "Upgrades"
 msgstr "Îmbunătățiri"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:351
+#: src/components/_other/upgrade/UpgradeModal.tsx:378
 #: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:39
 #: src/components/_political/country/CountryUpkeepPanel.tsx:111
 #: src/components/_political/country/CountryUpkeepPanel.tsx:253
@@ -22648,7 +22802,7 @@ msgstr ""
 msgid "Wait it out"
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:505
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:515
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:411
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:474
 #: src/components/_other/ticket/ticket.hooks.ts:180
@@ -22906,7 +23060,7 @@ msgstr ""
 msgid "When negative, once per day"
 msgstr ""
 
-#: src/components/_military/battle/BattleSystem.tsx:694
+#: src/components/_military/battle/BattleSystem.tsx:389
 msgid "When the timer ends, the side with the most damages wins the tick."
 msgstr ""
 
@@ -22940,7 +23094,7 @@ msgid "Whole MU, from place {paidPlaces} to 1st in a full group."
 msgstr ""
 
 #: src/components/_political/allianceLaw/AllianceLawFormModal.tsx:135
-#: src/components/_political/law/LawFormModal.tsx:243
+#: src/components/_political/law/LawFormModal.tsx:262
 msgid "Why do you want to propose this law?"
 msgstr "Care este motivul legii?"
 
@@ -23051,7 +23205,7 @@ msgstr ""
 msgid "Women only."
 msgstr ""
 
-#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:609
+#: src/components/_economy/caseBattle/CaseBattleOpenModal.tsx:619
 #: src/components/_economy/caseBattle/CaseBattleStats.tsx:24
 #: src/components/_political/region/ResistanceBar.tsx:121
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:163
@@ -23168,7 +23322,7 @@ msgstr ""
 msgid "Wow congratulations! Anyway have you considered buying premium?"
 msgstr "Wow felicitări! Mă rog, te-ai gândit să cumperi plan Susținător?"
 
-#: src/components/_political/law/LawFormModal.tsx:231
+#: src/components/_political/law/LawFormModal.tsx:250
 #: src/components/_political/law/LawList.tsx:41
 msgid "Write a law"
 msgstr "Propune o lege"
@@ -23183,6 +23337,11 @@ msgstr ""
 
 #: src/components/_other/tour/tuto.frontConfig.tsx:431
 msgid "Written by players. Tap News."
+msgstr ""
+
+#: src/components/_social/ArticleForm.tsx:331
+#: src/components/_social/ArticleTags.tsx:101
+msgid "Written with AI"
 msgstr ""
 
 #: src/components/_user/userReports/userReports.hooks.ts:23
@@ -23209,7 +23368,7 @@ msgstr ""
 msgid "Xenophobe"
 msgstr ""
 
-#: src/components/_layout/LayoutMoreMenu.tsx:172
+#: src/components/_layout/LayoutMoreMenu.tsx:160
 #: src/components/_layout/LayoutRightIcons.tsx:348
 msgid "Xmas"
 msgstr ""
@@ -23248,7 +23407,7 @@ msgstr ""
 msgid "Yesterday"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRoom.tsx:590
+#: src/components/_economy/company/CompanyRoom.tsx:598
 #: src/components/_other/ticket/MyTicketThread.tsx:303
 #: src/components/_other/ticket/TicketMessageItem.tsx:235
 msgid "You"
@@ -23259,7 +23418,7 @@ msgid "You already got its reward."
 msgstr ""
 
 #. placeholder {0}: companiesLimit ?? 1
-#: src/components/_economy/company/CompanyDropdown.tsx:410
+#: src/components/_economy/company/CompanyDropdown.tsx:385
 msgid "You already have {0} active companies. Disable one first."
 msgstr "Deja deții {0} companii active. Întâi dezactivează una."
 
@@ -23301,7 +23460,7 @@ msgstr "Ești deja vice președintele altei țări. Întăi demisionează."
 msgid "You are here"
 msgstr ""
 
-#: src/pages/companies.tsx:90
+#: src/components/_economy/manager/MyJobSection.tsx:59
 msgid "You are jobless"
 msgstr "Ești șomer"
 
@@ -23392,7 +23551,7 @@ msgid "You can report again <0/>."
 msgstr ""
 
 #. placeholder {0}: getTimeAgo(managerLockedUntil, 'fromNow')
-#: src/components/_economy/company/CompanyDropdown.tsx:546
+#: src/components/_economy/company/CompanyDropdown.tsx:521
 msgid "You can resign {0}"
 msgstr ""
 
@@ -23804,7 +23963,7 @@ msgid "You were so close"
 msgstr "Erai așa de aproape"
 
 #. placeholder {0}: muTypesConfig.memberTypeLockDays
-#: src/components/_military/mu/MuDropdown.tsx:170
+#: src/components/_military/mu/MuDropdown.tsx:184
 msgid "You will only be able to join {typeName} or Paramilitary Military Units for {0} days."
 msgstr ""
 
@@ -23846,7 +24005,7 @@ msgstr "Ai câștigat un turneu pe UM"
 msgid "You worked 100 times"
 msgstr "Ai muncit de 100 de ori"
 
-#: src/components/_user/modals/DailyRewardModal.tsx:465
+#: src/components/_user/modals/DailyRewardModal.tsx:486
 msgid "You're #{rank} today"
 msgstr ""
 
@@ -24280,7 +24439,7 @@ msgstr "Planul Susținător a fost activat!"
 msgid "Your premium subscription has expired!"
 msgstr "Planul Susținător a expirat!"
 
-#: src/components/_other/tour/TutorialStep.tsx:460
+#: src/components/_other/tour/TutorialStep.tsx:481
 msgid "Your progress is kept. Finish it later to earn the reward."
 msgstr ""
 
