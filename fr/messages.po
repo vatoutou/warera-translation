@@ -38,7 +38,7 @@ msgid " - Low-wage labor (lower than 0.8x and above 1.2x the normal salary)"
 msgstr " - Main-d’œuvre à bas salaire (inférieur à 0,8 fois et supérieur à 1,2 fois le salaire normal)"
 
 #. placeholder {0}: user.data.mute.reason
-#: src/components/_user/user/UserHeader.tsx:458
+#: src/components/_user/user/UserHeader.tsx:459
 msgid " - Reason: {0}"
 msgstr " - Raison: {0}"
 
@@ -101,7 +101,7 @@ msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# jour} other {# jours}}"
 
 #. placeholder {0}: moves.length
-#: src/components/_economy/company/CompanyRooms.tsx:548
+#: src/components/_economy/company/CompanyRooms.tsx:579
 #: src/components/_economy/employee/TeamBuilder.tsx:692
 #: src/components/_economy/employee/WorkforceReorganize.tsx:359
 msgid "{0, plural, one {# employee changes company.} other {# employees change company.}} Their time in the company starts over."
@@ -232,8 +232,10 @@ msgstr "{0} de recettes liées au développement issu des régions légitimes"
 msgid "{0} energy for the update, once per account."
 msgstr "{0} d'énergie pour la mise à jour, une fois par compte."
 
+#. placeholder {0}: leveling.freeReset
 #. placeholder {0}: user.data.leveling.freeReset
-#: src/components/_user/user/UserSkills.tsx:266
+#: src/components/_user/user/UserSkills.tsx:292
+#: src/components/_user/user/UserSkillsLine.tsx:72
 msgid "{0} Free"
 msgstr "{0} Gratuit"
 
@@ -352,7 +354,7 @@ msgid "{0}/{1} left today"
 msgstr "{0}/{1} restants aujourd’hui"
 
 #. placeholder {0}: upkeepScale * 100
-#: src/components/_other/upgrade/UpgradeModal.tsx:354
+#: src/components/_other/upgrade/UpgradeModal.tsx:356
 msgid "{0}% of country development"
 msgstr ""
 
@@ -362,7 +364,7 @@ msgid "{0}% of invested"
 msgstr "{0}% de l'investissement"
 
 #. placeholder {0}: upkeepScale * 100
-#: src/components/_other/upgrade/UpgradeModal.tsx:358
+#: src/components/_other/upgrade/UpgradeModal.tsx:360
 msgid "{0}% of region development"
 msgstr ""
 
@@ -4403,12 +4405,12 @@ msgstr "Accepter de faire la paix avec l'autre pays"
 msgid "Accepted"
 msgstr "Acceptée"
 
-#: src/components/_military/battle/BattleHeader.tsx:170
+#: src/components/_military/battle/BattleHeader.tsx:177
 msgid "Access war"
 msgstr "Accéder à la guerre"
 
 #: src/components/_economy/inventoryAccount/InventoryAccountPanel.tsx:29
-#: src/components/_military/mu/MuHeader.tsx:185
+#: src/components/_military/mu/MuHeader.tsx:186
 #: src/components/_political/country/CountryHeader.tsx:100
 #: src/components/_political/party/PartyHeader.tsx:113
 #: src/components/_user/user/UserHeader.tsx:180
@@ -4433,7 +4435,7 @@ msgstr "Les comptes créés uniquement pour bénéficier à un joueur, un groupe
 msgid "Actions"
 msgstr "Actions"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:182
+#: src/components/_other/upgrade/UpgradeModal.tsx:186
 msgid "Activate"
 msgstr "Activer"
 
@@ -4442,7 +4444,7 @@ msgstr "Activer"
 #: src/components/_military/mercenaryContract/MercenaryContractList.tsx:85
 #: src/components/_military/tournament/TournamentItem.tsx:73
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:45
-#: src/components/_other/upgrade/UpgradeModal.tsx:268
+#: src/components/_other/upgrade/UpgradeModal.tsx:279
 #: src/pages/banned.tsx:96
 #: src/utils/translations.tsx:313
 msgid "Active"
@@ -4478,7 +4480,7 @@ msgstr "Entreprises actives, celles qui sont inactives sont laissées de côté.
 msgid "Active construction"
 msgstr "Construction active"
 
-#: src/components/_other/upgrade/Upgrade.tsx:163
+#: src/components/_other/upgrade/Upgrade.tsx:111
 msgid "Active in"
 msgstr "Actif dans"
 
@@ -4566,7 +4568,8 @@ msgstr "Ajouter un utilisateur"
 msgid "Additional cost"
 msgstr "Coût additionnel"
 
-#: src/components/_layout/LayoutRightIcons.tsx:121
+#: src/components/_layout/LayoutMoreMenu.tsx:263
+#: src/components/_layout/LayoutRightIcons.tsx:94
 #: src/components/_layout/MoreButtonNav.tsx:62
 #: src/components/_user/user/UserBadges.tsx:115
 msgid "Admin"
@@ -4775,7 +4778,8 @@ msgstr "Toutes tes offres ont été retirées"
 msgid "All-rounder"
 msgstr ""
 
-#: src/components/_layout/LayoutRightIcons.tsx:330
+#: src/components/_layout/LayoutMoreMenu.tsx:190
+#: src/components/_layout/LayoutRightIcons.tsx:307
 #: src/components/_layout/map.frontConfig.tsx:39
 #: src/components/_military/battle/BattleDamageBonuses.tsx:92
 #: src/components/_political/alliance/AllianceHeader.tsx:65
@@ -4865,7 +4869,7 @@ msgstr "Autoriser plusieurs réponses"
 msgid "Almost feels like cheating"
 msgstr "On dirait presque de la triche"
 
-#: src/components/_layout/LoadingScreenContent.tsx:55
+#: src/components/_layout/LoadingScreenContent.tsx:53
 msgid "Almost ready..."
 msgstr "Presque prêt..."
 
@@ -5064,7 +5068,7 @@ msgstr "Apparence"
 msgid "Application fee"
 msgstr "Frais de candidature"
 
-#: src/components/_military/mu/MuHeader.tsx:179
+#: src/components/_military/mu/MuHeader.tsx:180
 #: src/components/_political/party/PartyHeader.tsx:133
 msgid "Applications"
 msgstr "Candidatures"
@@ -5393,7 +5397,7 @@ msgstr "Surenchère dépassée"
 msgid "Auction Won"
 msgstr "Enchère remportée"
 
-#: src/components/_military/battle/BattleHeader.tsx:339
+#: src/components/_military/battle/BattleHeader.tsx:348
 #: src/components/_military/battle/BattlesHeader.tsx:36
 #: src/components/_military/battle/BattleSideContractsModal.tsx:37
 msgid "Auctions"
@@ -5445,7 +5449,7 @@ msgstr "Puissance de la machine automatisée x2 quand travaille seul"
 msgid "Available again on {0}"
 msgstr "De nouveau disponible le {0}"
 
-#: src/components/_military/battle/BattleSystem.tsx:935
+#: src/components/_military/battle/BattleSystem.tsx:936
 msgid "Available in"
 msgstr "Disponible dans"
 
@@ -5561,7 +5565,7 @@ msgstr "Frères d’Armes"
 msgid "Bankruptcy"
 msgstr "Faillite"
 
-#: src/components/_user/user/UserHeader.tsx:447
+#: src/components/_user/user/UserHeader.tsx:448
 msgid "Banned"
 msgstr "Banni"
 
@@ -5957,8 +5961,8 @@ msgstr "Tu as acheté {quantity} {item} pour {price}"
 msgid "Bounty"
 msgstr "Prime"
 
-#: src/components/_military/battle/BattleSystem.tsx:945
-#: src/components/_military/battle/BattleSystem.tsx:955
+#: src/components/_military/battle/BattleSystem.tsx:946
+#: src/components/_military/battle/BattleSystem.tsx:956
 msgid "Bounty cooldown"
 msgstr "Temps de recharge de la prime"
 
@@ -6002,7 +6006,7 @@ msgstr "Ce mec a gagné le dernier tournoi."
 msgid "broken"
 msgstr "cassé"
 
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:539
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:534
 #: src/components/_economy/inventory/Inventory.tsx:883
 msgid "Broken"
 msgstr "Cassé"
@@ -6028,7 +6032,7 @@ msgstr "Budget"
 msgid "Buff ended"
 msgstr "Buff terminé"
 
-#: src/components/_user/user/UserHeader.tsx:363
+#: src/components/_user/user/UserHeader.tsx:364
 #: src/components/_user/user/UserTooltip.tsx:142
 msgid "Buff ends"
 msgstr "Le buff se termine"
@@ -6050,7 +6054,7 @@ msgstr "Buffs"
 msgid "Bug finder"
 msgstr "Dénicheur de bugs"
 
-#: src/components/_layout/LoadingScreen.tsx:139
+#: src/components/_layout/LoadingScreenContent.tsx:71
 msgid "build {build}"
 msgstr "build {build}"
 
@@ -6660,7 +6664,7 @@ msgstr ""
 msgid "Citizen identity card"
 msgstr "Carte d’identité du citoyen"
 
-#: src/components/_user/user/UserHeader.tsx:329
+#: src/components/_user/user/UserHeader.tsx:330
 msgid "Citizen since"
 msgstr "Citoyen depuis"
 
@@ -6814,8 +6818,8 @@ msgstr "Climat"
 msgid "Climber"
 msgstr "Ambitieux"
 
-#: ../__ui/src/components/Modal/Modal.tsx:342
-#: ../__ui/src/components/Window/WindowHeader.tsx:200
+#: ../__ui/src/components/Modal/Modal.tsx:347
+#: ../__ui/src/components/Window/WindowHeader.tsx:204
 #: src/components/_economy/company/CompanyCardHeader.tsx:151
 #: src/components/_economy/employee/TeamBuilder.tsx:412
 #: src/components/_other/tour/TutorialChapterEndModal.tsx:379
@@ -6831,7 +6835,7 @@ msgstr "Fermer ce ticket?"
 msgid "Close ticket"
 msgstr "Fermer le ticket"
 
-#: src/components/_economy/company/CompanyRoom.tsx:394
+#: src/components/_economy/company/CompanyRoom.tsx:397
 #: src/components/_other/ticket/ticket.hooks.ts:137
 #: src/components/_other/ticket/ticket.hooks.ts:168
 #: src/components/_other/ticket/ticket.hooks.ts:169
@@ -6925,7 +6929,7 @@ msgstr "Comique"
 msgid "Commander"
 msgstr "Commandant des armées"
 
-#: src/components/_military/mu/MuHeader.tsx:101
+#: src/components/_military/mu/MuHeader.tsx:102
 #: src/components/_military/mu/MuTooltip.tsx:103
 msgid "Commanders"
 msgstr "Commandants"
@@ -6965,7 +6969,7 @@ msgstr "Communauté"
 #: src/components/_user/user/MyAvatar.tsx:47
 #: src/components/_user/user/UserHeader.tsx:245
 #: src/components/_user/user/WealthPanel.tsx:42
-#: src/pages/companies.tsx:173
+#: src/pages/companies.tsx:174
 #: src/pages/dev/companies.tsx:83
 #: src/pages/dev/companies.tsx:94
 msgid "Companies"
@@ -7287,11 +7291,11 @@ msgstr "Contrat échoué"
 msgid "Contract rolled back"
 msgstr "Contrat annulé (rollback)"
 
-#: src/components/_military/battle/BattleHeader.tsx:346
+#: src/components/_military/battle/BattleHeader.tsx:355
 #: src/components/_military/battle/BattlesHeader.tsx:42
 #: src/components/_military/battle/BattleSideContractsModal.tsx:47
 #: src/components/_military/battle/LootSummaryRow.tsx:108
-#: src/components/_military/mu/MuHeader.tsx:205
+#: src/components/_military/mu/MuHeader.tsx:206
 #: src/components/_political/country/CountryHeader.tsx:164
 #: src/components/_political/stateArmy/stateArmy.frontConfig.tsx:23
 msgid "Contracts"
@@ -7407,7 +7411,7 @@ msgstr "Coût"
 msgid "Cost per point"
 msgstr "Coût par point"
 
-#: src/components/_economy/company/CompanyRooms.tsx:687
+#: src/components/_economy/company/CompanyRooms.tsx:721
 #: src/components/_economy/employee/TeamBuilder.tsx:765
 msgid "Could not price the other seats"
 msgstr ""
@@ -7420,7 +7424,7 @@ msgstr "Membre du Conseil à retirer"
 msgid "Counter-strike the enemy"
 msgstr "Lance une contre-attaque contre l'ennemi"
 
-#: src/components/_layout/LoadingScreenContent.tsx:24
+#: src/components/_layout/LoadingScreenContent.tsx:36
 msgid "countries"
 msgstr "pays"
 
@@ -7430,7 +7434,7 @@ msgid "Countries"
 msgstr "Pays"
 
 #: src/components/_economy/company/RecommendedCompanyRegions.tsx:156
-#: src/components/_layout/LayoutRightIcons.tsx:320
+#: src/components/_layout/LayoutRightIcons.tsx:293
 #: src/components/_layout/MoreButtonNav.tsx:129
 #: src/components/_military/battle/ActiveBattlesList.tsx:145
 #: src/components/_military/tournament/TournamentHeader.tsx:47
@@ -7568,7 +7572,7 @@ msgstr "Apprendre rapidement"
 msgid "Crayons in the corner"
 msgstr "Des crayons dans le coin"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:412
+#: src/components/_other/upgrade/UpgradeModal.tsx:414
 #: src/components/_political/chat/ChatConversationsMenu.tsx:183
 #: src/components/_user/apiToken/ApiTokenList.tsx:269
 msgid "Create"
@@ -7822,7 +7826,7 @@ msgid "Daily reward"
 msgstr "Récompense quotidienne"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:261
-#: src/components/_economy/employee/CandidateCard.tsx:186
+#: src/components/_economy/employee/CandidateCard.tsx:182
 #: src/components/_economy/employee/EmployeeModal.tsx:827
 msgid "Daily wage"
 msgstr "Salaire quotidien"
@@ -7995,7 +7999,7 @@ msgstr "Inflige quelques dégâts"
 msgid "Debuff ended"
 msgstr "Le débuff est terminé"
 
-#: src/components/_user/user/UserHeader.tsx:371
+#: src/components/_user/user/UserHeader.tsx:372
 #: src/components/_user/user/UserTooltip.tsx:150
 msgid "Debuff ends"
 msgstr "Le débuff se termine"
@@ -8004,7 +8008,7 @@ msgstr "Le débuff se termine"
 msgid "Debuffs"
 msgstr "Débuffs"
 
-#: src/components/_economy/company/CompanyRoom.tsx:227
+#: src/components/_economy/company/CompanyRoom.tsx:230
 #: src/components/_economy/company/CompanyRoomPanels.tsx:297
 msgid "Decide"
 msgstr ""
@@ -8372,7 +8376,7 @@ msgstr "Diplomatie"
 
 #: src/components/_military/battle/SetOrderFormModal.tsx:526
 #: src/components/_military/order/BattleOrderActions.tsx:71
-#: src/components/_other/upgrade/UpgradeModal.tsx:196
+#: src/components/_other/upgrade/UpgradeModal.tsx:200
 msgid "Disable"
 msgstr "Désactiver"
 
@@ -8385,12 +8389,13 @@ msgid "Disable Order"
 msgstr "Désactiver l'ordre"
 
 #: src/components/_economy/company/CompanyModal.tsx:57
-#: src/components/_economy/company/CompanyRooms.tsx:191
+#: src/components/_economy/company/CompanyRooms.tsx:194
 #: src/components/_economy/company/CompanyTags.tsx:82
 #: src/components/_economy/employee/TeamBuilder.tsx:277
 #: src/components/_economy/employee/WorkforceReorganize.tsx:509
 #: src/components/_economy/manager/ManagerOfferRow.tsx:179
-#: src/components/_other/upgrade/Upgrade.tsx:168
+#: src/components/_other/upgrade/Upgrade.tsx:116
+#: src/components/_other/upgrade/UpgradeStatus.tsx:33
 msgid "Disabled"
 msgstr "Désactivée"
 
@@ -8498,7 +8503,7 @@ msgstr "Don"
 msgid "Donation Summary"
 msgstr "Résumé des dons"
 
-#: src/components/_military/mu/MuHeader.tsx:197
+#: src/components/_military/mu/MuHeader.tsx:198
 #: src/components/_political/country/CountryHeader.tsx:112
 #: src/components/_political/party/PartyHeader.tsx:119
 msgid "Donations"
@@ -8523,7 +8528,7 @@ msgstr "Doubler la mise"
 msgid "Double or nothing: flip a coin with them"
 msgstr "Quitte ou double: joue à pile ou face avec eux"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:214
+#: src/components/_other/upgrade/UpgradeModal.tsx:218
 msgid "Downgrade"
 msgstr "Rétrograder"
 
@@ -8893,12 +8898,12 @@ msgid "Embrace the curse"
 msgstr "Accepter la malédiction"
 
 #: src/components/_economy/company/CompanyRoomPanels.tsx:223
-#: src/components/_economy/employee/CandidateCard.tsx:148
-#: src/components/_economy/employee/EmployeeHeader.tsx:67
+#: src/components/_economy/employee/CandidateCard.tsx:144
+#: src/components/_economy/employee/EmployeeHeader.tsx:63
 #: src/components/_economy/employee/EmployeeModal.tsx:686
 #: src/components/_economy/employee/EmployeeName.tsx:78
 #: src/components/_economy/employee/EmployeeResumeRow.tsx:292
-#: src/components/_economy/employee/EmployeeResumeRow.tsx:408
+#: src/components/_economy/employee/EmployeeResumeRow.tsx:403
 #: src/components/_economy/employee/MoveEmployeeModal.tsx:71
 #: src/components/_economy/employee/TeamBuilder.tsx:110
 msgid "Employee"
@@ -9042,7 +9047,7 @@ msgstr "Clôturer ce sondage?"
 
 #: src/components/_economy/caseBattle/CaseBattleCard.tsx:131
 #: src/components/_economy/caseBattle/CaseBattleParts.tsx:514
-#: src/components/_military/battle/BattleSystem.tsx:808
+#: src/components/_military/battle/BattleSystem.tsx:809
 #: src/components/_military/tournament/TournamentHeader.tsx:77
 #: src/components/_military/war/WarHeader.tsx:63
 #: src/components/_user/subGiftDrop/SubGiftDropCard.tsx:167
@@ -9192,7 +9197,7 @@ msgstr ""
 msgid "Estimated from your employees' Luck, on hours that bank production."
 msgstr "Estimé à partir de la Chance de tes employés, sur les heures qui génèrent de la production."
 
-#: src/components/_military/battle/BattleSystem.tsx:821
+#: src/components/_military/battle/BattleSystem.tsx:822
 msgid "Estimated minimum time for this side to win the current round if all ticks are won."
 msgstr "Temps minimum estimé pour que ce côté gagne la manche en cours si tous les ticks sont remportés."
 
@@ -9226,7 +9231,8 @@ msgid "Event Luck checks"
 msgstr "Tests de chance liés aux événements"
 
 #: src/components/_economy/employee/EmployeeTraitsModal.tsx:195
-#: src/components/_layout/LayoutRightIcons.tsx:382
+#: src/components/_layout/LayoutMoreMenu.tsx:163
+#: src/components/_layout/LayoutRightIcons.tsx:359
 #: src/components/_layout/MoreButtonNav.tsx:92
 #: src/pages/country/[countryId]/index.tsx:256
 #: src/pages/dev/companies.tsx:114
@@ -9394,7 +9400,7 @@ msgstr "Butin attendu"
 msgid "Expected wage"
 msgstr "Salaire attendu"
 
-#: src/components/_economy/employee/CandidateCard.tsx:191
+#: src/components/_economy/employee/CandidateCard.tsx:187
 msgid "Expects"
 msgstr "S’attend à"
 
@@ -9589,7 +9595,8 @@ msgstr "Fédération"
 msgid "Fee"
 msgstr "Frais"
 
-#: src/components/_layout/LayoutRightIcons.tsx:393
+#: src/components/_layout/LayoutMoreMenu.tsx:204
+#: src/components/_layout/LayoutRightIcons.tsx:370
 #: src/components/_layout/MoreButtonNav.tsx:83
 msgid "Feed"
 msgstr "Fil d'actualité"
@@ -9683,7 +9690,7 @@ msgstr "Financer la résistance dans <0/>"
 msgid "Find a better horoscope"
 msgstr "Trouver un meilleur horoscope"
 
-#: src/pages/companies.tsx:93
+#: src/pages/companies.tsx:94
 msgid "Find a job"
 msgstr "Trouver un emploi"
 
@@ -9930,7 +9937,7 @@ msgstr "Ordres nationaux gratuits visant à défendre, se soulever ou reprendre 
 msgid "Free paper, blank on the back. The coworkers are delighted."
 msgstr "Papier gratuit, vierge au verso. Les collègues sont ravis."
 
-#: src/components/_economy/company/CompanyRoom.tsx:316
+#: src/components/_economy/company/CompanyRoom.tsx:319
 msgid "Free seat"
 msgstr ""
 
@@ -10394,7 +10401,7 @@ msgstr "Message gouvernemental"
 msgid "Government nomination"
 msgstr "Nomination au gouvernement"
 
-#: src/components/_military/battle/BattleSystem.tsx:911
+#: src/components/_military/battle/BattleSystem.tsx:912
 msgid "Government penalty"
 msgstr "Pénalité gouvernementale"
 
@@ -10640,7 +10647,7 @@ msgid "Hang in there"
 msgstr "Tenir bon"
 
 #: src/components/_economy/company/CompanyTags.tsx:105
-#: src/components/_economy/employee/CandidateCard.tsx:169
+#: src/components/_economy/employee/CandidateCard.tsx:165
 #: src/components/_economy/employee/employee.frontConfig.tsx:142
 #: src/components/_economy/employee/employeeStats.tsx:483
 #: src/components/_economy/employee/employeeStats.tsx:521
@@ -10924,7 +10931,7 @@ msgstr "Sons d'impact"
 msgid "Hit until your <0>Health</0> runs out again."
 msgstr "Tape jusqu'à ce que ta <0>Santé</0> retombe à zéro."
 
-#: src/components/_military/battle/BattleSystem.tsx:913
+#: src/components/_military/battle/BattleSystem.tsx:914
 msgid "Hitting for your own country while in government pays {govRewardPercent}% of the bounty, but at least <0>{govMinRate}</0>/M up to the full bounty."
 msgstr "Taper pour ton propre pays alors que tu fais partie du gouvernement te rapporte {govRewardPercent}% de la prime, avec un minimum de <0>{govMinRate}</0>/M, jusqu'à la prime totale."
 
@@ -11011,7 +11018,7 @@ msgstr "Comment tu as trouvé War Era?"
 msgid "How many times have you seen this message already?"
 msgstr "Combien de fois t'as déjà vu ce message?"
 
-#: src/components/_economy/employee/CandidateCard.tsx:179
+#: src/components/_economy/employee/CandidateCard.tsx:175
 msgid "How many training sessions they can take."
 msgstr "Combien de séances de formation ils peuvent suivre."
 
@@ -11284,15 +11291,16 @@ msgstr ""
 msgid "Invasion"
 msgstr ""
 
+#: src/components/_economy/inventory/InventoryLine.tsx:77
 #: src/components/_layout/LayoutMenu.tsx:144
-#: src/components/_layout/LayoutUserMenu.tsx:178
+#: src/components/_layout/LayoutUserMenu.tsx:166
 #: src/components/_user/user/MyAvatar.tsx:35
 #: src/components/_user/user/UserHeader.tsx:172
-#: src/pages/companies.tsx:158
+#: src/pages/companies.tsx:159
 #: src/pages/country/[countryId]/account.tsx:24
 #: src/pages/market/index.tsx:55
 #: src/pages/user/[userId]/account.tsx:18
-#: src/pages/user/[userId]/companies.tsx:29
+#: src/pages/user/[userId]/companies.tsx:30
 #: src/pages/user/[userId]/index.tsx:231
 msgid "Inventory"
 msgstr "Inventaire"
@@ -11515,7 +11523,7 @@ msgstr ""
 msgid "Jinx"
 msgstr "Porte-poisse"
 
-#: src/pages/companies.tsx:74
+#: src/pages/companies.tsx:75
 msgid "Job"
 msgstr "Emploi"
 
@@ -11897,7 +11905,7 @@ msgstr "Les 7 derniers jours"
 msgid "Last changed <0/>"
 msgstr "Dernière modification <0/>"
 
-#: src/components/_user/user/UserHeader.tsx:379
+#: src/components/_user/user/UserHeader.tsx:380
 msgid "Last connection"
 msgstr "Dernière connexion"
 
@@ -12010,13 +12018,13 @@ msgid "Leaflets from the sky"
 msgstr "Des tracts tombés du ciel"
 
 #: src/components/_layout/layoutInfos.frontConfig.tsx:55
-#: src/components/_military/mu/MuHeader.tsx:108
-#: src/components/_military/mu/MuHeader.tsx:173
+#: src/components/_military/mu/MuHeader.tsx:109
+#: src/components/_military/mu/MuHeader.tsx:174
 #: src/components/_military/mu/MuTooltip.tsx:93
 #: src/components/_other/events/EventLeague.tsx:42
 #: src/components/_user/league/LeagueTopInfoCard.tsx:69
 #: src/components/_user/user/UserHeader.tsx:232
-#: src/components/_user/user/UserHeader.tsx:334
+#: src/components/_user/user/UserHeader.tsx:335
 msgid "League"
 msgstr "Ligue"
 
@@ -12094,7 +12102,7 @@ msgstr ""
 msgid "Ledger"
 msgstr "Grand-livre"
 
-#: src/components/_economy/company/CompanyRoom.tsx:265
+#: src/components/_economy/company/CompanyRoom.tsx:268
 #: src/components/_economy/employee/EmployeeImpact.tsx:276
 msgid "Left"
 msgstr "Départ"
@@ -12216,8 +12224,7 @@ msgstr "Les laisser régler ça"
 msgid "Let them volunteer"
 msgstr "Les laisser se porter volontaires"
 
-#: src/components/_economy/company/CompanyUpgradeTakes.tsx:199
-#: src/components/_other/upgrade/Upgrade.tsx:152
+#: src/components/_other/upgrade/Upgrade.tsx:100
 #: src/components/_user/welcomeGift/WelcomeNewcomerList.tsx:207
 msgid "Level"
 msgstr "Niveau"
@@ -12232,15 +12239,15 @@ msgstr "Niveau {0}"
 msgid "Level {0} reward"
 msgstr "Récompense du niveau {0}"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:261
+#: src/components/_other/upgrade/UpgradeModal.tsx:272
 msgid "Level {currentLevel}"
 msgstr "Niveau {currentLevel}"
 
 #: src/components/_economy/company/CompanyTags.tsx:200
-#: src/components/_layout/LoadingWelcomeCard.tsx:127
+#: src/components/_layout/LoadingWelcome.tsx:92
 #: src/components/_military/mu/MuLevel.tsx:64
 #: src/components/_military/mu/MuLevelsInfoModal.tsx:89
-#: src/components/_other/upgrade/UpgradeModal.tsx:289
+#: src/components/_other/upgrade/UpgradeModal.tsx:299
 #: src/components/_user/league/LeagueBoard.tsx:77
 #: src/components/_user/level/LevelTrack.tsx:199
 #: src/components/_user/user/SkillUpgrade.tsx:508
@@ -12412,7 +12419,7 @@ msgstr "Charger plus de partis"
 msgid "Load preset"
 msgstr "Charger le préréglage"
 
-#: src/components/_layout/LoadingScreenContent.tsx:53
+#: src/components/_layout/LoadingScreenContent.tsx:51
 msgid "Loading {status}..."
 msgstr "Chargement {status}..."
 
@@ -12569,7 +12576,7 @@ msgstr "Lieutenant-Colonel"
 msgid "Lt. General"
 msgstr "Général de corps d'armée"
 
-#: src/components/_economy/employee/CandidateCard.tsx:164
+#: src/components/_economy/employee/CandidateCard.tsx:160
 #: src/components/_economy/employee/employee.frontConfig.tsx:148
 #: src/components/_economy/employee/employeeStats.tsx:369
 #: src/components/_economy/employee/TrainingCard.tsx:88
@@ -12706,7 +12713,7 @@ msgstr "Managers"
 msgid "Manufactured goods are valued minus the raws they use. Below zero, selling the raws would earn more."
 msgstr "Les produits manufacturés sont évalués moins les matières premières qu'ils utilisent. En dessous de zéro, vendre les bruts rapporterait plus."
 
-#: src/components/_layout/LoadingScreenContent.tsx:26
+#: src/components/_layout/LoadingScreenContent.tsx:38
 msgid "map"
 msgstr "carte"
 
@@ -12811,9 +12818,8 @@ msgstr "Points de maîtrise"
 msgid "Match the offer"
 msgstr "S'aligner sur l'offre"
 
-#: src/components/_economy/company/CompanyUpgradeTakes.tsx:337
-#: src/components/_economy/company/CompanyUpgradeTakes.tsx:367
-#: src/components/_other/upgrade/UpgradeModal.tsx:274
+#: src/components/_other/upgrade/Upgrade.tsx:205
+#: src/components/_other/upgrade/UpgradeModal.tsx:285
 msgid "Max"
 msgstr ""
 
@@ -12968,7 +12974,7 @@ msgstr "Membre promu au rang de commandant"
 msgid "Member shares"
 msgstr "Parts entre les membres"
 
-#: src/components/_military/mu/MuHeader.tsx:95
+#: src/components/_military/mu/MuHeader.tsx:96
 #: src/components/_military/mu/MuTooltip.tsx:97
 #: src/components/_military/tournament/TournamentTeamTooltip.tsx:99
 #: src/components/_other/upgrade/upgrade.frontConfig.tsx:247
@@ -13014,6 +13020,11 @@ msgstr "Mentionné dans un message"
 msgid "Mentor"
 msgstr "Mentor"
 
+#: src/components/_layout/LayoutMoreMenu.tsx:111
+#: src/components/_layout/LayoutMoreMenu.tsx:118
+msgid "Menu"
+msgstr ""
+
 #: src/pages/country/[countryId]/auctions.tsx:25
 #: src/pages/country/[countryId]/index.tsx:293
 msgid "Mercenary Auctions"
@@ -13040,7 +13051,7 @@ msgstr "Les contrats de mercenariat sont actuellement désactivés."
 msgid "Mercenary earnings"
 msgstr "Gains de mercenariat"
 
-#: src/components/_military/mu/MuHeader.tsx:136
+#: src/components/_military/mu/MuHeader.tsx:137
 #: src/components/_military/mu/MuTooltip.tsx:121
 msgid "Mercenary reputation"
 msgstr "Réputation de mercenaire"
@@ -13197,7 +13208,7 @@ msgid "Military unit"
 msgstr "Unité militaire"
 
 #: src/components/_layout/MoreButtonNav.tsx:148
-#: src/components/_military/mu/MuHeader.tsx:91
+#: src/components/_military/mu/MuHeader.tsx:92
 #: src/components/_user/notification/notificationPrefs.categories.ts:186
 msgid "Military Unit"
 msgstr "Unité militaire"
@@ -13400,7 +13411,7 @@ msgstr "Moral de 0 à 100, neutre à {neutral}."
 msgid "Morale is set live by traits and conditions."
 msgstr "Le moral est déterminé par des traits et des conditions."
 
-#: src/components/_layout/LayoutLeftIcons.tsx:258
+#: src/components/_layout/LayoutLeftIcons.tsx:214
 #: src/components/_layout/MoreButtonNav.tsx:197
 #: src/components/_political/chat/ConversationDropdown.tsx:352
 msgid "More"
@@ -13430,7 +13441,7 @@ msgstr "Plus de fonctionnalités premium bientôt !"
 msgid "More training sessions for this employee."
 msgstr "Davantage de séances de formation pour cet employé."
 
-#: src/components/_economy/employee/EmployeeTraitBadge.tsx:166
+#: src/components/_economy/employee/EmployeeTraitBadge.tsx:165
 msgid "More traits"
 msgstr "Plus de traits"
 
@@ -13656,7 +13667,7 @@ msgstr "Mon butin de guerre"
 msgid "My Bot, Script, etc."
 msgstr "Mon Bot, Script, etc."
 
-#: src/pages/user/[userId]/companies.tsx:40
+#: src/pages/user/[userId]/companies.tsx:41
 msgid "My Companies"
 msgstr "Mes entreprises"
 
@@ -13714,8 +13725,8 @@ msgstr "Nom"
 msgid "Name reset"
 msgstr "Réinitialisation du nom"
 
-#: src/components/_military/battle/BattleSystem.tsx:879
-#: src/components/_military/battle/BattleSystem.tsx:897
+#: src/components/_military/battle/BattleSystem.tsx:880
+#: src/components/_military/battle/BattleSystem.tsx:898
 msgid "National bounty"
 msgstr "Prime nationale"
 
@@ -13738,7 +13749,7 @@ msgstr "Les ordres nationaux confèrent un bonus de {0} (bonus normal lorsque la
 msgid "Nationalist"
 msgstr "Nationaliste"
 
-#: src/components/_military/mu/MuHeader.tsx:124
+#: src/components/_military/mu/MuHeader.tsx:125
 #: src/components/_user/auth/WelcomeModal.tsx:196
 #: src/pages/index.tsx:258
 #: src/pages/mu/[muId]/settings.tsx:41
@@ -14069,7 +14080,7 @@ msgstr "Joueurs débutants"
 msgid "Newest"
 msgstr "Les plus récents"
 
-#: src/components/_layout/LayoutRightIcons.tsx:303
+#: src/components/_layout/LayoutRightIcons.tsx:276
 #: src/components/_layout/MoreButtonNav.tsx:110
 msgid "News"
 msgstr "Actualités"
@@ -14112,7 +14123,7 @@ msgstr "La prochaine sera un tank"
 msgid "Next point"
 msgstr "Prochain point"
 
-#: src/components/_layout/LayoutUserMenu.tsx:231
+#: src/components/_layout/LayoutUserMenu.tsx:220
 msgid "Next regen"
 msgstr "Prochaine régénération"
 
@@ -14133,7 +14144,7 @@ msgstr "Prochain palier {currentTier}"
 msgid "Next to train"
 msgstr "Prochain à former"
 
-#: src/components/_other/upgrade/Upgrade.tsx:173
+#: src/components/_other/upgrade/Upgrade.tsx:121
 msgid "Next upgrade in"
 msgstr "Prochaine amélioration dans"
 
@@ -14272,7 +14283,7 @@ msgid "No effect"
 msgstr ""
 
 #: src/components/_economy/employee/EmployeeModal.tsx:774
-#: src/components/_economy/employee/EmployeeTraitBadge.tsx:295
+#: src/components/_economy/employee/EmployeeTraitBadge.tsx:296
 msgid "No effect now"
 msgstr "Aucun effet actuellement"
 
@@ -14759,6 +14770,10 @@ msgstr "Pas encore disponible suite à ta dernière requête"
 #: src/components/_economy/inventory/case/cases.frontConfig.tsx:40
 msgid "Not bad!"
 msgstr "Pas mal!"
+
+#: src/components/_other/upgrade/Upgrade.tsx:160
+msgid "Not built"
+msgstr ""
 
 #: src/components/_economy/manager/CompanyManagerSlot.tsx:240
 msgid "Not connected for days: no bonus and no pay until they return."
@@ -15489,7 +15504,7 @@ msgstr "Unités militaires possédées"
 
 #: src/components/_economy/company/CompanyHeader.tsx:46
 #: src/components/_economy/company/CompanyTooltip.tsx:64
-#: src/components/_military/mu/MuHeader.tsx:158
+#: src/components/_military/mu/MuHeader.tsx:159
 #: src/components/_military/mu/MuMemberList.tsx:361
 #: src/components/_military/mu/MuTooltip.tsx:129
 msgid "Owner"
@@ -15612,7 +15627,8 @@ msgstr "Partis"
 msgid "Parties can no longer start resistance"
 msgstr "Les partis ne peuvent plus initier de résistance"
 
-#: src/components/_layout/LayoutRightIcons.tsx:347
+#: src/components/_layout/LayoutMoreMenu.tsx:181
+#: src/components/_layout/LayoutRightIcons.tsx:324
 #: src/components/_layout/MoreButtonNav.tsx:138
 #: src/components/_political/message/entityLink.frontConfig.tsx:40
 #: src/components/_political/party/PartyHeader.tsx:71
@@ -15981,7 +15997,7 @@ msgstr "Vérification du téléphone demandée"
 msgid "Phone verification required"
 msgstr "Vérification du téléphone requise"
 
-#: src/components/_economy/company/CompanyRoom.tsx:361
+#: src/components/_economy/company/CompanyRoom.tsx:364
 msgid "Pick"
 msgstr ""
 
@@ -16001,7 +16017,7 @@ msgstr "Choisir un candidat"
 msgid "Pick a candidate!"
 msgstr "Choisir un candidat!"
 
-#: src/components/_economy/company/CompanyRoom.tsx:241
+#: src/components/_economy/company/CompanyRoom.tsx:244
 #: src/components/_economy/company/CompanyRoomPanels.tsx:324
 #: src/components/_economy/company/RoomTraining.tsx:526
 #: src/components/_economy/employee/EmployeeModal.tsx:398
@@ -16141,7 +16157,7 @@ msgstr "Les joueurs peuvent partager une adresse IP s'ils ont été enregistrés
 msgid "Players currently in this region."
 msgstr "Joueurs présents actuellement dans cette région."
 
-#: src/components/_military/battle/BattleHeader.tsx:254
+#: src/components/_military/battle/BattleHeader.tsx:261
 msgid "Players watching this battle right now (refreshes every 30 seconds)."
 msgstr "Joueurs qui observent ce combat en ce moment (actualisation toutes les 30 secondes)."
 
@@ -16280,8 +16296,8 @@ msgstr ""
 msgid "Post poll"
 msgstr "Poster un sondage"
 
-#: src/components/_economy/employee/CandidateCard.tsx:172
-#: src/components/_economy/employee/CandidateCard.tsx:177
+#: src/components/_economy/employee/CandidateCard.tsx:168
+#: src/components/_economy/employee/CandidateCard.tsx:173
 msgid "Potential"
 msgstr "Potentiel"
 
@@ -16346,7 +16362,7 @@ msgstr "Préréglage supprimé."
 msgid "Preset saved!"
 msgstr "Préréglage sauvegardé!"
 
-#: src/components/_user/user/UserSkills.tsx:237
+#: src/components/_user/user/UserSkills.tsx:269
 msgid "Presets"
 msgstr "Préréglages"
 
@@ -16557,7 +16573,8 @@ msgstr "Pro seulement"
 msgid "Probability of landing a critical hit"
 msgstr "Probabilité de porter un coup critique"
 
-#: src/components/_economy/company/ProduceButton.tsx:173
+#: src/components/_economy/company/ProduceButton.tsx:98
+#: src/components/_economy/company/StockButton.tsx:65
 #: src/components/_user/mission/mission.frontConfig.tsx:731
 msgid "Produce"
 msgstr "Produire"
@@ -16583,7 +16600,7 @@ msgid "Produced item changed!"
 msgstr "Objet produit modifié!"
 
 #: src/components/_economy/company/CompanyTags.tsx:68
-#: src/components/_economy/employee/CandidateCard.tsx:159
+#: src/components/_economy/employee/CandidateCard.tsx:155
 #: src/components/_economy/employee/employee.frontConfig.tsx:131
 #: src/components/_economy/employee/EmployeeModal.tsx:857
 #: src/components/_economy/employee/employeeStats.tsx:247
@@ -16656,7 +16673,7 @@ msgstr "Professionnels uniquement"
 msgid "Professionals only (5+ rep)"
 msgstr "Professionnels uniquement (5+ rep)"
 
-#: src/components/_military/mu/MuHeader.tsx:167
+#: src/components/_military/mu/MuHeader.tsx:168
 #: src/components/_military/tournament/TournamentHeader.tsx:141
 #: src/components/_military/tournament/TournamentTeamHeader.tsx:88
 #: src/components/_political/alliance/AllianceHeader.tsx:104
@@ -16679,7 +16696,10 @@ msgstr "Profit"
 msgid "Program Article Link (optional)"
 msgstr "Lien vers l'article du programme (facultatif)"
 
-#: src/components/_layout/LayoutRightIcons.tsx:269
+#: src/components/_layout/LayoutRightIcons.tsx:242
+msgid "Progress"
+msgstr ""
+
 #: src/components/_layout/MoreButtonNav.tsx:101
 #: src/components/_other/tour/tuto.frontConfig.tsx:610
 #: src/components/_user/mission/ProgressHeader.tsx:60
@@ -16896,7 +16916,7 @@ msgstr "Caractéristique aléatoire, +2 à une caractéristique aléatoire"
 msgid "Rank"
 msgstr "Rang"
 
-#: src/components/_military/battle/BattleHeader.tsx:333
+#: src/components/_military/battle/BattleHeader.tsx:342
 msgid "Ranking"
 msgstr "Classement"
 
@@ -16912,7 +16932,8 @@ msgstr "Récompense de classement"
 msgid "Rankings"
 msgstr "Classements"
 
-#: src/components/_layout/LayoutRightIcons.tsx:358
+#: src/components/_layout/LayoutMoreMenu.tsx:157
+#: src/components/_layout/LayoutRightIcons.tsx:335
 msgid "Ranks"
 msgstr "Rangs"
 
@@ -17176,7 +17197,7 @@ msgstr "Régions recommandées"
 msgid "Recruit"
 msgstr "Recrue"
 
-#: src/components/_economy/company/CompanyRoom.tsx:363
+#: src/components/_economy/company/CompanyRoom.tsx:366
 #: src/components/_economy/company/RoomRecruiting.tsx:128
 #: src/components/_economy/employee/EmployeeList.tsx:380
 #: src/components/_economy/employee/RecruitModal.tsx:351
@@ -17297,7 +17318,7 @@ msgstr "Régénère <0>{0}</0> lors de la consommation"
 
 #: src/components/_economy/company/CompanyHeader.tsx:41
 #: src/components/_economy/employee/employeeStats.tsx:506
-#: src/components/_military/mu/MuHeader.tsx:130
+#: src/components/_military/mu/MuHeader.tsx:131
 #: src/components/_military/mu/MuTooltip.tsx:109
 #: src/components/_political/map/MapMenu.tsx:264
 #: src/components/_political/message/entityLink.frontConfig.tsx:38
@@ -17331,7 +17352,7 @@ msgstr "Transfert de région"
 msgid "Region under attack"
 msgstr "Région sous attaque"
 
-#: src/components/_layout/LoadingScreenContent.tsx:25
+#: src/components/_layout/LoadingScreenContent.tsx:37
 msgid "regions"
 msgstr "régions"
 
@@ -17446,11 +17467,11 @@ msgstr "Relégation"
 msgid "Reloads the app"
 msgstr "Recharge l’application"
 
-#: src/components/_layout/LayoutUserMenu.tsx:256
+#: src/components/_layout/LayoutUserMenu.tsx:245
 msgid "Remaining buff duration"
 msgstr "Durée restante du buff"
 
-#: src/components/_layout/LayoutUserMenu.tsx:269
+#: src/components/_layout/LayoutUserMenu.tsx:258
 msgid "Remaining debuff duration"
 msgstr "Durée restante du débuff"
 
@@ -17776,7 +17797,8 @@ msgid "Reroll Mission"
 msgstr "Relancer la mission"
 
 #: src/components/_economy/employee/WorkforceReorganize.tsx:703
-#: src/components/_user/user/UserSkills.tsx:263
+#: src/components/_user/user/UserSkills.tsx:289
+#: src/components/_user/user/UserSkillsLine.tsx:63
 msgid "Reset"
 msgstr "Réinitialiser"
 
@@ -18232,7 +18254,7 @@ msgstr "Manche sur le point de se terminer"
 msgid "Round ended"
 msgstr "Manche terminée"
 
-#: src/components/_military/battle/BattleSystem.tsx:819
+#: src/components/_military/battle/BattleSystem.tsx:820
 msgid "Round ETA"
 msgstr "Manche ETA"
 
@@ -18253,7 +18275,8 @@ msgstr "Manches gagnées"
 msgid "Rounds Won"
 msgstr "Manches gagnées"
 
-#: src/components/_layout/LayoutLeftIcons.tsx:248
+#: src/components/_layout/LayoutLeftIcons.tsx:204
+#: src/components/_layout/LayoutMoreMenu.tsx:243
 #: src/components/_user/auth/WelcomeModal.tsx:234
 msgid "Rules"
 msgstr "Règles"
@@ -18382,7 +18405,9 @@ msgstr "Pantalon de père Noël"
 #: src/components/_political/government/MinisterModal.tsx:200
 #: src/components/_political/party/PartyCongressListModal.tsx:235
 #: src/components/_political/party/PartyDescriptionModal.tsx:72
-#: src/components/_user/user/UserSkills.tsx:299
+#: src/components/_user/user/UserSkills.tsx:305
+#: src/components/_user/user/UserSkillsLine.tsx:89
+#: src/components/_user/user/UserSkillsLine.tsx:97
 msgid "Save"
 msgstr "Enregistrer"
 
@@ -18398,7 +18423,7 @@ msgstr "Enregistrer la configuration actuelle"
 msgid "Save poll"
 msgstr "Enregistrer le sondage"
 
-#: src/components/_economy/company/CompanyRooms.tsx:547
+#: src/components/_economy/company/CompanyRooms.tsx:578
 #: src/components/_economy/employee/TeamBuilder.tsx:691
 #: src/components/_economy/employee/WorkforceReorganize.tsx:357
 msgid "Save this setup?"
@@ -18850,9 +18875,10 @@ msgstr "Paramétrer ton nom d'utilisateur"
 msgid "Setting up"
 msgstr ""
 
-#: src/components/_layout/LayoutLeftIcons.tsx:235
+#: src/components/_layout/LayoutLeftIcons.tsx:191
+#: src/components/_layout/LayoutMoreMenu.tsx:227
 #: src/components/_layout/SettingsModal.tsx:13
-#: src/components/_military/mu/MuHeader.tsx:215
+#: src/components/_military/mu/MuHeader.tsx:216
 #: src/components/_user/user/MyAvatar.tsx:53
 #: src/components/_user/user/UserHeader.tsx:265
 msgid "Settings"
@@ -18887,7 +18913,7 @@ msgstr "Brillant"
 msgid "Shoo it away"
 msgstr "Le chasser"
 
-#: src/components/_layout/LayoutRightIcons.tsx:282
+#: src/components/_layout/LayoutRightIcons.tsx:255
 #: src/components/_layout/MoreButtonNav.tsx:70
 #: src/components/_other/shop/ShopHeader.tsx:59
 msgid "Shop"
@@ -19032,7 +19058,7 @@ msgstr "Amélioration de compétence"
 msgid "Skills"
 msgstr "Compétences"
 
-#: src/components/_user/user/UserSkills.tsx:76
+#: src/components/_user/user/UserSkills.tsx:77
 msgid "Skills saved!"
 msgstr "Compétences enregistrées!"
 
@@ -19165,6 +19191,10 @@ msgstr "Social"
 #: src/components/_user/notification/notificationPrefs.categories.ts:182
 msgid "Social & Messages"
 msgstr "Réseaux sociaux et messages"
+
+#: src/components/_layout/LayoutMoreMenu.tsx:255
+msgid "Socials"
+msgstr ""
 
 #. Also sent as a push notification: keep it short, no links, keep every {placeholder}.
 msgid "Sold {quantity} {item} for {price}"
@@ -19396,7 +19426,7 @@ msgstr "A commencée"
 msgid "Started <0/>"
 msgstr "Commencée depuis <0/>"
 
-#: src/components/_military/battle/BattleHeader.tsx:240
+#: src/components/_military/battle/BattleHeader.tsx:247
 msgid "Started<0/><1/>"
 msgstr "Commencée depuis <0/><1/>"
 
@@ -19477,7 +19507,7 @@ msgstr "Statistiques"
 msgid "Stats range"
 msgstr "Plage de statistiques"
 
-#: src/components/_layout/LayoutUserMenu.tsx:232
+#: src/components/_layout/LayoutUserMenu.tsx:221
 msgid "Stats regenerate every hour."
 msgstr "Les statistiques se régénèrent toutes les heures."
 
@@ -19644,7 +19674,8 @@ msgstr "Papa gâteau"
 msgid "Support"
 msgstr "Soutien"
 
-#: src/components/_layout/LayoutLeftIcons.tsx:128
+#: src/components/_layout/LayoutLeftIcons.tsx:81
+#: src/components/_layout/LayoutMoreMenu.tsx:235
 #: src/pages/banned.tsx:330
 #: src/pages/support/index.tsx:40
 msgctxt "help desk"
@@ -19943,7 +19974,7 @@ msgstr "Appuie sur Sauvegarder pour garder tes points."
 msgid "Tap someone to move them"
 msgstr ""
 
-#: src/components/_economy/company/CompanyRooms.tsx:689
+#: src/components/_economy/company/CompanyRooms.tsx:723
 msgid "Tap someone to swap with, or a free seat"
 msgstr ""
 
@@ -20897,8 +20928,8 @@ msgstr "Ils travaillent pour toi à chaque heure, même hors ligne."
 msgid "This action will submit your MU bid for this contract."
 msgstr "Cette action soumettra l'offre de ta UM pour ce contrat."
 
-#: src/components/_military/battle/BattleSystem.tsx:881
-#: src/components/_military/battle/BattleSystem.tsx:899
+#: src/components/_military/battle/BattleSystem.tsx:882
+#: src/components/_military/battle/BattleSystem.tsx:900
 msgid "This bounty is reserved for nationals only."
 msgstr "Cette prime est réservée aux gens de ce pays uniquement."
 
@@ -21259,7 +21290,7 @@ msgstr "Sniper Petit pixel"
 msgid "Tiny Pixel Tank"
 msgstr "Tank Petit pixel"
 
-#: src/components/_layout/LoadingTip.tsx:59
+#: src/components/_layout/LoadingTip.tsx:55
 msgctxt "noun: loading screen hint"
 msgid "Tip"
 msgstr "Astuce"
@@ -21634,7 +21665,7 @@ msgstr "Commerce"
 msgid "Trading transaction"
 msgstr "Transaction commerciale"
 
-#: src/components/_economy/company/CompanyRoom.tsx:241
+#: src/components/_economy/company/CompanyRoom.tsx:244
 #: src/components/_economy/company/CompanyRoomPanels.tsx:326
 #: src/components/_economy/employee/EmployeeModal.tsx:400
 #: src/components/_economy/employee/TrainingDraftModal.tsx:649
@@ -21737,7 +21768,7 @@ msgstr "Traits"
 msgid "Transac."
 msgstr "Transactions"
 
-#: src/components/_military/mu/MuHeader.tsx:191
+#: src/components/_military/mu/MuHeader.tsx:192
 #: src/components/_political/country/CountryHeader.tsx:106
 #: src/components/_political/party/PartyHeader.tsx:125
 #: src/pages/market/index.tsx:86
@@ -21834,7 +21865,7 @@ msgstr "Deux jours d’absence, et un visage bien plus joyeux au retour."
 msgid "Two new habits"
 msgstr "Deux nouvelles habitudes"
 
-#: src/components/_military/mu/MuHeader.tsx:119
+#: src/components/_military/mu/MuHeader.tsx:120
 #: src/components/_military/mu/MuTooltip.tsx:89
 #: src/components/_military/tournament/TournamentHeader.tsx:45
 msgid "Type"
@@ -21961,7 +21992,7 @@ msgstr "Requête de levée de la mise en sourdine"
 msgid "Unmuted"
 msgstr "N'est plus mis en sourdine"
 
-#: src/components/_user/user/UserHeader.tsx:454
+#: src/components/_user/user/UserHeader.tsx:455
 msgid "Unmuted <0/>"
 msgstr "Ne sera plus en sourdine <0/>"
 
@@ -22040,8 +22071,8 @@ msgstr "Améliorer une entreprise"
 msgid "Upgrade Company"
 msgstr "Améliorer une entreprise"
 
-#: src/components/_economy/company/CompanyUpgradeTakes.tsx:212
-#: src/components/_other/upgrade/UpgradeModal.tsx:302
+#: src/components/_other/upgrade/Upgrade.tsx:128
+#: src/components/_other/upgrade/UpgradeModal.tsx:312
 msgid "Upgrade cost"
 msgstr "Coût de l'amélioration"
 
@@ -22054,11 +22085,11 @@ msgid "Upgrade the break room"
 msgstr "Améliorer la salle de pause"
 
 #. placeholder {0}: currentLevel + 1
-#: src/components/_other/upgrade/UpgradeModal.tsx:410
+#: src/components/_other/upgrade/UpgradeModal.tsx:412
 msgid "Upgrade to {0}"
 msgstr ""
 
-#: src/components/_user/user/UserSkills.tsx:223
+#: src/components/_user/user/UserSkills.tsx:255
 msgid "Upgrade your skills!"
 msgstr "Améliore tes compétences!"
 
@@ -22073,7 +22104,7 @@ msgstr "Améliore tes compétences!"
 msgid "Upgrades"
 msgstr "Améliorations"
 
-#: src/components/_other/upgrade/UpgradeModal.tsx:349
+#: src/components/_other/upgrade/UpgradeModal.tsx:351
 #: src/components/_other/upgrade/UpgradeStatTooltipRows.tsx:39
 #: src/components/_political/country/CountryUpkeepPanel.tsx:111
 #: src/components/_political/country/CountryUpkeepPanel.tsx:253
@@ -22167,7 +22198,7 @@ msgstr "Utilisé pour produire de l'acier"
 msgid "Used to upgrade companies, MUs and fortifications"
 msgstr "Utilisé pour améliorer les entreprises, UM et fortifications"
 
-#: src/components/_layout/LoadingScreenContent.tsx:27
+#: src/components/_layout/LoadingScreenContent.tsx:39
 msgid "user"
 msgstr "utilisateur"
 
@@ -22240,7 +22271,7 @@ msgstr "Police du nom d'utilisateur"
 msgid "Users"
 msgstr "Joueurs"
 
-#: src/components/_layout/LayoutUserMenu.tsx:282
+#: src/components/_layout/LayoutUserMenu.tsx:271
 msgid "Users online"
 msgstr "Utilisateurs en ligne"
 
@@ -22452,7 +22483,7 @@ msgstr "Vice-président de <0/>"
 msgid "View details"
 msgstr "Voir les détails"
 
-#: src/components/_military/battle/BattleHeader.tsx:177
+#: src/components/_military/battle/BattleHeader.tsx:184
 msgid "View on map"
 msgstr "Voir sur la carte"
 
@@ -22460,7 +22491,7 @@ msgstr "Voir sur la carte"
 msgid "View ranking"
 msgstr "Voir le classement"
 
-#: src/components/_military/battle/BattleHeader.tsx:253
+#: src/components/_military/battle/BattleHeader.tsx:260
 msgid "Viewers"
 msgstr "Spectateurs"
 
@@ -22791,7 +22822,7 @@ msgstr "Bienvenue"
 msgid "Welcome back {username}!"
 msgstr "Bon retour {username}!"
 
-#: src/components/_layout/LoadingWelcomeCard.tsx:96
+#: src/components/_layout/LoadingWelcome.tsx:65
 msgid "Welcome back, <0/>"
 msgstr "Bon retour, <0/>"
 
@@ -22857,7 +22888,7 @@ msgstr "Ce que chaque niveau débloque"
 msgid "What happened?"
 msgstr "Ce qui s'est passé?"
 
-#: src/components/_economy/employee/CandidateCard.tsx:213
+#: src/components/_economy/employee/CandidateCard.tsx:209
 msgid "What hiring them changes in a day of the company's production at market value, minus the day's payroll. What they do to their coworkers counts too."
 msgstr "Ce que leur embauche change, sur une journée, à la valeur marchande de la production de l’entreprise, déduction faite de la masse salariale de la journée. L’impact qu’ils ont sur leurs collègues compte également."
 
@@ -23180,7 +23211,8 @@ msgstr "X. Punitions et Appels"
 msgid "Xenophobe"
 msgstr "Xénophobe"
 
-#: src/components/_layout/LayoutRightIcons.tsx:371
+#: src/components/_layout/LayoutMoreMenu.tsx:172
+#: src/components/_layout/LayoutRightIcons.tsx:348
 msgid "Xmas"
 msgstr "Noël"
 
@@ -23218,7 +23250,7 @@ msgstr ""
 msgid "Yesterday"
 msgstr "Hier"
 
-#: src/components/_economy/company/CompanyRoom.tsx:592
+#: src/components/_economy/company/CompanyRoom.tsx:590
 #: src/components/_other/ticket/MyTicketThread.tsx:303
 #: src/components/_other/ticket/TicketMessageItem.tsx:235
 msgid "You"
@@ -23271,7 +23303,7 @@ msgstr "Tu es déjà vice-président d'un autre pays. Démissionne d'abord."
 msgid "You are here"
 msgstr "Tu es ici"
 
-#: src/pages/companies.tsx:89
+#: src/pages/companies.tsx:90
 msgid "You are jobless"
 msgstr "Tu es au chômage"
 
@@ -23849,20 +23881,20 @@ msgid "Younger, so they work longer before retiring."
 msgstr "Plus jeunes, ils travaillent donc plus longtemps avant de prendre leur retraite."
 
 #: src/components/_layout/LoadingWelcomeCard.tsx:36
-msgid "Your <0>Energy</0> is full. Spend it before it goes to waste."
-msgstr "Ta <0>Énergie</0> est pleine. Dépense-la avant qu’elle ne soit perdue."
+#~ msgid "Your <0>Energy</0> is full. Spend it before it goes to waste."
+#~ msgstr "Ta <0>Énergie</0> est pleine. Dépense-la avant qu’elle ne soit perdue."
 
 #: src/components/_layout/loadingTips.tsx:104
 msgid "Your <0>Energy</0>, <1>Health</1> and <2>Hunger</2> refill by {hourlyRegenPercent}% of their max every hour. A full bar wastes that regen, so spend it first."
 msgstr "Ton <0>Énergie</0>, ta <1>Santé</1> et ta <2>Faim</2> se rechargent chaque heure à hauteur de {hourlyRegenPercent}% de leur valeur maximale. Si une jauge est pleine, ce gain est perdu ; veille donc à utiliser ces ressources en priorité."
 
 #: src/components/_layout/LoadingWelcomeCard.tsx:42
-msgid "Your <0>Health</0> is full. You are ready to fight."
-msgstr "Ta <0>Santé</0> est pleine. Tu es prêt à te battre."
+#~ msgid "Your <0>Health</0> is full. You are ready to fight."
+#~ msgstr "Ta <0>Santé</0> est pleine. Tu es prêt à te battre."
 
 #: src/components/_layout/LoadingWelcomeCard.tsx:48
-msgid "Your <0>Hunger</0> is full. Eat to get your Health back."
-msgstr "Ta <0>Faim</0> est pleine. Mange pour récupérer de la santé."
+#~ msgid "Your <0>Hunger</0> is full. Eat to get your Health back."
+#~ msgstr "Ta <0>Faim</0> est pleine. Mange pour récupérer de la santé."
 
 #: src/components/_economy/inventory/case/cases.frontConfig.tsx:96
 msgid "Your account has been automatically reported for cheating"
@@ -24376,10 +24408,10 @@ msgstr "ton@email.com"
 msgid "Yours"
 msgstr "Les tiens"
 
-#: src/components/_layout/LayoutLeftIcons.tsx:194
+#: src/components/_layout/LayoutLeftIcons.tsx:147
 msgid "Zoom in"
 msgstr "Zoomer"
 
-#: src/components/_layout/LayoutLeftIcons.tsx:202
+#: src/components/_layout/LayoutLeftIcons.tsx:155
 msgid "Zoom out"
 msgstr "Dézoomer"
