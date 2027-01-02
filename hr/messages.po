@@ -304,7 +304,7 @@ msgid "{0, plural, one {full gain in # day} other {full gain in # days}}"
 msgstr ""
 
 #. placeholder {0}: Math.floor(days)
-#: src/components/_economy/company/CompaniesProfitLine.tsx:25
+#: src/components/_economy/company/CompaniesMoneyDays.tsx:23
 msgid "{0, plural, one {Money lasts # day} other {Money lasts # days}}"
 msgstr ""
 
@@ -601,7 +601,7 @@ msgstr "Proizvodni kapacitet {company} je pun"
 msgid "{companyCount, plural, one {Pay for # company a day} other {Pay for # companies a day}}"
 msgstr ""
 
-#: src/components/_user/badgeCollection/Badge.tsx:110
+#: src/components/_user/badgeCollection/Badge.tsx:114
 msgid "{cooldownDays} days"
 msgstr "{cooldownDays} dana"
 
@@ -2352,7 +2352,7 @@ msgstr "{grainPerBread} <0>{0}</0> je potrebno za jedan <1>{1}</1>, {ironPerStee
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr "{hours, plural, one {# sat} other {# sata}}"
 
-#: src/components/_economy/company/CompaniesProfitLine.tsx:18
+#: src/components/_economy/company/CompaniesMoneyDays.tsx:16
 msgid "{hours, plural, one {Money lasts # hour} other {Money lasts # hours}}"
 msgstr ""
 
@@ -3986,7 +3986,7 @@ msgstr ""
 
 #. placeholder {0}: badgeStat.count
 #. placeholder {1}: badgeStat.percent
-#: src/components/_user/badgeCollection/Badge.tsx:115
+#: src/components/_user/badgeCollection/Badge.tsx:119
 msgid "<0>{0}</0> players ({1}%)"
 msgstr "<0>{0}</0> korisnika ({1}%)"
 
@@ -8170,7 +8170,7 @@ msgstr "Komunikacija"
 msgid "Community"
 msgstr "Stup Zajednice"
 
-#: src/components/_economy/company/CompaniesHeader.tsx:21
+#: src/components/_economy/company/CompaniesHeader.tsx:22
 #: src/components/_economy/manager/MyBossModal.tsx:45
 #: src/components/_layout/LayoutMenu.tsx:221
 #: src/components/_political/map/MapMenu.tsx:368
@@ -8552,7 +8552,7 @@ msgid "Cool down"
 msgstr "Vrijeme čekanja"
 
 #: src/components/_political/unrest/UnrestBar.tsx:70
-#: src/components/_user/badgeCollection/Badge.tsx:109
+#: src/components/_user/badgeCollection/Badge.tsx:113
 msgid "Cooldown"
 msgstr "Vrijeme čekanja"
 
@@ -9010,6 +9010,10 @@ msgstr "Dnevna misija"
 #: src/components/_user/notification/notification.frontConfig.tsx:2780
 msgid "Daily Missions Reset"
 msgstr "Reset dnevnih misija"
+
+#: src/components/_other/gameConfig/ServerTimeTag.tsx:21
+msgid "Daily missions reset at 00:00 UTC."
+msgstr ""
 
 #: src/components/_economy/employee/EmployeeModal.tsx:818
 #~ msgid "Daily output"
@@ -13192,7 +13196,7 @@ msgstr ""
 
 #: src/components/_economy/inventory/InventoryLine.tsx:83
 #: src/components/_layout/LayoutMenu.tsx:143
-#: src/components/_layout/LayoutUserMenu.tsx:166
+#: src/components/_layout/LayoutUserMenu.tsx:167
 #: src/components/_user/user/MyAvatar.tsx:35
 #: src/components/_user/user/UserHeader.tsx:173
 #: src/pages/country/[countryId]/account.tsx:24
@@ -14120,7 +14124,7 @@ msgstr "Posljednja promjena <0/>"
 msgid "Last connection"
 msgstr "Zadnje viđen/a"
 
-#: src/components/_user/badgeCollection/Badge.tsx:104
+#: src/components/_user/badgeCollection/Badge.tsx:108
 msgid "Last earned"
 msgstr "Zadnje zarađena"
 
@@ -16702,7 +16706,7 @@ msgstr ""
 msgid "Next point"
 msgstr "Sljedeći bod"
 
-#: src/components/_layout/LayoutUserMenu.tsx:220
+#: src/components/_layout/LayoutUserMenu.tsx:221
 msgid "Next regen"
 msgstr "Sljedeća obnova"
 
@@ -16864,7 +16868,7 @@ msgstr "Još nema doprinosa"
 msgid "No country has registered yet. Be the first."
 msgstr "Još se ni jedna država nije prijavila."
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:279
+#: src/components/_military/damageRanking/DamageRankingList.tsx:275
 msgid "No damages ranking yet."
 msgstr "Još uvijek nema rangirane štete."
 
@@ -16943,7 +16947,7 @@ msgstr "Nema grožđa"
 #~ msgid "No grapes."
 #~ msgstr ""
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:281
+#: src/components/_military/damageRanking/DamageRankingList.tsx:277
 msgid "No ground ranking yet."
 msgstr "Još uvijek nema osvojenih zona."
 
@@ -17055,11 +17059,11 @@ msgstr "Nema ministara i kongresa: samo predsjednik i potpredsjednik mogu izglas
 msgid "No missions available"
 msgstr "Nema dostupnih misija"
 
-#: src/components/_economy/company/CompaniesProfitLine.tsx:15
+#: src/components/_economy/company/CompaniesMoneyDays.tsx:13
 msgid "No money left for wages"
 msgstr ""
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:282
+#: src/components/_military/damageRanking/DamageRankingList.tsx:278
 msgid "No money ranking yet."
 msgstr "Još uvijek nema rangiranja novca."
 
@@ -18420,7 +18424,7 @@ msgstr "Prepišite trenutnom postavkom"
 msgid "Owned"
 msgstr "U vlasništvu"
 
-#: src/components/_user/badgeCollection/Badge.tsx:114
+#: src/components/_user/badgeCollection/Badge.tsx:118
 msgid "Owned by"
 msgstr "U posjedu"
 
@@ -19513,8 +19517,8 @@ msgid "Private"
 msgstr "Redov"
 
 #: src/components/_military/battle/LastHits.tsx:367
-#: src/components/_military/damageRanking/DamageRankingList.tsx:115
-#: src/components/_military/damageRanking/DamageRankingList.tsx:125
+#: src/components/_military/damageRanking/DamageRankingList.tsx:111
+#: src/components/_military/damageRanking/DamageRankingList.tsx:121
 msgid "Private Mercenaries"
 msgstr "Privatni Plaćenici"
 
@@ -20487,11 +20491,11 @@ msgstr "Relegacija"
 msgid "Reloads the app"
 msgstr "Restarta aplikaciju"
 
-#: src/components/_layout/LayoutUserMenu.tsx:245
+#: src/components/_layout/LayoutUserMenu.tsx:248
 msgid "Remaining buff duration"
 msgstr "Preostalo trajanje poboljšanja"
 
-#: src/components/_layout/LayoutUserMenu.tsx:258
+#: src/components/_layout/LayoutUserMenu.tsx:261
 msgid "Remaining debuff duration"
 msgstr "Preostalo trajanje debuff-a"
 
@@ -21051,7 +21055,7 @@ msgstr "Početak revolucije"
 msgid "Revolutionaries win"
 msgstr "Pobjeda revolucionara"
 
-#: src/components/_user/badgeCollection/Badge.tsx:76
+#: src/components/_user/badgeCollection/Badge.tsx:80
 msgid "Reward"
 msgstr "Nagrada"
 
@@ -21882,6 +21886,10 @@ msgstr "Pošaljite ih doktoru"
 msgid "Sergeant"
 msgstr "Vodnik"
 
+#: src/components/_other/gameConfig/ServerTimeTag.tsx:20
+msgid "Server time"
+msgstr ""
+
 #: src/components/_user/premium/PremiumFeatureList.tsx:148
 msgid "Set a <0>description</0>"
 msgstr "Postavite <0>opis</0>"
@@ -22051,7 +22059,7 @@ msgstr ""
 #~ msgstr ""
 
 #: src/components/_economy/work/WorkList.tsx:198
-#: src/components/_military/damageRanking/DamageRankingList.tsx:301
+#: src/components/_military/damageRanking/DamageRankingList.tsx:296
 #: src/components/_other/rankingSnapshot/RankingCards.tsx:101
 #: src/components/_user/user/UserDateList.tsx:54
 msgid "Show more"
@@ -22703,7 +22711,7 @@ msgstr "Statistika"
 msgid "Stats range"
 msgstr "Raspon snage"
 
-#: src/components/_layout/LayoutUserMenu.tsx:221
+#: src/components/_layout/LayoutUserMenu.tsx:222
 msgid "Stats regenerate every hour."
 msgstr "Statistika se obnavlja svakog sata."
 
@@ -24262,11 +24270,11 @@ msgid "Their coworkers"
 msgstr "Njihovi suradnici"
 
 #: src/components/_military/battle/LastHits.tsx:371
-#: src/components/_military/damageRanking/DamageRankingList.tsx:121
+#: src/components/_military/damageRanking/DamageRankingList.tsx:117
 msgid "Their damage counts for no country."
 msgstr "Njihova šteta se ne pribrajaju ni jednoj državi."
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:118
+#: src/components/_military/damageRanking/DamageRankingList.tsx:114
 msgid "Their earnings count for no country."
 msgstr "Njihova zarada se ne pribrajaju ni jednoj državi."
 
@@ -24274,7 +24282,7 @@ msgstr "Njihova zarada se ne pribrajaju ni jednoj državi."
 msgid "Their finished case battles against each other."
 msgstr ""
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:120
+#: src/components/_military/damageRanking/DamageRankingList.tsx:116
 msgid "Their ground points count for no country."
 msgstr "Njihove zauzete zone se ne pribrajaju ni jednoj državi."
 
@@ -25230,7 +25238,7 @@ msgstr "Ukupan iznos <0/>"
 #~ msgid "Total of <0>{totalMaintenanceCostPerDay}</0>/day"
 #~ msgstr "Ukupni dnevni trošak diplomacije iznosi: <0>{totalMaintenanceCostPerDay}</0>"
 
-#: src/components/_user/badgeCollection/Badge.tsx:96
+#: src/components/_user/badgeCollection/Badge.tsx:100
 msgid "Total reward"
 msgstr "Ukupna nagrada"
 
@@ -26021,7 +26029,7 @@ msgstr "Font koristničkog imena"
 msgid "Users"
 msgstr "Korisnici"
 
-#: src/components/_layout/LayoutUserMenu.tsx:271
+#: src/components/_layout/LayoutUserMenu.tsx:274
 msgid "Users online"
 msgstr "Online korisnika"
 
@@ -28396,7 +28404,7 @@ msgstr "Vaš progres je sačuvan. Završite ga kasnije kako biste preuzeli nagra
 msgid "Your progression"
 msgstr "Vaš progres"
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:307
+#: src/components/_military/damageRanking/DamageRankingList.tsx:302
 msgid "Your rank"
 msgstr "Vaš rang"
 

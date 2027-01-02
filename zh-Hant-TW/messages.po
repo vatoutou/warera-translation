@@ -303,7 +303,7 @@ msgid "{0, plural, one {full gain in # day} other {full gain in # days}}"
 msgstr ""
 
 #. placeholder {0}: Math.floor(days)
-#: src/components/_economy/company/CompaniesProfitLine.tsx:25
+#: src/components/_economy/company/CompaniesMoneyDays.tsx:23
 msgid "{0, plural, one {Money lasts # day} other {Money lasts # days}}"
 msgstr ""
 
@@ -600,7 +600,7 @@ msgstr "{company} 的生產條已經滿了"
 msgid "{companyCount, plural, one {Pay for # company a day} other {Pay for # companies a day}}"
 msgstr ""
 
-#: src/components/_user/badgeCollection/Badge.tsx:110
+#: src/components/_user/badgeCollection/Badge.tsx:114
 msgid "{cooldownDays} days"
 msgstr "{cooldownDays} 天"
 
@@ -2351,7 +2351,7 @@ msgstr "{grainPerBread} <0>{0}</0> 製作一個 <1>{1}</1>, {ironPerSteel} <2>{2
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr "{hours, plural, one {# 小時} other {# 小時}}"
 
-#: src/components/_economy/company/CompaniesProfitLine.tsx:18
+#: src/components/_economy/company/CompaniesMoneyDays.tsx:16
 msgid "{hours, plural, one {Money lasts # hour} other {Money lasts # hours}}"
 msgstr ""
 
@@ -3985,7 +3985,7 @@ msgstr ""
 
 #. placeholder {0}: badgeStat.count
 #. placeholder {1}: badgeStat.percent
-#: src/components/_user/badgeCollection/Badge.tsx:115
+#: src/components/_user/badgeCollection/Badge.tsx:119
 msgid "<0>{0}</0> players ({1}%)"
 msgstr "<0>{0}</0> 玩家 ({1}%)"
 
@@ -8169,7 +8169,7 @@ msgstr "溝通"
 msgid "Community"
 msgstr "社群"
 
-#: src/components/_economy/company/CompaniesHeader.tsx:21
+#: src/components/_economy/company/CompaniesHeader.tsx:22
 #: src/components/_economy/manager/MyBossModal.tsx:45
 #: src/components/_layout/LayoutMenu.tsx:221
 #: src/components/_political/map/MapMenu.tsx:368
@@ -8551,7 +8551,7 @@ msgid "Cool down"
 msgstr "冷卻"
 
 #: src/components/_political/unrest/UnrestBar.tsx:70
-#: src/components/_user/badgeCollection/Badge.tsx:109
+#: src/components/_user/badgeCollection/Badge.tsx:113
 msgid "Cooldown"
 msgstr "冷卻"
 
@@ -9009,6 +9009,10 @@ msgstr "每日任務"
 #: src/components/_user/notification/notification.frontConfig.tsx:2780
 msgid "Daily Missions Reset"
 msgstr "每日任務重置"
+
+#: src/components/_other/gameConfig/ServerTimeTag.tsx:21
+msgid "Daily missions reset at 00:00 UTC."
+msgstr ""
 
 #: src/components/_economy/employee/EmployeeModal.tsx:818
 #~ msgid "Daily output"
@@ -13191,7 +13195,7 @@ msgstr ""
 
 #: src/components/_economy/inventory/InventoryLine.tsx:83
 #: src/components/_layout/LayoutMenu.tsx:143
-#: src/components/_layout/LayoutUserMenu.tsx:166
+#: src/components/_layout/LayoutUserMenu.tsx:167
 #: src/components/_user/user/MyAvatar.tsx:35
 #: src/components/_user/user/UserHeader.tsx:173
 #: src/pages/country/[countryId]/account.tsx:24
@@ -14119,7 +14123,7 @@ msgstr "上次改變 <0/>"
 msgid "Last connection"
 msgstr "最近連線"
 
-#: src/components/_user/badgeCollection/Badge.tsx:104
+#: src/components/_user/badgeCollection/Badge.tsx:108
 msgid "Last earned"
 msgstr "最近賺取"
 
@@ -16701,7 +16705,7 @@ msgstr ""
 msgid "Next point"
 msgstr "下個點數"
 
-#: src/components/_layout/LayoutUserMenu.tsx:220
+#: src/components/_layout/LayoutUserMenu.tsx:221
 msgid "Next regen"
 msgstr "下次回復"
 
@@ -16863,7 +16867,7 @@ msgstr "尚無貢獻者"
 msgid "No country has registered yet. Be the first."
 msgstr "還沒有國家登記參加。成為第一個。"
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:279
+#: src/components/_military/damageRanking/DamageRankingList.tsx:275
 msgid "No damages ranking yet."
 msgstr "還沒有傷害排名。"
 
@@ -16942,7 +16946,7 @@ msgstr "沒有葡萄"
 #~ msgid "No grapes."
 #~ msgstr ""
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:281
+#: src/components/_military/damageRanking/DamageRankingList.tsx:277
 msgid "No ground ranking yet."
 msgstr "還沒有優勢點排名。"
 
@@ -17054,11 +17058,11 @@ msgstr "沒有部長和國會：只有總統和副總統投票法律"
 msgid "No missions available"
 msgstr "沒有任務可用"
 
-#: src/components/_economy/company/CompaniesProfitLine.tsx:15
+#: src/components/_economy/company/CompaniesMoneyDays.tsx:13
 msgid "No money left for wages"
 msgstr ""
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:282
+#: src/components/_military/damageRanking/DamageRankingList.tsx:278
 msgid "No money ranking yet."
 msgstr "還沒有金錢排名。"
 
@@ -18419,7 +18423,7 @@ msgstr "複寫現在的"
 msgid "Owned"
 msgstr "擁有的"
 
-#: src/components/_user/badgeCollection/Badge.tsx:114
+#: src/components/_user/badgeCollection/Badge.tsx:118
 msgid "Owned by"
 msgstr "擁有於"
 
@@ -19512,8 +19516,8 @@ msgid "Private"
 msgstr "列兵"
 
 #: src/components/_military/battle/LastHits.tsx:367
-#: src/components/_military/damageRanking/DamageRankingList.tsx:115
-#: src/components/_military/damageRanking/DamageRankingList.tsx:125
+#: src/components/_military/damageRanking/DamageRankingList.tsx:111
+#: src/components/_military/damageRanking/DamageRankingList.tsx:121
 msgid "Private Mercenaries"
 msgstr "私人傭兵"
 
@@ -20486,11 +20490,11 @@ msgstr "降級"
 msgid "Reloads the app"
 msgstr "重新載入軟體"
 
-#: src/components/_layout/LayoutUserMenu.tsx:245
+#: src/components/_layout/LayoutUserMenu.tsx:248
 msgid "Remaining buff duration"
 msgstr "剩餘加成時長"
 
-#: src/components/_layout/LayoutUserMenu.tsx:258
+#: src/components/_layout/LayoutUserMenu.tsx:261
 msgid "Remaining debuff duration"
 msgstr "剩餘減益時長"
 
@@ -21050,7 +21054,7 @@ msgstr "叛亂已開始！"
 msgid "Revolutionaries win"
 msgstr "革命軍獲勝"
 
-#: src/components/_user/badgeCollection/Badge.tsx:76
+#: src/components/_user/badgeCollection/Badge.tsx:80
 msgid "Reward"
 msgstr "獎勵"
 
@@ -21881,6 +21885,10 @@ msgstr "送他們給醫生"
 msgid "Sergeant"
 msgstr "中士"
 
+#: src/components/_other/gameConfig/ServerTimeTag.tsx:20
+msgid "Server time"
+msgstr ""
+
 #: src/components/_user/premium/PremiumFeatureList.tsx:148
 msgid "Set a <0>description</0>"
 msgstr "設置 <0>描述</0>"
@@ -22050,7 +22058,7 @@ msgstr ""
 #~ msgstr ""
 
 #: src/components/_economy/work/WorkList.tsx:198
-#: src/components/_military/damageRanking/DamageRankingList.tsx:301
+#: src/components/_military/damageRanking/DamageRankingList.tsx:296
 #: src/components/_other/rankingSnapshot/RankingCards.tsx:101
 #: src/components/_user/user/UserDateList.tsx:54
 msgid "Show more"
@@ -22702,7 +22710,7 @@ msgstr "數據"
 msgid "Stats range"
 msgstr "數據範圍"
 
-#: src/components/_layout/LayoutUserMenu.tsx:221
+#: src/components/_layout/LayoutUserMenu.tsx:222
 msgid "Stats regenerate every hour."
 msgstr "數據每小時刷新。"
 
@@ -24261,11 +24269,11 @@ msgid "Their coworkers"
 msgstr "他們的同事"
 
 #: src/components/_military/battle/LastHits.tsx:371
-#: src/components/_military/damageRanking/DamageRankingList.tsx:121
+#: src/components/_military/damageRanking/DamageRankingList.tsx:117
 msgid "Their damage counts for no country."
 msgstr "他們的傷害不為任何國家計算。"
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:118
+#: src/components/_military/damageRanking/DamageRankingList.tsx:114
 msgid "Their earnings count for no country."
 msgstr "他們的收入不為任何國家計算。"
 
@@ -24273,7 +24281,7 @@ msgstr "他們的收入不為任何國家計算。"
 msgid "Their finished case battles against each other."
 msgstr ""
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:120
+#: src/components/_military/damageRanking/DamageRankingList.tsx:116
 msgid "Their ground points count for no country."
 msgstr "他們的優勢點不為任何國家計算。"
 
@@ -25229,7 +25237,7 @@ msgstr "總計 <0/>"
 #~ msgid "Total of <0>{totalMaintenanceCostPerDay}</0>/day"
 #~ msgstr "總計每日 <0>{totalMaintenanceCostPerDay}</0>"
 
-#: src/components/_user/badgeCollection/Badge.tsx:96
+#: src/components/_user/badgeCollection/Badge.tsx:100
 msgid "Total reward"
 msgstr "總計獎賞"
 
@@ -26020,7 +26028,7 @@ msgstr "用戶名字體"
 msgid "Users"
 msgstr "用戶"
 
-#: src/components/_layout/LayoutUserMenu.tsx:271
+#: src/components/_layout/LayoutUserMenu.tsx:274
 msgid "Users online"
 msgstr "在線玩家"
 
@@ -28395,7 +28403,7 @@ msgstr "你的進度已保存。在之後完成以獲得獎勵。"
 msgid "Your progression"
 msgstr "你的進展"
 
-#: src/components/_military/damageRanking/DamageRankingList.tsx:307
+#: src/components/_military/damageRanking/DamageRankingList.tsx:302
 msgid "Your rank"
 msgstr "你的排名"
 
